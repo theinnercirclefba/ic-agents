@@ -38,6 +38,10 @@ for (const who of ['AJ', 'Lewis']) {
 }
 if (inbox.length) needs.push(`${inbox.length} inbox suggestion(s) waiting for an answer`);
 
+// Urgent items pinned by hand in Agents/Open-Issues.md (any line containing [URGENT...]) always go to the top
+const issues = rd(path.join(V, 'Agents', 'Open-Issues.md')) || '';
+for (const line of issues.split('\n').filter(l => /\[URGENT/.test(l)).slice(0, 3).reverse())
+  needs.unshift('URGENT: ' + line.replace(/^\d+\.\s*/, '').replace(/\*\*/g, '').replace(/\[URGENT[^\]]*\]\s*/, '').slice(0, 170));
 const state = needs.length ? `**${needs.length} thing(s) need you today**` : '**Nothing needs you today.**';
 const page = `---
 type: today
