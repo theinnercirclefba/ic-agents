@@ -1,0 +1,45 @@
+# Member Success agent: read-only ticket watcher. Counts to the shared vault, ticket names to this private repo.
+# Secrets: DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY.
+name: agent-member-success
+on:
+  schedule: [{ cron: '10 7,13,19 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: agent-ms, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      OUT_DIR: ${{ github.workspace }}/out
+      PRIVATE_DIR: ${{ github.workspace }}/reports
+      STATE_DIR: ${{ github.workspace }}/.state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache/restore@v4
+        with: { path: .state, key: ms-none, restore-keys: 'ms-' }
+      - run: node agents/member-success/run.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with: { path: .state, key: 'ms-${{ github.run_id }}-${{ github.run_attempt }}' }
+      - name: Save private ticket detail (this repo, Lewis only)
+        run: |
+          git config user.name ic-member-success-agent; git config user.email agents@theinnercirclefba.com
+          git add reports
+          git diff --cached --quiet || { git commit -q -m "Tickets detail $(date -u +%F)" && git pull --rebase -q && git push -q; }
+      - name: Publish counts to the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          test -n "$KEY" || exit 0
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+          mkdir -p vault/Agents/Member-Success && cp -r out/. vault/Agents/Member-Success/
+          cd vault && git config user.name "ic-member-success-agent" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Member-Success
+          git diff --cached --quiet || { git commit -q -m "Member Success note $(date -u +%F)" && git pull --rebase -q && git push -q; }
