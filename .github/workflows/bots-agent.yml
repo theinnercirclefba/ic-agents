@@ -1,0 +1,40 @@
+# Bots agent: read-only daily check that every lead/monitor channel is still posting (silence = failure).
+# Secrets: DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY.
+name: agent-bots
+on:
+  schedule: [{ cron: '53 6 * * *' }, { cron: '53 18 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: agent-bots, cancel-in-progress: false }
+permissions: { contents: read, actions: write }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      OUT_DIR: ${{ github.workspace }}/out
+      STATE_DIR: ${{ github.workspace }}/.state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache/restore@v4
+        with: { path: .state, key: bots-none, restore-keys: 'bots-' }
+      - name: Run checks
+        run: node agents/bots/run.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with: { path: .state, key: 'bots-${{ github.run_id }}-${{ github.run_attempt }}' }
+      - name: Publish note to the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          test -n "$KEY" || { echo "::warning::IC_BRAIN_DEPLOY_KEY not set"; exit 0; }
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+          mkdir -p vault/Agents/Bots && cp -r out/. vault/Agents/Bots/
+          cd vault && git config user.name "ic-bots-agent" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Bots
+          git diff --cached --quiet || { git commit -q -m "Bots agent note $(date -u +%F)" && git pull --rebase -q && git push -q; }
