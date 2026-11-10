@@ -59,7 +59,7 @@ async function fly() {
   const tok = process.env.FLY_API_TOKEN; if (!tok) { alerts.push('FLY_API_TOKEN missing - Fly not checked'); return; }
   const H = { Authorization: 'Bearer ' + tok };
   add('## Fly apps');
-  const apps = ['a2a-keepa-free-watcher', 'a2a-personal-gt', 'a2a-personal-members', 'eu-uk-monitor', 'ic-argos-http', 'ic-http-scrapers', 'ic-social-bot', 'inner-circle-cron-exec', 'inner-circle-eany', 'inner-circle-worker', 'wholesaler-engine'];
+  const apps = ['ic-ops-box', 'a2a-keepa-free-watcher', 'a2a-personal-gt', 'a2a-personal-members', 'eu-uk-monitor', 'ic-argos-http', 'ic-http-scrapers', 'ic-social-bot', 'inner-circle-cron-exec', 'inner-circle-eany', 'inner-circle-worker', 'wholesaler-engine'];
   for (const a of apps) {
     try {
       const ms = await (await jget(`https://api.machines.dev/v1/apps/${a}/machines`, H)).json();
