@@ -1,0 +1,47 @@
+# Accounts agent: read-only daily payments/roles check. Counts go to the shared vault, names stay in this private repo.
+# Secrets: IC_ADMIN_SECRET, DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY.
+name: agent-accounts
+on:
+  schedule: [{ cron: '41 6 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: agent-accounts, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IC_ADMIN_SECRET: ${{ secrets.IC_ADMIN_SECRET }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      OUT_DIR: ${{ github.workspace }}/out
+      PRIVATE_DIR: ${{ github.workspace }}/reports
+      STATE_DIR: ${{ github.workspace }}/.state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache/restore@v4
+        with: { path: .state, key: acct-none, restore-keys: 'acct-' }
+      - name: Run checks
+        run: node agents/accounts/run.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with: { path: .state, key: 'acct-${{ github.run_id }}-${{ github.run_attempt }}' }
+      - name: Save the private detail report in this repo (Lewis only)
+        run: |
+          git config user.name ic-accounts-agent; git config user.email agents@theinnercirclefba.com
+          git add reports
+          git diff --cached --quiet || { git commit -q -m "Accounts detail $(date -u +%F)" && git pull --rebase -q && git push -q; }
+      - name: Publish counts to the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          test -n "$KEY" || { echo "::warning::IC_BRAIN_DEPLOY_KEY not set"; exit 0; }
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+          mkdir -p vault/Agents/Accounts && cp -r out/. vault/Agents/Accounts/
+          cd vault && git config user.name "ic-accounts-agent" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Accounts
+          git diff --cached --quiet || { git commit -q -m "Accounts agent daily note $(date -u +%F)" && git pull --rebase -q && git push -q; }
