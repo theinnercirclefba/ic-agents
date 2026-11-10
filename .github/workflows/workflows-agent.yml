@@ -1,0 +1,36 @@
+# Workflows & Optimisation agent: runs daily, writes its note into the ic-brain vault, pings Dev-TIC only on alerts.
+# Secrets: VERCEL_API_TOKEN, FLY_API_TOKEN, DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY (write-only deploy key for ic-brain).
+name: agent-workflows
+on:
+  schedule: [{ cron: '23 6 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: agent-workflows, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      VERCEL_API_TOKEN: ${{ secrets.VERCEL_API_TOKEN }}
+      FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      OUT_DIR: ${{ github.workspace }}/out
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Run checks
+        run: node agents/workflows/run.mjs
+      - name: Publish note to the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          test -n "$KEY" || { echo "::warning::IC_BRAIN_DEPLOY_KEY not set - note not published"; exit 0; }
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+          mkdir -p vault/Agents/Workflows-and-Optimisation && cp -r out/. vault/Agents/Workflows-and-Optimisation/
+          cd vault && git config user.name "ic-workflows-agent" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Workflows-and-Optimisation
+          git diff --cached --quiet || { git commit -m "Workflows agent daily note $(date -u +%F)" && git pull --rebase -q && git push -q; }
