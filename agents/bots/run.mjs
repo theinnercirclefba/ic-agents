@@ -48,7 +48,8 @@ for (const [lane, chans] of Object.entries(LANES)) {
     const history = (NOW - t[t.length - 1]) / H;               // how far back the 100 messages reach
     if (ageH > 14 * 24) { results.push({ lane, name, status: 'dormant', ageH, c24, c7d }); continue; }
     const p90 = [...gaps].sort((x, y) => x - y)[Math.floor(gaps.length * 0.9)] || med;   // burst-to-burst gap for bursty bots
-    const limit = Math.max(12, p90 * 2.5, med * 6);               // adaptive to the channel's own rhythm, never under 12h
+    const minH = lane === 'Price drops' ? 26 : 12;                // daily scrapers: allow a full day plus slack
+    const limit = Math.max(minH, p90 * 2.5, med * 6);             // adaptive to the channel's own rhythm
     const silent = ageH > limit && history > 24;
     results.push({ lane, name, status: silent ? 'SILENT' : 'ok', ageH, c24, c7d, med, limit });
     if (silent) silentNow.push(`${lane}/${name}`);
