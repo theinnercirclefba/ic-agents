@@ -1,0 +1,27 @@
+# Awin approval watcher. Twice a day. Silent unless a programme was newly approved.
+# Secrets: AWIN_API_TOKEN, DISCORD_BOT_TOKEN.
+name: awin-approval-watch
+on:
+  schedule: [{ cron: '0 8,17 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: awin-watch, cancel-in-progress: false }
+permissions: { contents: read, actions: write }
+jobs:
+  watch:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      STATE_DIR: ${{ github.workspace }}/.state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache/restore@v4
+        with: { path: .state, key: awin-none, restore-keys: 'awin-' }
+      - run: node agents/awin/run.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with: { path: .state, key: 'awin-${{ github.run_id }}-${{ github.run_attempt }}' }
