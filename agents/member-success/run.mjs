@@ -27,8 +27,8 @@ const open = rows.filter(r => !r.err);
 const waiting = open.filter(r => r.memberWaiting);
 const stale = waiting.filter(r => r.waitH > 12), old = open.filter(r => r.ageD > 14);
 const alerts = [];
-if (stale.length) alerts.push(`${stale.length} ticket(s) have a member waiting over 12h for a reply`);
-if (old.length > (prev.old ?? 0)) alerts.push(`${old.length} ticket(s) open for over 14 days - close or resolve`);
+// Lewis 2026-11-10: "don't worry about the tickets" - counted in the note, but never flagged as needing him.
+// (re-enable by restoring the two alerts.push lines for stale / old)
 const errs = rows.filter(r => r.err);
 if (errs.length) alerts.push(`${errs.length} ticket channel(s) unreadable`);
 const fmt = h => h == null ? '-' : h < 48 ? `${h.toFixed(0)}h` : `${(h / 24).toFixed(0)}d`;
