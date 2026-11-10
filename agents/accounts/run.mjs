@@ -26,6 +26,15 @@ try {
 }
 
 const s = j.summary, m = j.monthly, L = j.lists;
+// Lewis's rulings (expected.json) split the "paid role, no Stripe record" list so known exceptions stop counting as problems
+const EXP = JSON.parse(fs.readFileSync(new URL('./expected.json', import.meta.url), 'utf8'));
+const idOf = x => String(x.discord_id);
+const expected = L.leak.filter(x => EXP.comped[idOf(x)] || EXP.staff[idOf(x)]);
+const shouldPay = L.leak.filter(x => EXP.should_pay[idOf(x)]);
+const unconfirmed = L.leak.filter(x => EXP.unconfirmed[idOf(x)]);
+const classified = new Set([...expected, ...shouldPay, ...unconfirmed].map(idOf));
+const unclassified = L.leak.filter(x => !classified.has(idOf(x)));
+s.unclassified = unclassified.length;
 let prev = null; try { prev = JSON.parse(fs.readFileSync(path.join(STATE, 'accounts.json'), 'utf8')); } catch {}
 const d = (now, was) => was == null ? '' : now === was ? ' (no change)' : ` (${now > was ? '+' : ''}${now - was} since last run)`;
 const p = prev?.summary || {}, pm = prev?.monthly || {};
@@ -35,7 +44,7 @@ const alerts = [];
 if (s.activeStripe_noPaidRole > 0) alerts.push(`${s.activeStripe_noPaidRole} paying member(s) have NO paid role (no access)`);
 if (prev) {
   if (s.paidRole_inactiveStripe > (p.paidRole_inactiveStripe ?? 0)) alerts.push(`Paid role but subscription not active: ${p.paidRole_inactiveStripe ?? 0} -> ${s.paidRole_inactiveStripe}`);
-  if (s.leak_paidRole_noStripe > (p.leak_paidRole_noStripe ?? 0)) alerts.push(`Paid role with no Stripe record: ${p.leak_paidRole_noStripe ?? 0} -> ${s.leak_paidRole_noStripe}`);
+  if (p.unclassified != null && s.unclassified > p.unclassified) alerts.push(`New paid-role holder with no Stripe record and no ruling: ${p.unclassified ?? 0} -> ${s.unclassified}`);
   if (m.past_due > (pm.past_due ?? 0)) alerts.push(`Past-due subscriptions: ${pm.past_due ?? 0} -> ${m.past_due}`);
   if (s.activeStripe_notInGuild > (p.activeStripe_notInGuild ?? 0)) alerts.push(`Paying but not in the Discord server: ${p.activeStripe_notInGuild ?? 0} -> ${s.activeStripe_notInGuild}`);
   if (m.active < (pm.active ?? 0)) alerts.push(`Active subscriptions fell: ${pm.active} -> ${m.active}`);
@@ -60,7 +69,7 @@ ${head}
 ## Role vs payment checks
 - Paid role and active subscription (healthy): **${s.paidRole_activeStripe}**
 - Paid role but subscription NOT active: **${s.paidRole_inactiveStripe}**${d(s.paidRole_inactiveStripe, p.paidRole_inactiveStripe)}
-- Paid role with no Stripe record (staff, comped or legacy are expected here): **${s.leak_paidRole_noStripe}**${d(s.leak_paidRole_noStripe, p.leak_paidRole_noStripe)}
+- Paid role with no Stripe record: **${s.leak_paidRole_noStripe}** = ${expected.length} expected (staff/comped), ${shouldPay.length} Lewis wants paying, ${unconfirmed.length} unconfirmed, **${unclassified.length} not yet classified**${d(s.unclassified, p.unclassified)}
 - Paying but no paid role (should be 0): **${s.activeStripe_noPaidRole}**
 - Paying but not in the Discord server: **${s.activeStripe_notInGuild}** - paying with no Discord linked: **${s.activeStripe_noDiscordLinked}**
 
@@ -77,7 +86,11 @@ ${sect('Paid role, subscription not active', L.inactive, 'review each; if genuin
 ${sect('Paying but no paid role', L.activeNoPaidRole, 'assign the correct role - they are paying for access they do not have.')}
 ${sect('Paying but not in the Discord server', L.activeNotInGuild, 'send them the invite link.')}
 ${sect('Paying with no Discord linked', L.activeNoDiscord, 'send the /link page so they can connect Discord.')}
-${sect('Paid role with no Stripe record (staff/comped/legacy expected)', L.leak, 'confirm each is staff or comped; unknown ones need a decision.')}
+${sect('Lewis wants these paying (no Stripe record yet)', shouldPay, 'invite each to link Discord and subscribe at theinnercirclefba.com/link; draft a friendly DM for Lewis/AJ to send.')}
+${sect('Unconfirmed (Lewis not sure)', unconfirmed, 'Lewis to decide: comp, start paying, or remove the role.')}
+${sect('Not yet classified', unclassified, 'tell me for each: staff, comped, should pay, or remove.')}
+## Expected exceptions (${expected.length}) - no action
+${expected.map(x => `- ${EXP.comped[idOf(x)] || EXP.staff[idOf(x)]}`).join('\n') || '- none'}
 `;
 
 fs.mkdirSync(path.join(OUT, 'daily'), { recursive: true }); fs.mkdirSync(path.join(PRIV, 'accounts'), { recursive: true }); fs.mkdirSync(STATE, { recursive: true });
@@ -85,6 +98,7 @@ fs.writeFileSync(path.join(OUT, 'daily', `${today}.md`), vault);
 fs.writeFileSync(path.join(OUT, 'status.md'), `# Accounts - status\n\nLast run: ${new Date().toISOString()}\nAlerts: ${alerts.length}\n\n${head}\n\nSee daily/${today}.md\n`);
 fs.writeFileSync(path.join(PRIV, 'accounts', `${today}.md`), priv);
 fs.writeFileSync(path.join(STATE, 'accounts.json'), JSON.stringify({ summary: s, monthly: { active: m.active, past_due: m.past_due } }));
+// (state now includes s.unclassified)
 console.log(vault);
 
 async function ping(lines) {

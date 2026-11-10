@@ -1,0 +1,19 @@
+{
+  "_note": "Lewis's rulings, 2026-11-10. Keyed by Discord id. comped/staff = expected to hold a paid role without paying. should_pay = Lewis wants them to become paying members. unconfirmed = Lewis is not sure yet. Anything else holding a paid role with no Stripe record shows up as 'not yet classified'.",
+  "comped": {
+    "223175829432172548": "Chris (@hybr.d) - influencer, free access in return for videos",
+    "1134164710099517542": "Sourcly Wholesale (@sourclywholesale) - partner, fine"
+  },
+  "staff": {
+    "1421903593438580937": "GT (@gtcommerce) - staff"
+  },
+  "should_pay": {
+    "1127539795095203903": "Xi1n (@xi1n.)",
+    "1517547673681526823": "Shakir (@shakir_59910)",
+    "1550515644309573692": "Beck (@beck.fba)",
+    "1501812371180748890": "Mo (@moahmed888)"
+  },
+  "unconfirmed": {
+    "234372575961153536": "Naim (@hiimnaim) - Lewis not sure"
+  }
+}
