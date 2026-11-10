@@ -40,12 +40,15 @@ async function vercelCost() {
 
 // ---- 2. Sites up ----------------------------------------------------------
 async function sites() {
-  const urls = ['https://theinnercirclefba.com/', 'https://the-inner-circle.uk/', 'https://inner-circle-website.fly.dev/'];
+  // [url, critical]: critical ones alert when down. Includes the other Vercel-hosted businesses (replaces the laptop "Site Watch" task).
+  const urls = [['https://theinnercirclefba.com/', true], ['https://the-inner-circle.uk/', true], ['https://inner-circle-website.fly.dev/', false],
+    ['https://chopshop86.co.uk/', true], ['https://chopshop86.co.uk/app', true], ['https://chopshop86.co.uk/barbers', true], ['https://chopshop86.co.uk/api/config', true],
+    ['https://flydrate.co.uk/', false], ['https://lucid-mirrors.vercel.app/', false]];
   add('## Sites');
-  for (const u of urls) {
+  for (const [u, critical] of urls) {
     try { const r = await fetch(u, { redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0 (IC workflows agent)' }, signal: AbortSignal.timeout(20000) });
-      const ok = r.status < 400; add(`- ${ok ? 'OK' : 'DOWN'} ${r.status} ${u}`); if (!ok && !u.includes('fly.dev')) alerts.push(`${u} returned ${r.status}`);
-    } catch (e) { add(`- DOWN ${u} (${e.message})`); if (!u.includes('fly.dev')) alerts.push(`${u} unreachable`); }
+      const ok = r.status < 400; add(`- ${ok ? 'OK' : 'DOWN'} ${r.status} ${u}`); if (!ok && critical) alerts.push(`${u} returned ${r.status}${r.status === 402 ? ' - PAYMENT FAILED: Vercel has disabled the deployment' : ''}`);
+    } catch (e) { add(`- DOWN ${u} (${e.message})`); if (critical) alerts.push(`${u} unreachable`); }
   }
   add();
 }
