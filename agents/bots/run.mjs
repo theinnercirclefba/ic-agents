@@ -50,7 +50,8 @@ for (const [lane, chans] of Object.entries(LANES)) {
     const p90 = [...gaps].sort((x, y) => x - y)[Math.floor(gaps.length * 0.9)] || med;   // burst-to-burst gap for bursty bots
     const minH = lane === 'Price drops' ? 26 : 12;                // daily scrapers: allow a full day plus slack
     const limit = Math.max(minH, p90 * 2.5, med * 6);             // adaptive to the channel's own rhythm
-    const silent = ageH > limit && history > 24;
+    const sparse = t.length < 8;                                   // too few posts to learn a rhythm: only flag after 7 quiet days
+    const silent = sparse ? ageH > 7 * 24 : (ageH > limit && history > 24);
     results.push({ lane, name, status: silent ? 'SILENT' : 'ok', ageH, c24, c7d, med, limit });
     if (silent) silentNow.push(`${lane}/${name}`);
   }
