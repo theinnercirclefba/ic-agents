@@ -71,6 +71,39 @@ for (const [lane] of Object.entries(LANES)) {
 }
 const noaccess = results.filter(x => x.status === 'noaccess');
 
+// ---- Bot self-reports: the latest summary line each lead engine wrote to its own logs (read-only, via Fly) ----
+// Explains "quiet": candidates seen -> rejected by which filter -> would post. No worker change needed.
+async function selfReports() {
+  const ft = process.env.FLY_API_TOKEN; if (!ft) return '\n## What the bots say (Fly logs)\n- FLY_API_TOKEN not set - skipped.\n';
+  const TAGS = [['own-dip', /\[own-dip\] feed /], ['own-dip rejects', /\[own-dip\] prefilter rejects/], ['oa-title-drain', /\[oa-title-drain\] tick done/], ['pool-sweep', /\[pool-sweep\] checked/], ['biz-wide', /\[biz-wide\] status/], ['keepa tokens', /\[keepa-accounts\]/]];
+  const grab = async (app, minutesBack, maxPages) => {
+    let tok = String(BigInt(NOW - minutesBack * 60e3) * 1000000n), rows = [];
+    for (let i = 0; i < maxPages; i++) {
+      const r = await fetch(`https://api.fly.io/api/v1/apps/${app}/logs?next_token=${tok}`, { headers: { Authorization: ft }, signal: AbortSignal.timeout(25000) });
+      if (!r.ok) throw new Error(`Fly logs ${app} HTTP ${r.status}`);
+      const j = await r.json(); const d = (j.data || []).map(x => x.attributes); if (!d.length) break;
+      rows.push(...d); tok = j.meta?.next_token; if (!tok) break;
+    }
+    return rows;
+  };
+  let out = '\n## What the bots say (latest self-reports from Fly logs)\n';
+  try {
+    const rows = await grab('inner-circle-worker', 40, 8);
+    for (const [label, re] of TAGS) {
+      const hit = [...rows].reverse().find(r => re.test(r.message));
+      out += hit ? `- **${label}** (${hit.timestamp.slice(11, 16)} UTC): ${hit.message.replace(/\s+/g, ' ').slice(0, 330)}\n` : `- **${label}**: no line in the last 40 min\n`;
+    }
+    const stmt = rows.filter(r => /statement timeout/.test(r.message)).length;
+    out += `- Database timeouts in the sampled window: ${stmt}\n`;
+  } catch (e) { out += `- worker logs unreadable: ${e.message}\n`; }
+  try {
+    const rows = await grab('eu-uk-monitor', 180, 3); const last = rows.slice(-3).map(r => `${r.timestamp.slice(11, 16)} ${r.message.replace(/\s+/g, ' ').slice(0, 160)}`);
+    out += `- **eu-uk-monitor** latest: ${last.join(' | ') || 'no lines in the last 3h'}\n`;
+  } catch (e) { out += `- eu-uk-monitor logs unreadable: ${e.message}\n`; }
+  return out;
+}
+const reports = await selfReports();
+
 const fmtAge = h => h < 1 ? `${Math.round(h * 60)}m` : h < 48 ? `${h.toFixed(1)}h` : `${(h / 24).toFixed(0)}d`;
 let body = '';
 for (const lane of Object.keys(LANES)) {
@@ -84,7 +117,7 @@ const head = alerts.length ? `**${alerts.length} thing(s) need attention**\n${al
   : baseline ? `**Baseline run** - ${silentNow.length} channel(s) are already quiet. Tell me which are expected (retired or superseded) and I will stop counting them; anything NEW after this raises an alert.`
   : '**All clear** - no channel has newly gone quiet.';
 const extra = `${recovered.length ? `\nRecovered since last run: ${recovered.join(', ')}\n` : ''}${silentNow.length ? `\nCurrently silent: ${silentNow.join(', ')}\n` : ''}${noaccess.length ? `\nBot cannot read: ${noaccess.map(x => x.name).join(', ')}\n` : ''}`;
-const note = `---\nagent: bots\ndate: ${today}\nalerts: ${alerts.length}\nsilent: ${silentNow.length}\n---\n# Bots - ${today}\n\n${head}\n${extra}\n_Rule of thumb: a channel is "silent" when its quiet spell is over 6x its own normal gap between posts (minimum 12h). Dormant = nothing for 14+ days (retire candidates). This checks that bots are posting, not that the leads are good._\n${body}`;
+const note = `---\nagent: bots\ndate: ${today}\nalerts: ${alerts.length}\nsilent: ${silentNow.length}\n---\n# Bots - ${today}\n\n${head}\n${extra}${reports}\n_Rule of thumb: a channel is "silent" when its quiet spell is over 6x its own normal gap between posts (minimum 12h). Dormant = nothing for 14+ days (retire candidates). This checks that bots are posting, not that the leads are good._\n${body}`;
 
 fs.mkdirSync(path.join(OUT, 'daily'), { recursive: true }); fs.mkdirSync(STATE, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'daily', `${today}.md`), note);
