@@ -1,0 +1,35 @@
+# Chief of Staff: runs after the other agents, merges their notes + the inbox into one page (00-Start-Here/TODAY.md).
+# Secrets: IC_BRAIN_DEPLOY_KEY, DISCORD_BOT_TOKEN.
+name: agent-chief-of-staff
+on:
+  schedule: [{ cron: '20 7 * * *' }]
+  workflow_dispatch: {}
+concurrency: { group: agent-cos, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      VAULT_DIR: ${{ github.workspace }}/vault
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fetch the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          test -n "$KEY" || { echo "::error::IC_BRAIN_DEPLOY_KEY not set"; exit 1; }
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+      - name: Write the page
+        run: node agents/chief-of-staff/run.mjs
+      - name: Publish to the vault
+        run: |
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          cd vault && git config user.name "ic-chief-of-staff" && git config user.email "agents@theinnercirclefba.com"
+          git add 00-Start-Here/TODAY.md Agents/Chief-of-Staff
+          git diff --cached --quiet || { git commit -q -m "Chief of Staff page $(date -u +%F)" && git pull --rebase -q && git push -q; }
