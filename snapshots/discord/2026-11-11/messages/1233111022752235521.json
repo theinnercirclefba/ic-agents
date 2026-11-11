@@ -1,0 +1,982 @@
+[
+ {
+  "id": "1233115245329907742",
+  "at": "2024-04-25T17:59:44.660000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1233115246143606845",
+  "at": "2024-04-25T17:59:44.854000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1233115652454219916",
+  "at": "2024-04-25T18:01:21.726000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@&1194337399048777848> Everyone react to get the roles you want so you only get pinged for what you want and need 🙂",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486475370401816",
+  "at": "2024-10-12T02:27:06.124000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486475970314282",
+  "at": "2024-10-12T02:27:06.267000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Canceling... (There's a tiny chance this wasn't intended. Change your prefix away from : or < in that case)",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486476855443581",
+  "at": "2024-10-12T02:27:06.478000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486513668849704",
+  "at": "2024-10-12T02:27:15.255000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reaxtionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486514100867244",
+  "at": "2024-10-12T02:27:15.358000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Channel \"?reaxtionrole make\" not found.. Redo the command to try again",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486548565463093",
+  "at": "2024-10-12T02:27:23.575000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486549169311806",
+  "at": "2024-10-12T02:27:23.719000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486585970004024",
+  "at": "2024-10-12T02:27:32.493000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486586389430336",
+  "at": "2024-10-12T02:27:32.593000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486634435444837",
+  "at": "2024-10-12T02:27:44.048000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "React below to get the roles you want:",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486635131441193",
+  "at": "2024-10-12T02:27:44.214000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486776391667733",
+  "at": "2024-10-12T02:28:17.893000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "fffe00",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294486776903110666",
+  "at": "2024-10-12T02:28:18.015000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294487130269286484",
+  "at": "2024-10-12T02:29:42.264000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟦 Amazon | this role will notify you about anything amazon related",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294487372901388319",
+  "at": "2024-10-12T02:30:40.112000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟪 Reselling | this role will give you access to the reselling hub",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294487515784282233",
+  "at": "2024-10-12T02:31:14.178000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟨 Tickets: this role will give you access to the tickets hub",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294487525066407989",
+  "at": "2024-10-12T02:31:16.391000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294487525209145445",
+  "at": "2024-10-12T02:31:16.425000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294487525976444991",
+  "at": "2024-10-12T02:31:16.608000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294487932371079188",
+  "at": "2024-10-12T02:32:53.500000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": ",",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488121660149862",
+  "at": "2024-10-12T02:33:38.630000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488122184175626",
+  "at": "2024-10-12T02:33:38.755000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488190186688553",
+  "at": "2024-10-12T02:33:54.968000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488190605852713",
+  "at": "2024-10-12T02:33:55.068000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488293290807348",
+  "at": "2024-10-12T02:34:19.550000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "React below to get the roles you want:\n | {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488295593611367",
+  "at": "2024-10-12T02:34:20.099000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488327499546635",
+  "at": "2024-10-12T02:34:27.706000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "fffe00",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488328153862206",
+  "at": "2024-10-12T02:34:27.862000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294488458450173993",
+  "at": "2024-10-12T02:34:58.927000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 Amazon",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488468445200405",
+  "at": "2024-10-12T02:35:01.310000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488468939997245",
+  "at": "2024-10-12T02:35:01.428000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294488469267284092",
+  "at": "2024-10-12T02:35:01.506000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294488628327878677",
+  "at": "2024-10-12T02:35:39.429000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488628789252178",
+  "at": "2024-10-12T02:35:39.539000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488657092411505",
+  "at": "2024-10-12T02:35:46.287000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488657281155185",
+  "at": "2024-10-12T02:35:46.332000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488966581583936",
+  "at": "2024-10-12T02:37:00.075000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "test | {roles} hello hi",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488967512719391",
+  "at": "2024-10-12T02:37:00.297000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488988165603379",
+  "at": "2024-10-12T02:37:05.221000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "none",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294488988593164310",
+  "at": "2024-10-12T02:37:05.323000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294489084026163220",
+  "at": "2024-10-12T02:37:28.076000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon this is a test",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489084424749076",
+  "at": "2024-10-12T02:37:28.171000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "I couldn't find a role with the name amazon this is a test. The format is `:emoji: role` and make sure the role actually exists.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489185645887539",
+  "at": "2024-10-12T02:37:52.304000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon | fwe",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489186044215388",
+  "at": "2024-10-12T02:37:52.399000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "I couldn't find a role with the name amazon | fwe. The format is `:emoji: role` and make sure the role actually exists.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489213755981924",
+  "at": "2024-10-12T02:37:59.006000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489224099397714",
+  "at": "2024-10-12T02:38:01.472000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294489224854110261",
+  "at": "2024-10-12T02:38:01.652000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294489225487454268",
+  "at": "2024-10-12T02:38:01.803000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294490323501977682",
+  "at": "2024-10-12T02:42:23.590000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490323959025716",
+  "at": "2024-10-12T02:42:23.699000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490337838104658",
+  "at": "2024-10-12T02:42:27.008000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490337913602139",
+  "at": "2024-10-12T02:42:27.026000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490516897136743",
+  "at": "2024-10-12T02:43:09.699000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "test | {roles} hello hi\n{roles} maybe\n{roles} please",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490517505183845",
+  "at": "2024-10-12T02:43:09.844000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490531782594601",
+  "at": "2024-10-12T02:43:13.248000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "none",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490532008951840",
+  "at": "2024-10-12T02:43:13.302000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294490580029804576",
+  "at": "2024-10-12T02:43:24.751000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490604482330705",
+  "at": "2024-10-12T02:43:30.581000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 reselling",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490641476358218",
+  "at": "2024-10-12T02:43:39.401000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 jackpot",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490649533485137",
+  "at": "2024-10-12T02:43:41.322000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490649982406676",
+  "at": "2024-10-12T02:43:41.429000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294490650464620554",
+  "at": "2024-10-12T02:43:41.544000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294490891431444510",
+  "at": "2024-10-12T02:44:38.995000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490892023107614",
+  "at": "2024-10-12T02:44:39.136000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490917935251577",
+  "at": "2024-10-12T02:44:45.314000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490918476447784",
+  "at": "2024-10-12T02:44:45.443000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490979809628231",
+  "at": "2024-10-12T02:45:00.066000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "test | {role1} hello hi\n{role2} maybe\n{role3} please",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490980057223232",
+  "at": "2024-10-12T02:45:00.125000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490990731726889",
+  "at": "2024-10-12T02:45:02.670000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "none",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294490991067136062",
+  "at": "2024-10-12T02:45:02.750000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294491030007058452",
+  "at": "2024-10-12T02:45:12.034000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491056007807007",
+  "at": "2024-10-12T02:45:18.233000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 reselling",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491074991100006",
+  "at": "2024-10-12T02:45:22.759000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 jackpot",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491089016852530",
+  "at": "2024-10-12T02:45:26.103000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491089578758228",
+  "at": "2024-10-12T02:45:26.237000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294491090618945678",
+  "at": "2024-10-12T02:45:26.485000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294491194319044668",
+  "at": "2024-10-12T02:45:51.209000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491194713444385",
+  "at": "2024-10-12T02:45:51.303000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491209502560369",
+  "at": "2024-10-12T02:45:54.829000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#1233111022752235521>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491209938763903",
+  "at": "2024-10-12T02:45:54.933000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#1233111022752235521>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491313592340480",
+  "at": "2024-10-12T02:46:19.646000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "test | {role} hello hi\n{role} maybe\n{role} please",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491314024611860",
+  "at": "2024-10-12T02:46:19.749000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491327052124180",
+  "at": "2024-10-12T02:46:22.855000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "none",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491327169560658",
+  "at": "2024-10-12T02:46:22.883000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294491364108795905",
+  "at": "2024-10-12T02:46:31.690000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 amazon",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491381972336761",
+  "at": "2024-10-12T02:46:35.949000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 reselling",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491400754167950",
+  "at": "2024-10-12T02:46:40.427000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "😄 jackpot",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491407293223042",
+  "at": "2024-10-12T02:46:41.986000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1294491407746076723",
+  "at": "2024-10-12T02:46:42.094000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1294491408387801088",
+  "at": "2024-10-12T02:46:42.247000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1469349311249645761",
+  "at": "2026-02-06T15:09:34.992000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "FBA",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1469349318468304907",
+  "at": "2026-02-06T15:09:36.713000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "RESELLING(ebay + pokemon)",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1469349408918339802",
+  "at": "2026-02-06T15:09:58.278000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "Price DROP",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1485749805480411269",
+  "at": "2026-03-23T21:19:17.523000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@173821550535901185>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1529904214719992081",
+  "at": "2026-07-23T17:33:09.035000+00:00",
+  "author": "Inner Circle Bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ }
+]

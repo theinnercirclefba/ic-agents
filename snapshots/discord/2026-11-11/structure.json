@@ -1,0 +1,9136 @@
+{
+ "taken_at": "2026-11-11T16:16:29.290Z",
+ "guild": {
+  "id": "973106983844577330",
+  "name": "The Inner Circle",
+  "verification_level": 0,
+  "default_message_notifications": 0,
+  "system_channel_id": "1243713205013053512",
+  "rules_channel_id": null,
+  "public_updates_channel_id": null,
+  "features": [
+   "INVITE_SPLASH",
+   "AUDIO_BITRATE_128_KBPS",
+   "SOUNDBOARD",
+   "ANIMATED_ICON",
+   "GUILD_TAGS",
+   "STAGE_CHANNEL_VIEWERS_50",
+   "VIDEO_BITRATE_ENHANCED",
+   "TIERLESS_BOOSTING_SYSTEM_MESSAGE",
+   "VIDEO_QUALITY_720_60FPS",
+   "TIERLESS_BOOSTING"
+  ]
+ },
+ "roles": [
+  {
+   "id": "973106983844577330",
+   "name": "@everyone",
+   "color": 0,
+   "position": 0,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "973611309964881952",
+   "name": "GiveawayBot",
+   "color": 0,
+   "position": 72,
+   "permissions": "347200",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "973612392795758632",
+   "name": "Owner",
+   "color": 15844367,
+   "position": 77,
+   "permissions": "28583006830591",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "973616828515508266",
+   "name": "OG",
+   "color": 15105570,
+   "position": 70,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "974636376681226250",
+   "name": "Server Booster",
+   "color": 16023551,
+   "position": 66,
+   "permissions": "1071698660929",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "974639433993318403",
+   "name": "Arcane",
+   "color": 0,
+   "position": 65,
+   "permissions": "8798239981055",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "975001339455234058",
+   "name": "Bot",
+   "color": 0,
+   "position": 67,
+   "permissions": "28587301797887",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "975869329235136525",
+   "name": "carl-bot",
+   "color": 0,
+   "position": 74,
+   "permissions": "66321471",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "1194337399048777848",
+   "name": "Amazon",
+   "color": 19199,
+   "position": 64,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1233110573537956021",
+   "name": "Jackpot",
+   "color": 15844367,
+   "position": 62,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1233113569244090469",
+   "name": "A2A",
+   "color": 15277667,
+   "position": 61,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1233114803825016942",
+   "name": "RA Addict",
+   "color": 3066993,
+   "position": 60,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1233115064383438848",
+   "name": "OA Lover",
+   "color": 3447003,
+   "position": 59,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1243707651553104014",
+   "name": "Inner Circle",
+   "color": 15277667,
+   "position": 68,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1258893504499683420",
+   "name": "Amazon Expert",
+   "color": 3066993,
+   "position": 73,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1294453302150434856",
+   "name": "Member",
+   "color": 0,
+   "position": 57,
+   "permissions": "1024",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1294454736879358016",
+   "name": "Dyno",
+   "color": 0,
+   "position": 58,
+   "permissions": "1513962695871",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "1294476978287673344",
+   "name": "Reselling",
+   "color": 13107455,
+   "position": 63,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1294477757329313813",
+   "name": "Staff",
+   "color": 3066993,
+   "position": 71,
+   "permissions": "131073",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1294482065965715476",
+   "name": "Mentee",
+   "color": 31743,
+   "position": 69,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1334310887632277656",
+   "name": "Pokemon",
+   "color": 3447003,
+   "position": 56,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1382358852233728020",
+   "name": "Advanced",
+   "color": 3066993,
+   "position": 55,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1382359224146853999",
+   "name": "Beginner",
+   "color": 10181046,
+   "position": 54,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1469404393442119839",
+   "name": "Mercury (Production)",
+   "color": 0,
+   "position": 53,
+   "permissions": "8",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "1473268526604226616",
+   "name": "Whop Bot",
+   "color": 0,
+   "position": 75,
+   "permissions": "805727479",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "1491772502144192635",
+   "name": "Inner Circle Bot",
+   "color": 0,
+   "position": 76,
+   "permissions": "268502041",
+   "hoist": false,
+   "mentionable": false,
+   "managed": true
+  },
+  {
+   "id": "1491773262894731325",
+   "name": "Leads Only",
+   "color": 15158332,
+   "position": 52,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1491773519690731520",
+   "name": "Mentoring",
+   "color": 3447003,
+   "position": 51,
+   "permissions": "70506253897280",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1498970242532118619",
+   "name": "Wholesale Cohort",
+   "color": 0,
+   "position": 50,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1499156899004813322",
+   "name": "🎓 Cohort 1 Alumni",
+   "color": 9133302,
+   "position": 49,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1499391850702700608",
+   "name": "Prep Centre Partner",
+   "color": 4906624,
+   "position": 48,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1500043846627889293",
+   "name": "🆓 Free Member",
+   "color": 4906624,
+   "position": 47,
+   "permissions": "0",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1504428214016016527",
+   "name": "Virtual Assistant",
+   "color": 16486972,
+   "position": 46,
+   "permissions": "0",
+   "hoist": true,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1517891752164462634",
+   "name": "Leads [NEW]",
+   "color": 3447003,
+   "position": 45,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1517891755004133507",
+   "name": "Tools [NEW]",
+   "color": 3447003,
+   "position": 44,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1517891756941643867",
+   "name": "Mentoring [NEW]",
+   "color": 3447003,
+   "position": 43,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1517891759873458236",
+   "name": "Mentoring Pro [NEW]",
+   "color": 3447003,
+   "position": 42,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1526621271192895599",
+   "name": "🔒 Private Restock Monitor",
+   "color": 13215820,
+   "position": 41,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": false,
+   "managed": false
+  },
+  {
+   "id": "1540358224056680478",
+   "name": "30%+ ROI",
+   "color": 3066993,
+   "position": 40,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358226975924255",
+   "name": "50%+ ROI",
+   "color": 2600544,
+   "position": 39,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358230381822042",
+   "name": "75%+ ROI",
+   "color": 1999945,
+   "position": 38,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358233414180994",
+   "name": "Electronics",
+   "color": 3447003,
+   "position": 37,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358236379811864",
+   "name": "Grocery",
+   "color": 15105570,
+   "position": 36,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358239445848127",
+   "name": "Home & Kitchen",
+   "color": 10181046,
+   "position": 35,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358242566144060",
+   "name": "Beauty",
+   "color": 15221651,
+   "position": 34,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358245816860672",
+   "name": "Toys & Games",
+   "color": 15844367,
+   "position": 33,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540358248450752684",
+   "name": "Sports & Outdoors",
+   "color": 1752220,
+   "position": 32,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1540361601650139156",
+   "name": "20%+ ROI",
+   "color": 10197915,
+   "position": 31,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350623225483298",
+   "name": "OA · 20% ROI+",
+   "color": 0,
+   "position": 30,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350625440202762",
+   "name": "OA · 30% ROI+",
+   "color": 0,
+   "position": 29,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350627092500595",
+   "name": "OA · 50% ROI+",
+   "color": 0,
+   "position": 28,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350629282062356",
+   "name": "OA · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 27,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350631073030156",
+   "name": "OA · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 26,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350633161658478",
+   "name": "RA · 20% ROI+",
+   "color": 0,
+   "position": 25,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350635334303824",
+   "name": "RA · 30% ROI+",
+   "color": 0,
+   "position": 24,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350637485990059",
+   "name": "RA · 50% ROI+",
+   "color": 0,
+   "position": 23,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350639394521128",
+   "name": "RA · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 22,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350641324032060",
+   "name": "RA · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 21,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350643396018286",
+   "name": "WS · 20% ROI+",
+   "color": 0,
+   "position": 20,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350645061025888",
+   "name": "WS · 30% ROI+",
+   "color": 0,
+   "position": 19,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350647762034758",
+   "name": "WS · 50% ROI+",
+   "color": 0,
+   "position": 18,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350649557459006",
+   "name": "WS · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 17,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350651608203318",
+   "name": "WS · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 16,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350653889912873",
+   "name": "A2A-P · 20% ROI+",
+   "color": 0,
+   "position": 15,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350655928606740",
+   "name": "A2A-P · 30% ROI+",
+   "color": 0,
+   "position": 14,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350657845133443",
+   "name": "A2A-P · 50% ROI+",
+   "color": 0,
+   "position": 13,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350659745153034",
+   "name": "A2A-P · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 12,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350661796433970",
+   "name": "A2A-P · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 11,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350663436410941",
+   "name": "A2A-B · 20% ROI+",
+   "color": 0,
+   "position": 10,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350665541816340",
+   "name": "A2A-B · 30% ROI+",
+   "color": 0,
+   "position": 9,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350667198566487",
+   "name": "A2A-B · 50% ROI+",
+   "color": 0,
+   "position": 8,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350669346046022",
+   "name": "A2A-B · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 7,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350671292203049",
+   "name": "A2A-B · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 6,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350672940437518",
+   "name": "A2A-EU · 20% ROI+",
+   "color": 0,
+   "position": 5,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350675184521257",
+   "name": "A2A-EU · 30% ROI+",
+   "color": 0,
+   "position": 4,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350677159903252",
+   "name": "A2A-EU · 50% ROI+",
+   "color": 0,
+   "position": 3,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350679152328734",
+   "name": "A2A-EU · 20% ROI · 100+/mo",
+   "color": 0,
+   "position": 2,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  },
+  {
+   "id": "1544350684328235068",
+   "name": "A2A-EU · 30% ROI · 300+/mo",
+   "color": 0,
+   "position": 1,
+   "permissions": "2248473465704000",
+   "hoist": false,
+   "mentionable": true,
+   "managed": false
+  }
+ ],
+ "channels": [
+  {
+   "id": "973106983844577331",
+   "type": 4,
+   "name": "Alpha",
+   "parent_id": null,
+   "position": 15,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "973106984284983377",
+   "type": 0,
+   "name": "💬general",
+   "parent_id": "973548964966174770",
+   "position": 152,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1243871564068556860",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973106984284983378",
+   "type": 2,
+   "name": "Grind",
+   "parent_id": "973548964966174770",
+   "position": 5,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973107208634109982",
+   "type": 0,
+   "name": "🔎twitter-pages",
+   "parent_id": "973548816802390066",
+   "position": 160,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "984080215871459378",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973107249058820106",
+   "type": 0,
+   "name": "💡discords-to-add",
+   "parent_id": "973548816802390066",
+   "position": 159,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1034534053833080834",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973107512758915072",
+   "type": 0,
+   "name": "😈degen-plays",
+   "parent_id": "973106983844577331",
+   "position": 148,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1189646893492490282",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "973175554540990474",
+   "type": 0,
+   "name": "👑twitter-influencers",
+   "parent_id": "1224507010595426415",
+   "position": 165,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "975565550950416414",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "973189430506573834",
+   "type": 0,
+   "name": "🕤time-sensitive",
+   "parent_id": "973548816802390066",
+   "position": 158,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1075230881104535632",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973306731973214298",
+   "type": 0,
+   "name": "💸success",
+   "parent_id": "973548964966174770",
+   "position": 153,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 120,
+   "last_message_id": "1226918786242969774",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973306754211414066",
+   "type": 0,
+   "name": "🤕fails",
+   "parent_id": "973548964966174770",
+   "position": 155,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1021471039487742043",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973311035165536396",
+   "type": 0,
+   "name": "⭐announcement",
+   "parent_id": "973106983844577331",
+   "position": 144,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1217786069639106581",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "973548816802390066",
+   "type": 4,
+   "name": "Grind",
+   "parent_id": null,
+   "position": 17,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973548964966174770",
+   "type": 4,
+   "name": "Vibe&Chill",
+   "parent_id": null,
+   "position": 16,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "973549412649431140",
+   "type": 0,
+   "name": "🏆upcoming-mints",
+   "parent_id": "973106983844577331",
+   "position": 147,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1024828797054373908",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "973550029459554344",
+   "type": 0,
+   "name": "🔧useful-tools",
+   "parent_id": "1224507010595426415",
+   "position": 166,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1019266736136147015",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "973550718579527691",
+   "type": 0,
+   "name": "🎉giveaways",
+   "parent_id": "973106983844577331",
+   "position": 149,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1024328871635599482",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "973877377736249354",
+   "type": 0,
+   "name": "📃nft-lingo",
+   "parent_id": "1224507010595426415",
+   "position": 164,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "981313542651260958",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "974360724912607242",
+   "type": 0,
+   "name": "📈alpha-trades",
+   "parent_id": "973106983844577331",
+   "position": 150,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1177782654842720257",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "974599928280129556",
+   "type": 0,
+   "name": "🤖bot-commands",
+   "parent_id": "973548964966174770",
+   "position": 156,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1029000378366316624",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "975152634484903997",
+   "type": 0,
+   "name": "🤖rank-check",
+   "parent_id": "973548964966174770",
+   "position": 157,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1232298968688627722",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "975320359639347200",
+   "type": 0,
+   "name": "💎calls",
+   "parent_id": "973106983844577331",
+   "position": 145,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1226907539820642456",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "975368381794488351",
+   "type": 0,
+   "name": "🚩red-flags",
+   "parent_id": "973548816802390066",
+   "position": 162,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1190396148343644170",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "975406718659997798",
+   "type": 0,
+   "name": "📖lessons",
+   "parent_id": "1224507010595426415",
+   "position": 163,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "975552282169057341",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "975823463111618580",
+   "type": 0,
+   "name": "💀wallet-submission-reminder",
+   "parent_id": "973548816802390066",
+   "position": 161,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "992080170104127559",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "975858049321431101",
+   "type": 2,
+   "name": "Vibe",
+   "parent_id": "973548964966174770",
+   "position": 4,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "975858759060586567",
+   "type": 0,
+   "name": "👀todays-mints",
+   "parent_id": "973106983844577331",
+   "position": 146,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1029709674007769139",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "978961521415700490",
+   "type": 0,
+   "name": "🎊wls-won",
+   "parent_id": "973548964966174770",
+   "position": 154,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1021856584168644759",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1131299579430707241",
+   "type": 0,
+   "name": "airdrops",
+   "parent_id": "973106983844577331",
+   "position": 151,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1142136541955772608",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    }
+   ]
+  },
+  {
+   "id": "1194334956634251384",
+   "type": 4,
+   "name": "Public",
+   "parent_id": null,
+   "position": 0,
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1194335012280074370",
+   "type": 0,
+   "name": "🛍-circle-source",
+   "parent_id": "1243708037399576636",
+   "position": 40,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570062581048021023",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1504428214016016527",
+     "type": 0,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1194711209220517979",
+   "type": 0,
+   "name": "💰-server-success",
+   "parent_id": "1194334956634251384",
+   "position": 4,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569832049525653614",
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1194718631297290331",
+   "type": 0,
+   "name": "📚-retailers-list",
+   "parent_id": "1243871227471462420",
+   "position": 91,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1262909288561639525",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1204913693687676988",
+   "type": 0,
+   "name": "💻-softwares",
+   "parent_id": "1243863273007222795",
+   "position": 30,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1500866623756570848",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1218276537812521012",
+   "type": 0,
+   "name": "💬-general-chat",
+   "parent_id": "1243708037399576636",
+   "position": 44,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569978168998232154",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1224507010595426415",
+   "type": 4,
+   "name": "NFTs-Info",
+   "parent_id": null,
+   "position": 18,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1225583950441873469",
+   "type": 0,
+   "name": "🏠-members-leads",
+   "parent_id": "1243708037399576636",
+   "position": 42,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567594362819317923",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "956186823934230589",
+     "type": 1,
+     "allow": "134144",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233111022752235521",
+   "type": 0,
+   "name": "👉-get-roles",
+   "parent_id": "1294471093733556266",
+   "position": 20,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1544656264632737803",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "960648484162273301",
+     "type": 1,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116406216790016",
+   "type": 4,
+   "name": "Retail Arbitrage Leads",
+   "parent_id": null,
+   "position": 11,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116509295874171",
+   "type": 0,
+   "name": "🏬-tesco",
+   "parent_id": "1233116406216790016",
+   "position": 99,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1514023493660840127",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116567827382272",
+   "type": 0,
+   "name": "🏬-sainsburys",
+   "parent_id": "1233116406216790016",
+   "position": 102,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1566222101248221247",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116593001730138",
+   "type": 0,
+   "name": "🏬-boots",
+   "parent_id": "1233116406216790016",
+   "position": 100,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1470483534597587217",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116615600509000",
+   "type": 0,
+   "name": "🏬-superdrug",
+   "parent_id": "1233116406216790016",
+   "position": 101,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1495935452513828876",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116684064264434",
+   "type": 0,
+   "name": "🏬-bm",
+   "parent_id": "1233116406216790016",
+   "position": 106,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1548960819432390736",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116711570505809",
+   "type": 0,
+   "name": "🏬-home-bargains",
+   "parent_id": "1233116406216790016",
+   "position": 107,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1554097043704778835",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1233116904693174323",
+   "type": 0,
+   "name": "🏬-other-stores",
+   "parent_id": "1233116406216790016",
+   "position": 111,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1562659193994092627",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243705517935956019",
+   "type": 0,
+   "name": "⭐-announcements",
+   "parent_id": "1243708037399576636",
+   "position": 38,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569049204347904112",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1499391850702700608",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243705705463021639",
+   "type": 2,
+   "name": "Meeting Room",
+   "parent_id": "1243708037399576636",
+   "position": 0,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": "1555672236793532548",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    },
+    {
+     "id": "1499391850702700608",
+     "type": 0,
+     "allow": "36701968",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243706394075725919",
+   "type": 0,
+   "name": "💰-sales-success",
+   "parent_id": "1194334956634251384",
+   "position": 5,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567180556377006080",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243706993118679070",
+   "type": 0,
+   "name": "⚡-a2a-leads",
+   "parent_id": "1469345777254928514",
+   "position": 59,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1565561782502686810",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243708037399576636",
+   "type": 4,
+   "name": "Amazon FBA Hub",
+   "parent_id": null,
+   "position": 3,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243713205013053512",
+   "type": 0,
+   "name": "💬-hello",
+   "parent_id": "1194334956634251384",
+   "position": 2,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569068578924142677",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "277025721344",
+     "deny": "85899378752"
+    }
+   ]
+  },
+  {
+   "id": "1243859135485837393",
+   "type": 0,
+   "name": "🔐-ungates",
+   "parent_id": "1243871227471462420",
+   "position": 95,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1568578197719621673",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1479327372414287935",
+     "type": 1,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243863273007222795",
+   "type": 4,
+   "name": "Setup",
+   "parent_id": null,
+   "position": 2,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243870896897130537",
+   "type": 0,
+   "name": "❌-ip-brands",
+   "parent_id": "1243871227471462420",
+   "position": 92,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547944425915686965",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1243871227471462420",
+   "type": 4,
+   "name": "Resources",
+   "parent_id": null,
+   "position": 9,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1245846738829447349",
+   "type": 0,
+   "name": "💸-cashback",
+   "parent_id": "1243863273007222795",
+   "position": 31,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1500866637933449306",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1246789025986248795",
+   "type": 0,
+   "name": "📞-book-a-call",
+   "parent_id": "1294471093733556266",
+   "position": 21,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1500047937747554304",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "1050624"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1248771463029329970",
+   "type": 0,
+   "name": "💸-ebay-flips",
+   "parent_id": "1294462936353341471",
+   "position": 96,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1560306096852443147",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294476978287673344",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1048576",
+     "deny": "1024"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1258797398650654730",
+   "type": 0,
+   "name": "🏬-game",
+   "parent_id": "1233116406216790016",
+   "position": 109,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1383524074663448656",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1258797512953823322",
+   "type": 0,
+   "name": "🏬-currys",
+   "parent_id": "1233116406216790016",
+   "position": 110,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1511049145966792776",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1258797674417754202",
+   "type": 0,
+   "name": "🏬-smyths",
+   "parent_id": "1233116406216790016",
+   "position": 105,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1516804634516262922",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1258797868777607270",
+   "type": 0,
+   "name": "🏬-savers",
+   "parent_id": "1233116406216790016",
+   "position": 104,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1365362904924164096",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1262089627695841322",
+   "type": 0,
+   "name": "✂-equipment",
+   "parent_id": "1243863273007222795",
+   "position": 33,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1500866646779367554",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1262090231763435521",
+   "type": 0,
+   "name": "🔗-useful-links",
+   "parent_id": "1243871227471462420",
+   "position": 94,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547944434572722228",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1262126102617526393",
+   "type": 0,
+   "name": "📖-glossary",
+   "parent_id": "1243871227471462420",
+   "position": 93,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547944431280455731",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1267984759976624148",
+   "type": 0,
+   "name": "🏦-business-bank",
+   "parent_id": "1243863273007222795",
+   "position": 29,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1500866654022664334",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1267997184222298124",
+   "type": 0,
+   "name": "📋-checklist",
+   "parent_id": "1294471093733556266",
+   "position": 23,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1499819906617577512",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "294205639744",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "294205639744",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1268867629238456391",
+   "type": 0,
+   "name": "🔥-fba-deals",
+   "parent_id": "1243708037399576636",
+   "position": 45,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1565684102969954356",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1278286066549526582",
+   "type": 0,
+   "name": "🎫-current-events",
+   "parent_id": "1294463563607441550",
+   "position": 119,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1298392183501619222",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294462936353341471",
+   "type": 4,
+   "name": "Reselling Hub",
+   "parent_id": null,
+   "position": 10,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294476978287673344",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294463275320213564",
+   "type": 0,
+   "name": "🏷-personal-deals",
+   "parent_id": "1243708037399576636",
+   "position": 46,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1568975081600721028",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294463563607441550",
+   "type": 4,
+   "name": "Tickets Hub",
+   "parent_id": null,
+   "position": 12,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1294464027824488510",
+   "type": 0,
+   "name": "🧪-leads-review",
+   "parent_id": "1243708037399576636",
+   "position": 43,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1472739310980825311",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "1048576"
+    },
+    {
+     "id": "1204173306648068099",
+     "type": 1,
+     "allow": "2048",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "956186823934230589",
+     "type": 1,
+     "allow": "2048",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294467469452251216",
+   "type": 0,
+   "name": "🚨-alerts",
+   "parent_id": "1294463563607441550",
+   "position": 118,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1306027281323524217",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294467577707495497",
+   "type": 0,
+   "name": "📅-events-calendar",
+   "parent_id": "1294463563607441550",
+   "position": 117,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1297937929968287856",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294467751523389480",
+   "type": 0,
+   "name": "🎫-guide",
+   "parent_id": "1294463563607441550",
+   "position": 116,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1294471093733556266",
+   "type": 4,
+   "name": "Get Started",
+   "parent_id": null,
+   "position": 1,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1294473408205291601",
+   "type": 0,
+   "name": "🌍-disable-international-orders",
+   "parent_id": "1243863273007222795",
+   "position": 32,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1527241446304776245",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294473944971214880",
+   "type": 0,
+   "name": "📚-fba-guide",
+   "parent_id": "1294471093733556266",
+   "position": 22,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1538484912967917568",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "294205639744",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "294205639744",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1294638497843380349",
+   "type": 0,
+   "name": "💬-mentoring-chat",
+   "parent_id": "1469351203442921726",
+   "position": 54,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569474751577989162",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1297228283238420490",
+   "type": 0,
+   "name": "🔒-section3-prevention",
+   "parent_id": "1243871227471462420",
+   "position": 90,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1297244524195876915",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1297952224772882683",
+   "type": 0,
+   "name": "🏆-testimonials",
+   "parent_id": "1194334956634251384",
+   "position": 6,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1538484821318311946",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1302027635785863168",
+   "type": 0,
+   "name": "🎥-video-guides",
+   "parent_id": "1469351203442921726",
+   "position": 57,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1489275613314416782",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1319086915374288918",
+   "type": 0,
+   "name": "🏬-costco",
+   "parent_id": "1233116406216790016",
+   "position": 108,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1551249372979667055",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1328945422064025731",
+   "type": 0,
+   "name": "🔐private-restock-monitor",
+   "parent_id": "1526638357923500197",
+   "position": 73,
+   "topic": "Restocks",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1519458320598175837",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "66560",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1334309723230703729",
+   "type": 0,
+   "name": "🃏-pokemon-flips",
+   "parent_id": "1294462936353341471",
+   "position": 97,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1566896765335109796",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1294476978287673344",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "956186823934230589",
+     "type": 1,
+     "allow": "134144",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1345935290568544256",
+   "type": 4,
+   "name": "ACO - Botting",
+   "parent_id": null,
+   "position": 14,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1345935398685376625",
+   "type": 0,
+   "name": "🤖-active-flips",
+   "parent_id": "1345935290568544256",
+   "position": 142,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1372173257997946986",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1345935847538556949",
+   "type": 0,
+   "name": "🤖-aco-success",
+   "parent_id": "1345935290568544256",
+   "position": 143,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1378807914407526481",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1346511628899975219",
+   "type": 0,
+   "name": "🤖-aco-announcements",
+   "parent_id": "1345935290568544256",
+   "position": 140,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1378038309946790052",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1346511907569533029",
+   "type": 0,
+   "name": "🤖-terms-and-conditions",
+   "parent_id": "1345935290568544256",
+   "position": 141,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1346638867901448342",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1437438433034506382",
+   "type": 0,
+   "name": "📦-prep-center",
+   "parent_id": "1243863273007222795",
+   "position": 34,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1562185484757901344",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469330782391636180",
+   "type": 4,
+   "name": "Price Drop Monitors (legacy · hidden)",
+   "parent_id": null,
+   "position": 19,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332032629772494",
+   "type": 0,
+   "name": "🤖-argos",
+   "parent_id": "1469330782391636180",
+   "position": 168,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1522054065666658355",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332147931189421",
+   "type": 0,
+   "name": "🤖-boots",
+   "parent_id": "1469330782391636180",
+   "position": 167,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547630632924876835",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332204080468039",
+   "type": 0,
+   "name": "🤖-entertainer",
+   "parent_id": "1469330782391636180",
+   "position": 177,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1494619080328740947",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332243200741588",
+   "type": 0,
+   "name": "🤖-hamleys",
+   "parent_id": "1469330782391636180",
+   "position": 192,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332353540292618",
+   "type": 0,
+   "name": "🤖-holland-and-barret",
+   "parent_id": "1469330782391636180",
+   "position": 179,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1544409800274608129",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332399220592671",
+   "type": 0,
+   "name": "🤖-iherb",
+   "parent_id": "1469330782391636180",
+   "position": 189,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1539569669126619217",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332482343309362",
+   "type": 0,
+   "name": "🤖-lloyds-pharmacy",
+   "parent_id": "1469330782391636180",
+   "position": 178,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547511298785288253",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332613578883257",
+   "type": 0,
+   "name": "🤖-selfridges",
+   "parent_id": "1469330782391636180",
+   "position": 190,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1509110249741881454",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332680125452405",
+   "type": 0,
+   "name": "🤖-superdrug",
+   "parent_id": "1469330782391636180",
+   "position": 171,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1531444968122486857",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332722152640736",
+   "type": 0,
+   "name": "🤖-wilko",
+   "parent_id": "1469330782391636180",
+   "position": 188,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332784911880286",
+   "type": 0,
+   "name": "🤖-smyths",
+   "parent_id": "1469330782391636180",
+   "position": 170,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332832294928497",
+   "type": 0,
+   "name": "🤖-very",
+   "parent_id": "1469330782391636180",
+   "position": 185,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1538922232951349270",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332857057968129",
+   "type": 0,
+   "name": "🤖-currys",
+   "parent_id": "1469330782391636180",
+   "position": 173,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547577749559058463",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332931322450073",
+   "type": 0,
+   "name": "🤖-lookfantastic",
+   "parent_id": "1469330782391636180",
+   "position": 187,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547637601325023374",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469332994467827753",
+   "type": 0,
+   "name": "🤖-toysrus",
+   "parent_id": "1469330782391636180",
+   "position": 191,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333069118046343",
+   "type": 0,
+   "name": "🤖-notino",
+   "parent_id": "1469330782391636180",
+   "position": 184,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1538351455877070950",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333103867728075",
+   "type": 0,
+   "name": "🤖-studio",
+   "parent_id": "1469330782391636180",
+   "position": 181,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1546539483678380083",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333148247785513",
+   "type": 0,
+   "name": "🤖-houseoffraser",
+   "parent_id": "1469330782391636180",
+   "position": 180,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333180552187934",
+   "type": 0,
+   "name": "🤖-game",
+   "parent_id": "1469330782391636180",
+   "position": 183,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1546703116739682345",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333216480596048",
+   "type": 0,
+   "name": "🤖-everlast",
+   "parent_id": "1469330782391636180",
+   "position": 193,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547552873712193638",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333253386145802",
+   "type": 0,
+   "name": "🤖-evans-cycles",
+   "parent_id": "1469330782391636180",
+   "position": 194,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547663033734799471",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333315331948615",
+   "type": 0,
+   "name": "🤖-sports-direct",
+   "parent_id": "1469330782391636180",
+   "position": 182,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1509337904084947044",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333629791502437",
+   "type": 0,
+   "name": "🤖-justmylook",
+   "parent_id": "1469330782391636180",
+   "position": 186,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547612704506912839",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333674762698786",
+   "type": 0,
+   "name": "🤖-welleasy",
+   "parent_id": "1469330782391636180",
+   "position": 195,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1529405833518125058",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469333727137235088",
+   "type": 0,
+   "name": "🤖-beautizone",
+   "parent_id": "1469330782391636180",
+   "position": 196,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1542137134628995104",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334067567919290",
+   "type": 0,
+   "name": "🤖-dealberry",
+   "parent_id": "1469330782391636180",
+   "position": 197,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1480197323354275840",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334101931589712",
+   "type": 0,
+   "name": "🤖-corston",
+   "parent_id": "1469330782391636180",
+   "position": 198,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1541422745198530641",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334150438977749",
+   "type": 0,
+   "name": "🤖-trade-workwear",
+   "parent_id": "1469330782391636180",
+   "position": 199,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547623722788065351",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334189005340774",
+   "type": 0,
+   "name": "🤖-planet-organic",
+   "parent_id": "1469330782391636180",
+   "position": 200,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547714050698383513",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334279766016070",
+   "type": 0,
+   "name": "🤖-aquacadabra",
+   "parent_id": "1469330782391636180",
+   "position": 201,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547182686555345018",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334346656907346",
+   "type": 0,
+   "name": "🤖-john-lewis",
+   "parent_id": "1469330782391636180",
+   "position": 176,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334409248247868",
+   "type": 0,
+   "name": "🤖-qogita",
+   "parent_id": "1469330782391636180",
+   "position": 202,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547660272876003341",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469334430849171648",
+   "type": 0,
+   "name": "🤖-qogita-matched",
+   "parent_id": "1469330782391636180",
+   "position": 203,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1469345777254928514",
+   "type": 4,
+   "name": "A2A Hub",
+   "parent_id": null,
+   "position": 5,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "7882384636111952",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469346320572612815",
+   "type": 0,
+   "name": "⚡-a2a-keepa",
+   "parent_id": "1469345777254928514",
+   "position": 60,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570018124122562590",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1382358852233728020",
+     "type": 0,
+     "allow": "131072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469346608381427783",
+   "type": 0,
+   "name": "⚡-a2a-business",
+   "parent_id": "1469345777254928514",
+   "position": 61,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570109024622485506",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1382358852233728020",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469351203442921726",
+   "type": 4,
+   "name": "Mentoring Hub",
+   "parent_id": null,
+   "position": 4,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1469351395315421204",
+   "type": 0,
+   "name": "🌟-mentorship-updates",
+   "parent_id": "1469351203442921726",
+   "position": 51,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1568271983026896897",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1469351626056798238",
+   "type": 0,
+   "name": "💎-mentee-only-leads",
+   "parent_id": "1469351203442921726",
+   "position": 52,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1566840816339787829",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1504428214016016527",
+     "type": 0,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1469351699285278867",
+   "type": 2,
+   "name": "Mentoring Room",
+   "parent_id": "1469351203442921726",
+   "position": 1,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": "1560766934033760257",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "1050624"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469359262781145311",
+   "type": 0,
+   "name": "🤖-hot-uk-monitor",
+   "parent_id": "1194334956634251384",
+   "position": 9,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547722906241335448",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469359592441122817",
+   "type": 0,
+   "name": "📈-wholesale-leads",
+   "parent_id": "1469351203442921726",
+   "position": 53,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1526873904671621161",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1504428214016016527",
+     "type": 0,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1270437477559173281",
+     "type": 1,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1469402312140132485",
+   "type": 0,
+   "name": "🇪🇺-eu-command",
+   "parent_id": "1469345777254928514",
+   "position": 67,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1489638348112007259",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1421903593438580937",
+     "type": 1,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1469754613283422474",
+   "type": 0,
+   "name": "🤖-stock-checker",
+   "parent_id": "1233116406216790016",
+   "position": 98,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1470388612603576502",
+   "type": 0,
+   "name": "📊-wholesale-price-sheets",
+   "parent_id": "1469351203442921726",
+   "position": 55,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569607870700589057",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1504428214016016527",
+     "type": 0,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "1258893504499683420",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1470917549263683645",
+   "type": 2,
+   "name": "1 to 1",
+   "parent_id": "1469351203442921726",
+   "position": 2,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": "1528836020181925938",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "1050624"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1473839714883731641",
+   "type": 0,
+   "name": "🧾-accounting",
+   "parent_id": "1243863273007222795",
+   "position": 36,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547937881123848223",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1474447659116003451",
+   "type": 0,
+   "name": "💰-referral-system",
+   "parent_id": "1194334956634251384",
+   "position": 7,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1538484835922874369",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1479696660476199154",
+   "type": 0,
+   "name": "🛒-marketplace",
+   "parent_id": "1243708037399576636",
+   "position": 47,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569804547914866830",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1051648",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1487127703005167626",
+   "type": 0,
+   "name": "🤓-virtual-assistants",
+   "parent_id": "1469351203442921726",
+   "position": 56,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1488075311454093443",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1488852982987751564",
+   "type": 0,
+   "name": "🌐-social-media",
+   "parent_id": "1194334956634251384",
+   "position": 8,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569789171676090680",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1494427254602862662",
+   "type": 0,
+   "name": "🤖-home-bargains",
+   "parent_id": "1469330782391636180",
+   "position": 172,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547668704693850222",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1494730205174960278",
+   "type": 0,
+   "name": "🤖-costco",
+   "parent_id": "1469330782391636180",
+   "position": 174,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1547631767635361894",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1498623694254243885",
+   "type": 0,
+   "name": "🤝-sourcly",
+   "parent_id": "1469351203442921726",
+   "position": 58,
+   "topic": "Wholesale leads from our Sourcly partner — Mentorship members only.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1512429008040493239",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1499391850702700608",
+     "type": 0,
+     "allow": "274877910032",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498979569422831657",
+   "type": 4,
+   "name": "Wholesale Cohort 1",
+   "parent_id": null,
+   "position": 6,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "379968",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "388160",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498979570936840293",
+   "type": 0,
+   "name": "📚-cohort-resources",
+   "parent_id": "1498979569422831657",
+   "position": 69,
+   "topic": "Pinned: schedule, session recordings, supplier directory, templates",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1509799447968747681",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "379968",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "388160",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498979572287537283",
+   "type": 0,
+   "name": "💬-cohort-chat",
+   "parent_id": "1498979569422831657",
+   "position": 71,
+   "topic": "Main discussion for the 10 cohort members + Lewis",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1525172509429727293",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "388160",
+     "deny": "0"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "379968",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498979573797490730",
+   "type": 0,
+   "name": "📅-1-on-1-bookings",
+   "parent_id": "1498979569422831657",
+   "position": 70,
+   "topic": "Calendly link + weekly 1-on-1 booking confirmations",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1509862038187413645",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "388160",
+     "deny": "0"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "379968",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498979575399710722",
+   "type": 0,
+   "name": "🎯-weekly-homework",
+   "parent_id": "1498979569422831657",
+   "position": 72,
+   "topic": "Each week's action items + share your progress",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "379968",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "388160",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1498996808230109258",
+   "type": 0,
+   "name": "👋-welcome",
+   "parent_id": "1498979569422831657",
+   "position": 68,
+   "topic": "Start here — welcome message, schedule, how it works, pre-kickoff checklist.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1498996820750106755",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "125952",
+     "deny": "0"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "66624",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1507023827773816863",
+   "type": 4,
+   "name": "🛠️ Inner Circle Tools",
+   "parent_id": null,
+   "position": 8,
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023829388627977",
+   "type": 0,
+   "name": "📊-catalogue-scanner",
+   "parent_id": "1294471093733556266",
+   "position": 24,
+   "topic": "Catalogue Scanner — upload ASIN/EAN lists, get live profit + ROI + verdict in one go. Free for all members.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1522949810351636585",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1507023831770992753",
+   "type": 0,
+   "name": "🧮-fba-fee-calculator",
+   "parent_id": "1294471093733556266",
+   "position": 25,
+   "topic": "FBA Fee Calculator — plug in any ASIN + buy/sell price, get live referral + FBA fees from Amazon SP-API. VAT-aware. Free.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1507031346483036261",
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1507023834472120370",
+   "type": 0,
+   "name": "📈-bsr-calculator",
+   "parent_id": "1294471093733556266",
+   "position": 26,
+   "topic": "BSR Sales Calculator — estimate UK Amazon monthly sales from any Best Seller Rank. 30+ categories with confidence bands. Free.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1507031349108805743",
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023836590243991",
+   "type": 0,
+   "name": "🎯-target-calculator",
+   "parent_id": "1294471093733556266",
+   "position": 27,
+   "topic": "Target Calculator — work backwards from your monthly income target to required ROI, capital, and sourcing volume. Free.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1507031356679520416",
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1507023838796320769",
+   "type": 0,
+   "name": "🤖-sourcly-bot",
+   "parent_id": "1294471093733556266",
+   "position": 28,
+   "topic": "Sourcly Bot — /sourcly slash command in Discord. Live profit/ROI calc for any ASIN + buy/sell pair. Free.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1507031362631368826",
+   "permission_overwrites": [
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    }
+   ]
+  },
+  {
+   "id": "1507023841237667921",
+   "type": 0,
+   "name": "💰-profit-tracker",
+   "parent_id": "1507023827773816863",
+   "position": 80,
+   "topic": "Profit Tracker — per-ASIN net profit, margin, ROI from live SP-API sales data. Enter COG once, dashboard does the rest. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283534168752371",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023844022681670",
+   "type": 0,
+   "name": "📊-repricer",
+   "parent_id": "1507023827773816863",
+   "position": 81,
+   "topic": "Repricer — soft / medium / aggressive strategies per ASIN. 5-min Buy Box sampling, 7-day learning, auto-applies prices via SP-API. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283537243177101",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023847231324242",
+   "type": 0,
+   "name": "📦-inventory-tracker",
+   "parent_id": "1507023827773816863",
+   "position": 82,
+   "topic": "Inventory Tracker — log every order across OA · RA · Wholesale · A2A. Multi-account aggregation, monthly spend per source. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283540342902904",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023850033119449",
+   "type": 0,
+   "name": "🔓-ungate-database",
+   "parent_id": "1507023827773816863",
+   "position": 83,
+   "topic": "Ungate Database — verified UK brand ungate procedures + member-tested invoice templates. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1564213458944135189",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1479327372414287935",
+     "type": 1,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023852838977710",
+   "type": 0,
+   "name": "📱-mobile-app",
+   "parent_id": "1507023827773816863",
+   "position": 85,
+   "topic": "Inner Circle Mobile App — manage your FBA business on the go. iOS + Android (in app store approval). Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1507031379517509663",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023855355564093",
+   "type": 0,
+   "name": "🔄-reverse-research",
+   "parent_id": "1507023827773816863",
+   "position": 84,
+   "topic": "Reverse Research — paste any ASIN, we scan UK retailers to find where you can source it. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283547133476925",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023864553672785",
+   "type": 0,
+   "name": "🔎-ic-product-finder",
+   "parent_id": "1507023827773816863",
+   "position": 86,
+   "topic": "IC Product Finder — filter Amazon UK catalog by ROI, BSR, FBA fees, sales velocity. Powered by Keepa, branded for Inner Circle. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283550748840066",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023866948620368",
+   "type": 0,
+   "name": "⭐-review-tool",
+   "parent_id": "1507023827773816863",
+   "position": 87,
+   "topic": "Review Tool — auto-generates Amazon-compliant review request emails for your orders. Lift listing reviews without manual chasing. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283553726660728",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1507023869721186366",
+   "type": 0,
+   "name": "🧩-chrome-extension",
+   "parent_id": "1507023827773816863",
+   "position": 88,
+   "topic": "Companion Chrome Extension — live SP-API + Keepa overlay on every Amazon UK product page. Profit, Buy Box, sales velocity, fees — without leaving the browser. Pro tier.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283556771987628",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1510900108034576475",
+   "type": 0,
+   "name": "🏆-points-leaderboard",
+   "parent_id": "1243708037399576636",
+   "position": 48,
+   "topic": "🏆 Live tool leaderboard — earn points every time you use the tools. Top members win the monthly prize.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1566376321519452181",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1510972883629772891",
+   "type": 2,
+   "name": "📺-weekly-session",
+   "parent_id": "1498979569422831657",
+   "position": 3,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "bitrate": 64000,
+   "user_limit": 0,
+   "last_message_id": "1521251903043010600",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "1048576"
+    },
+    {
+     "id": "1498970242532118619",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1510978638596669593",
+   "type": 0,
+   "name": "🥶price-drop-matched-amazon",
+   "parent_id": "1469330782391636180",
+   "position": 169,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1511993258522447982",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1048576",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1048576",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1512000599149772820",
+   "type": 0,
+   "name": "🥶drop-scanner-other-retailers",
+   "parent_id": "1469330782391636180",
+   "position": 204,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1512000716196155432",
+   "type": 0,
+   "name": "🥶drop-scanner-qogita",
+   "parent_id": "1469330782391636180",
+   "position": 205,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1512013538166571121",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1515789105936597174",
+   "type": 0,
+   "name": "🤖-savers",
+   "parent_id": "1469330782391636180",
+   "position": 175,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1544550547980554253",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1516764670936088648",
+   "type": 0,
+   "name": "😇open-a-ticket",
+   "parent_id": "1194334956634251384",
+   "position": 10,
+   "topic": "Open a private support ticket with the team — tap the button below.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1559989261791535235",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "66560",
+     "deny": "2048"
+    }
+   ]
+  },
+  {
+   "id": "1518594509154553996",
+   "type": 0,
+   "name": "⚡-a2a-prime",
+   "parent_id": "1469345777254928514",
+   "position": 64,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569481718329512048",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1051648"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "66560",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1382358852233728020",
+     "type": 0,
+     "allow": "2048",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1519419419552514232",
+   "type": 0,
+   "name": "⚡a2a-in-house",
+   "parent_id": "1469345777254928514",
+   "position": 63,
+   "topic": "In-house deal finder (BETA)",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570107711755128925",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "7882384636111952",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1523634027385589860",
+   "type": 0,
+   "name": "💬-free-chat",
+   "parent_id": "1194334956634251384",
+   "position": 3,
+   "topic": "🎟️ 10 spots: first month half price → theinnercirclefba.com/offer/leads · one free lead every evening",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569773674729439276",
+   "permission_overwrites": [
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147814400",
+     "deny": "360777285696"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526568664348753961",
+   "type": 0,
+   "name": "🤖oa-ean-matched",
+   "parent_id": "1243708037399576636",
+   "position": 49,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570064983117668415",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526568752597041283",
+   "type": 0,
+   "name": "🤖oa-title-matched",
+   "parent_id": "1243708037399576636",
+   "position": 50,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1545566171032584205",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526638357923500197",
+   "type": 4,
+   "name": "🔒 Private Restock Monitor",
+   "parent_id": null,
+   "position": 7,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526869142093955225",
+   "type": 0,
+   "name": "⚡-eu-2-uk-a2a",
+   "parent_id": "1469345777254928514",
+   "position": 65,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1565194958279942296",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "7882384636111952",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526961186954940440",
+   "type": 0,
+   "name": "💰-funding-capital",
+   "parent_id": "1243863273007222795",
+   "position": 35,
+   "topic": "Vetted funding partners for growing your Amazon business. Partner links — not financial advice.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1526961387090481176",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1526969036858986561",
+   "type": 0,
+   "name": "🏛-company-formation",
+   "parent_id": "1243863273007222795",
+   "position": 37,
+   "topic": "Form your limited company to run your Amazon business properly. Some links are referrals.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1526969037903364301",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "1024",
+     "deny": "2048"
+    },
+    {
+     "id": "1294453302150434856",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1500043846627889293",
+     "type": 0,
+     "allow": "2147812352",
+     "deny": "360777287744"
+    }
+   ]
+  },
+  {
+   "id": "1527034072956796947",
+   "type": 0,
+   "name": "🔁-reimbursement-auditor",
+   "parent_id": "1507023827773816863",
+   "position": 89,
+   "topic": "Find the money Amazon owes you for lost/damaged FBA stock. Run it from your dashboard.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530283559669989607",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891755004133507",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "3072"
+    },
+    {
+     "id": "1491772502144192635",
+     "type": 0,
+     "allow": "117760",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1294482065965715476",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "66624",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1528719753462677504",
+   "type": 0,
+   "name": "🤖-hot-uk-deals-matched",
+   "parent_id": "1243708037399576636",
+   "position": 41,
+   "topic": "Auto-posted UK retail deals that our bot has checked actually sell on Amazon at a profit (≥20% ROI). If it is here, it has been verified.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570103628524560485",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1529105667481272420",
+   "type": 0,
+   "name": "restock-karan",
+   "parent_id": "1526638357923500197",
+   "position": 74,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1529105678428405903",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1204173306648068099",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1529424857610190958",
+   "type": 0,
+   "name": "restock-ajfba",
+   "parent_id": "1526638357923500197",
+   "position": 75,
+   "topic": "Private restock alerts. Add products with the button below.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1568233670257410110",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1529424863461118022",
+   "type": 0,
+   "name": "restock-lew",
+   "parent_id": "1526638357923500197",
+   "position": 76,
+   "topic": "Private restock alerts. Add products with the button below.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1529424866959429794",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1529857075054903377",
+   "type": 0,
+   "name": "🛍-oa-leads",
+   "parent_id": "1243708037399576636",
+   "position": 39,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569820807025139815",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "2048"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "133120",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1530021512432845070",
+   "type": 0,
+   "name": "restock-sk",
+   "parent_id": "1526638357923500197",
+   "position": 77,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530021514563555388",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "956186823934230589",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1530482701444845708",
+   "type": 0,
+   "name": "restock-bainz",
+   "parent_id": "1526638357923500197",
+   "position": 78,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1530482705169383446",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "527870866835374090",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1532396988685877279",
+   "type": 0,
+   "name": "🏬-poundland",
+   "parent_id": "1233116406216790016",
+   "position": 112,
+   "topic": "Automated Poundland leads — shelf-price drops from their full catalogue, twice daily. Poundland has no online shop: every price here IS the in-store price at 532 branches. Use the 📍 button to find your nearest stores.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1541019699603710084",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1532422892732678315",
+   "type": 0,
+   "name": "🏬-lidl",
+   "parent_id": "1233116406216790016",
+   "position": 113,
+   "topic": "Automated Lidl leads — shelf-price drops + branded weekly specials from their full catalogue, daily. Lidl has no online shop: every price here IS the in-store price.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1532422894242500749",
+   "type": 0,
+   "name": "🏬-heron-foods",
+   "parent_id": "1233116406216790016",
+   "position": 114,
+   "topic": "Automated Heron Foods leads — offer-line price drops, twice daily. B&Mu2019s sister chain, no online shop: every price IS the in-store price.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": null,
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1532699589562470474",
+   "type": 0,
+   "name": "⚡-in-house-fbm",
+   "parent_id": "1469345777254928514",
+   "position": 66,
+   "topic": "FBM / 3rd-party-fulfilled deals — higher risk, seller may cancel or run out. DYOR before buying.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570098708027154464",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "7882384636111952",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1540360029256024186",
+   "type": 0,
+   "name": "deal-filters-test",
+   "parent_id": null,
+   "position": 0,
+   "topic": "opt-in filter menu QA — private",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1546414938350817282",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1541124486378823890",
+   "type": 0,
+   "name": "retail-arb-leads",
+   "parent_id": "1233116406216790016",
+   "position": 115,
+   "topic": "Automated Retail Arbitrage leads. Every price here is an IN-STORE shelf price from a chain that does not sell online. Profit-checked against live Amazon data before posting. The store name is shown on each lead.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1565710330091540481",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461635229548614",
+   "type": 4,
+   "name": "🏷️ Price Drop Monitors",
+   "parent_id": null,
+   "position": 13,
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461638190993458",
+   "type": 0,
+   "name": "🏷️-home-bargains",
+   "parent_id": "1541461635229548614",
+   "position": 121,
+   "topic": "Raw price drops from home-bargains. No ASIN matching — check them yourself. Every row so far has been 50%+ off.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567222176694673491",
+   "permission_overwrites": [
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461640828944384",
+   "type": 0,
+   "name": "🏷️-b-and-m",
+   "parent_id": "1541461635229548614",
+   "position": 122,
+   "topic": "Raw price drops from b-and-m. No ASIN matching — check them yourself.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569940080657965087",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461647237849211",
+   "type": 0,
+   "name": "🏷️-boots",
+   "parent_id": "1541461635229548614",
+   "position": 123,
+   "topic": "Raw price drops from boots. No ASIN matching — check them yourself.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569970287989231699",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461650274648185",
+   "type": 0,
+   "name": "🏷️-argos",
+   "parent_id": "1541461635229548614",
+   "position": 124,
+   "topic": "Raw price drops from argos. No ASIN matching — check them yourself. No was-price captured yet.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570106194125791366",
+   "permission_overwrites": [
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461652929642557",
+   "type": 0,
+   "name": "🏷️-currys",
+   "parent_id": "1541461635229548614",
+   "position": 125,
+   "topic": "Raw price drops from currys. No ASIN matching — check them yourself. No was-price captured yet.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570091090223177809",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541461656494932009",
+   "type": 0,
+   "name": "🏷️-john-lewis",
+   "parent_id": "1541461635229548614",
+   "position": 126,
+   "topic": "Raw price drops from john-lewis. No ASIN matching — check them yourself. No was-price captured yet.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570106208608845974",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1541478566259069098",
+   "type": 0,
+   "name": "🏷️-costco",
+   "parent_id": "1541461635229548614",
+   "position": 127,
+   "topic": "Raw price drops from Costco. No ASIN matching.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570000478845272075",
+   "permission_overwrites": [
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1542083582258970684",
+   "type": 0,
+   "name": "🏷️-smyths",
+   "parent_id": "1541461635229548614",
+   "position": 130,
+   "topic": "Raw Smyths Toys price drops — no Amazon matching. 30%+ off.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570076002930131046",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1542108138214264852",
+   "type": 0,
+   "name": "🏷️-savers",
+   "parent_id": "1541461635229548614",
+   "position": 129,
+   "topic": "Savers price falls — spotted by our own price tracking. Savers publishes no sale prices, so nothing here is an advertised discount.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570106176362913835",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1543869031646240771",
+   "type": 0,
+   "name": "🏷️-sports-direct",
+   "parent_id": "1541461635229548614",
+   "position": 131,
+   "topic": "Sports Direct price drops — 50%+ off. Clothing is filtered out automatically.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1543876748477988905",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1543869036276744192",
+   "type": 0,
+   "name": "🏷️-lookfantastic",
+   "parent_id": "1541461635229548614",
+   "position": 132,
+   "topic": "Lookfantastic price drops — 30%+ off beauty and skincare.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570106182637723801",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1543871319572221973",
+   "type": 0,
+   "name": "⚡-a2a-business-in-house",
+   "parent_id": "1469345777254928514",
+   "position": 62,
+   "topic": "PRIVATE bake-off vs Adam CH2 — our Business A2A feed",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570108879818203208",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1543892483413381151",
+   "type": 0,
+   "name": "🏷️-studio",
+   "parent_id": "1541461635229548614",
+   "position": 133,
+   "topic": "Studio price drops — 45%+ off. Biggest store in the feed by volume.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569743833338609725",
+   "permission_overwrites": [
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517547673681526823",
+     "type": 1,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1543898640735801404",
+   "type": 0,
+   "name": "🏷️-lloyds-pharmacy",
+   "parent_id": "1541461635229548614",
+   "position": 134,
+   "topic": "Lloyds Pharmacy price drops — 20%+ off. Shallow discounter, low floor.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569849515182129213",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1543909655347200040",
+   "type": 0,
+   "name": "🏷️-the-entertainer",
+   "parent_id": "1541461635229548614",
+   "position": 135,
+   "topic": "The Entertainer price drops — 30%+ off toys.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570060886792732795",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1544967605675360268",
+   "type": 0,
+   "name": "🏬-asda",
+   "parent_id": "1233116406216790016",
+   "position": 103,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1560736695316385843",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1049600"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "3072",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1049600",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1547589015828430918",
+   "type": 0,
+   "name": "🧪-hot-eu-deals",
+   "parent_id": "1541461635229548614",
+   "position": 139,
+   "topic": "PRACTICE CHANNEL. EU community deals (mydealz DE, Dealabs FR, Chollometro ES, Preisjaeger AT) verified against Amazon UK. Prices are restated as UK LANDED cost (over £135 adds 20% import VAT, ~5% duty, carrier handling and shipping). AliExpress excluded; Amazon excluded as the EU A2A bot already covers it. Hidden from members while we find out whether it produces anything worth having.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567684734761308221",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    }
+   ]
+  },
+  {
+   "id": "1549089403568267264",
+   "type": 0,
+   "name": "🏷️-justmylook",
+   "parent_id": "1541461635229548614",
+   "position": 136,
+   "topic": "Raw retailer price drops — no Amazon match, no profit claim. Check SAS before you buy.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1563205716423213129",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1549302168497160202",
+   "type": 0,
+   "name": "🏷️-game",
+   "parent_id": "1541461635229548614",
+   "position": 128,
+   "topic": "GAME clearance & price drops — raw retailer drops, no ASIN match. Check SAS before buying.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569774012697944133",
+   "permission_overwrites": [
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1549415723284168896",
+   "type": 0,
+   "name": "✅-drops-that-land",
+   "parent_id": "1541461635229548614",
+   "position": 120,
+   "topic": "Price drops whose EAN matched an Amazon listing AND passed the profit / ROI / velocity gates. Every other drop stays in its retailer channel with its verdict on the post.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1570098490464538795",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1551574670770184273",
+   "type": 0,
+   "name": "🏷️-sainsburys",
+   "parent_id": "1541461635229548614",
+   "position": 137,
+   "topic": "Sainsbury's non-food clearance & price drops — raw retailer drops, no ASIN match. Check SAS before buying.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569909889214455831",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1551594896710963310",
+   "type": 0,
+   "name": "staff-chat",
+   "parent_id": null,
+   "position": 1,
+   "topic": null,
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1555594051393298515",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1294477757329313813",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1551621852735086793",
+   "type": 0,
+   "name": "restock-jenk135",
+   "parent_id": "1526638357923500197",
+   "position": 79,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1551621856983912449",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1414223062378745938",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1551967825298718780",
+   "type": 0,
+   "name": "ticket-beck",
+   "parent_id": "1194334956634251384",
+   "position": 17,
+   "topic": "🎫 Support ticket · opener:1550515644309573692 (Beck) · Tap 🔒 Close Ticket when it's resolved.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569289608439664701",
+   "permission_overwrites": [
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1550515644309573692",
+     "type": 1,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1421903593438580937",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1555258769448108055",
+   "type": 0,
+   "name": "ticket-esh",
+   "parent_id": "1194334956634251384",
+   "position": 18,
+   "topic": "🎫 Support ticket · opener:1491865973031043073 (ESH) · Tap 🔒 Close Ticket when it's resolved.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567293082221944953",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1421903593438580937",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1491865973031043073",
+     "type": 1,
+     "allow": "117824",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1559988952021213196",
+   "type": 0,
+   "name": "ticket-yassar",
+   "parent_id": "1194334956634251384",
+   "position": 19,
+   "topic": "🎫 Support ticket · opener:1521137349138972756 (yassar) · Tap 🔒 Close Ticket when it's resolved.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567473809446019174",
+   "permission_overwrites": [
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1521137349138972756",
+     "type": 1,
+     "allow": "117824",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    },
+    {
+     "id": "1421903593438580937",
+     "type": 1,
+     "allow": "126016",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1560296449202454598",
+   "type": 0,
+   "name": "🏷️-tesco",
+   "parent_id": "1541461635229548614",
+   "position": 138,
+   "topic": "Tesco price drops from our affiliate feed (CJ). Each line is live-checked against Amazon (Buy Box, fees, profit/ROI) before it posts, so only lines that clear the floors appear. Always re-check before buying.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569647943701766246",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891752164462634",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773519690731520",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "173821550535901185",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1243707651553104014",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1517891756941643867",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "767793150000889917",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "1517891759873458236",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    },
+    {
+     "id": "1491773262894731325",
+     "type": 0,
+     "allow": "1024",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1567952628334198796",
+   "type": 0,
+   "name": "restock-otto-hightower",
+   "parent_id": "1526638357923500197",
+   "position": 206,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1567952631517814795",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1531641018078859275",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1569104737960329306",
+   "type": 0,
+   "name": "restock-skkhan",
+   "parent_id": "1526638357923500197",
+   "position": 207,
+   "topic": "Private restock alerts. Add products with /watch.",
+   "nsfw": false,
+   "rate_limit_per_user": 0,
+   "last_message_id": "1569104741450121397",
+   "permission_overwrites": [
+    {
+     "id": "1491770688288329969",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    },
+    {
+     "id": "973106983844577330",
+     "type": 0,
+     "allow": "0",
+     "deny": "1024"
+    },
+    {
+     "id": "1536440113352024195",
+     "type": 1,
+     "allow": "68608",
+     "deny": "0"
+    }
+   ]
+  },
+  {
+   "id": "1569531063271694417",
+   "type": 20,
+   "name": "server-hub",
+   "parent_id": null,
+   "position": 0,
+   "permission_overwrites": []
+  }
+ ]
+}

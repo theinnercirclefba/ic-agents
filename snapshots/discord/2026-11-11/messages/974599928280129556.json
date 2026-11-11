@@ -1,0 +1,5010 @@
+[
+ {
+  "id": "975871211722641519",
+  "at": "2022-05-16T21:23:47.685000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#974640214427439135>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975871557987610705",
+  "at": "2022-05-16T21:25:10.241000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "Roles | {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975871558440599643",
+  "at": "2022-05-16T21:25:10.349000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975871562869784616",
+  "at": "2022-05-16T21:25:11.405000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975871642234413066",
+  "at": "2022-05-16T21:25:30.327000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "#E13B18",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975871642750312488",
+  "at": "2022-05-16T21:25:30.450000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975872021089103932",
+  "at": "2022-05-16T21:27:00.653000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "You took too long, goodbye!",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872096741781515",
+  "at": "2022-05-16T21:27:18.690000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872097605808189",
+  "at": "2022-05-16T21:27:18.896000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872134419210350",
+  "at": "2022-05-16T21:27:27.673000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#974640214427439135>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872134771540008",
+  "at": "2022-05-16T21:27:27.757000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#974640214427439135>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872161325645824",
+  "at": "2022-05-16T21:27:34.088000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "Roles | {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872161430523907",
+  "at": "2022-05-16T21:27:34.113000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872185426128926",
+  "at": "2022-05-16T21:27:39.834000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "#E13B18",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872185841356861",
+  "at": "2022-05-16T21:27:39.933000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975872398211559524",
+  "at": "2022-05-16T21:28:30.566000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟢 grinder - future millionaire",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872462682198016",
+  "at": "2022-05-16T21:28:45.937000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975872531640778782",
+  "at": "2022-05-16T21:29:02.378000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟣 giveaways lover",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872631859466250",
+  "at": "2022-05-16T21:29:26.272000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔵 gets purged",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872654840053770",
+  "at": "2022-05-16T21:29:31.751000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975872655964131388",
+  "at": "2022-05-16T21:29:32.019000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975873200653213737",
+  "at": "2022-05-16T21:31:41.883000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873201269780480",
+  "at": "2022-05-16T21:31:42.030000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873218948759574",
+  "at": "2022-05-16T21:31:46.245000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#974640214427439135>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873219426934816",
+  "at": "2022-05-16T21:31:46.359000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#974640214427439135>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873297524871188",
+  "at": "2022-05-16T21:32:04.979000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975873394107117638",
+  "at": "2022-05-16T21:32:28.006000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "Roles: | React to get your roles {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873396648845332",
+  "at": "2022-05-16T21:32:28.612000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873428596879390",
+  "at": "2022-05-16T21:32:36.229000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "#E13B18",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873428919824385",
+  "at": "2022-05-16T21:32:36.306000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975873572021084190",
+  "at": "2022-05-16T21:33:10.424000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟢 grinder - future millionaire (Get grinding alerts)",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873693156778026",
+  "at": "2022-05-16T21:33:39.305000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟣 giveaways lover (notifies you for every giveaway)",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873809229946942",
+  "at": "2022-05-16T21:34:06.979000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔵 gets purged (notifies you for any purges of wallet submissions)",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873838351015987",
+  "at": "2022-05-16T21:34:13.922000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975873839584141432",
+  "at": "2022-05-16T21:34:14.216000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975874039933448242",
+  "at": "2022-05-16T21:35:01.983000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975874596693741599",
+  "at": "2022-05-16T21:37:14.725000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874597415161887",
+  "at": "2022-05-16T21:37:14.897000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874612132978759",
+  "at": "2022-05-16T21:37:18.406000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975874617627516961",
+  "at": "2022-05-16T21:37:19.716000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#974640214427439135>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874618839674920",
+  "at": "2022-05-16T21:37:20.005000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#974640214427439135>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874718991261766",
+  "at": "2022-05-16T21:37:43.883000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "React to get your roles | {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874719440076820",
+  "at": "2022-05-16T21:37:43.990000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874750725361755",
+  "at": "2022-05-16T21:37:51.449000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "#E13B18",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975874750998007839",
+  "at": "2022-05-16T21:37:51.514000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975875035136938055",
+  "at": "2022-05-16T21:38:59.258000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟢 grinder - future millionaire",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975875108033937468",
+  "at": "2022-05-16T21:39:16.638000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔴  giveaways lover",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975875143693905941",
+  "at": "2022-05-16T21:39:25.140000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔵 gets purged",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975875158571094086",
+  "at": "2022-05-16T21:39:28.687000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975875159653253180",
+  "at": "2022-05-16T21:39:28.945000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975875629134274590",
+  "at": "2022-05-16T21:41:20.878000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975876112053841982",
+  "at": "2022-05-16T21:43:16.015000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975876233424433232",
+  "at": "2022-05-16T21:43:44.952000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?reactionrole make",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876233839673404",
+  "at": "2022-05-16T21:43:45.051000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Hello. Which channel would you like the message to be in?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876287912615966",
+  "at": "2022-05-16T21:43:57.943000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<#974640214427439135>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876288248172594",
+  "at": "2022-05-16T21:43:58.023000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the channel is <#974640214427439135>. What would you like the message to say? Use a | to separate the title from the description, like so\n ```This is a title | this is the description```\nYou can also type `{roles}` to have it replaced with a list of each emoji and its associated role.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876331759882360",
+  "at": "2022-05-16T21:44:08.397000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "React to get your roles | {roles}",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876332154146916",
+  "at": "2022-05-16T21:44:08.491000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, I got a title and a description, would you like the message to have a color? Respond with the hex code or 'none' to skip.\nNot sure what a hex code is? Check out <https://htmlcolorcodes.com/color-picker/>.",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876371643518996",
+  "at": "2022-05-16T21:44:17.906000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "#E13B18",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876372100710531",
+  "at": "2022-05-16T21:44:18.015000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "Alright, the message will look like this. Next up we will add roles\nThe format for adding roles is emoji then the name of the role. When you're done, type 'done'\n**Example:** ```:smile: league of legends```",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975876405806121071",
+  "at": "2022-05-16T21:44:26.051000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟢 grinder - future millionaire",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876434667139092",
+  "at": "2022-05-16T21:44:32.932000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔴  giveaways lover",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876458788585532",
+  "at": "2022-05-16T21:44:38.683000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🔵 gets purged",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876545715515414",
+  "at": "2022-05-16T21:44:59.408000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "🟡 degen",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876576312971325",
+  "at": "2022-05-16T21:45:06.703000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "done",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "975876577692889098",
+  "at": "2022-05-16T21:45:07.032000+00:00",
+  "author": "Carl-bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975876989846159480",
+  "at": "2022-05-16T21:46:45.297000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975877632199630888",
+  "at": "2022-05-16T21:49:18.446000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=vKcQgTNKq54&list=RDEM4Vcnk6HhmTAul4aO-nFE1g&start_radio=1",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975877635316019200",
+  "at": "2022-05-16T21:49:19.189000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975877641427095623",
+  "at": "2022-05-16T21:49:20.646000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975878281435947078",
+  "at": "2022-05-16T21:51:53.236000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975879016697454622",
+  "at": "2022-05-16T21:54:48.536000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975879909803184179",
+  "at": "2022-05-16T21:58:21.469000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975880510507204640",
+  "at": "2022-05-16T22:00:44.688000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975881215582277642",
+  "at": "2022-05-16T22:03:32.791000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "975882123678449714",
+  "at": "2022-05-16T22:07:09.298000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976091724730470490",
+  "at": "2022-05-17T12:00:02.083000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976091738181599232",
+  "at": "2022-05-17T12:00:05.290000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976091742505951312",
+  "at": "2022-05-17T12:00:06.321000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976454135408893992",
+  "at": "2022-05-18T12:00:07.522000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976454137988395008",
+  "at": "2022-05-18T12:00:08.137000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976454146762866698",
+  "at": "2022-05-18T12:00:10.229000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976454148595793921",
+  "at": "2022-05-18T12:00:10.666000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976474019702398996",
+  "at": "2022-05-18T13:19:08.307000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976474113545740288",
+  "at": "2022-05-18T13:19:30.681000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "Skeleton Civilisation",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "976616200396222474",
+  "at": "2022-05-18T22:44:06.826000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976616437080809482",
+  "at": "2022-05-18T22:45:03.256000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976616461013516359",
+  "at": "2022-05-18T22:45:08.962000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976616512460820500",
+  "at": "2022-05-18T22:45:21.228000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976616595122176060",
+  "at": "2022-05-18T22:45:40.936000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976621253899190284",
+  "at": "2022-05-18T23:04:11.675000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976621480018325584",
+  "at": "2022-05-18T23:05:05.586000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976816507306803261",
+  "at": "2022-05-19T12:00:03.715000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976816518245523507",
+  "at": "2022-05-19T12:00:06.323000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "976816525937893426",
+  "at": "2022-05-19T12:00:08.157000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977178903091241030",
+  "at": "2022-05-20T12:00:05.603000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977178924645769217",
+  "at": "2022-05-20T12:00:10.742000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977273250239381504",
+  "at": "2022-05-20T18:14:59.716000+00:00",
+  "author": "fury_k1ng",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=bSasFioVIvo&ab_channel=BBCCVEVO",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977273261027115028",
+  "at": "2022-05-20T18:15:02.288000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977273379872710726",
+  "at": "2022-05-20T18:15:30.623000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977390695625142272",
+  "at": "2022-05-21T02:01:40.878000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "<:yay:585696613507399692> **GIVEAWAY ENDED** <:yay:585696613507399692>",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977391532355227651",
+  "at": "2022-05-21T02:05:00.370000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "No valid entrants, so a winner could not be determined!",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977549284314591273",
+  "at": "2022-05-21T12:31:51.368000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977551366996230164",
+  "at": "2022-05-21T12:40:07.918000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977551481895018496",
+  "at": "2022-05-21T12:40:35.312000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977551558986313818",
+  "at": "2022-05-21T12:40:53.692000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977551748451422269",
+  "at": "2022-05-21T12:41:38.864000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977551874339270726",
+  "at": "2022-05-21T12:42:08.878000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977552428171943966",
+  "at": "2022-05-21T12:44:20.922000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977552568932777994",
+  "at": "2022-05-21T12:44:54.482000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977552600146771968",
+  "at": "2022-05-21T12:45:01.924000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977552781097451580",
+  "at": "2022-05-21T12:45:45.066000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977552943349919774",
+  "at": "2022-05-21T12:46:23.750000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977553684219195492",
+  "at": "2022-05-21T12:49:20.387000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977553726359367722",
+  "at": "2022-05-21T12:49:30.434000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977669885918343168",
+  "at": "2022-05-21T20:31:05.031000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?battle clasic",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977669887973552129",
+  "at": "2022-05-21T20:31:05.521000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977670002318639134",
+  "at": "2022-05-21T20:31:32.783000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "wtf",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977670712426893403",
+  "at": "2022-05-21T20:34:22.086000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?profile",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977670713660039248",
+  "at": "2022-05-21T20:34:22.380000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977670762427187252",
+  "at": "2022-05-21T20:34:34.007000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671190791454752",
+  "at": "2022-05-21T20:36:16.137000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "?battle",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671209498054726",
+  "at": "2022-05-21T20:36:20.597000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671245229355058",
+  "at": "2022-05-21T20:36:29.116000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@&975869544314855494>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671257908740149",
+  "at": "2022-05-21T20:36:32.139000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "AYOOOO",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671264128872509",
+  "at": "2022-05-21T20:36:33.622000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "JOIN",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671334886789190",
+  "at": "2022-05-21T20:36:50.492000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "lets make this one just a test",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671463832264746",
+  "at": "2022-05-21T20:37:21.235000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671590789664788",
+  "at": "2022-05-21T20:37:51.504000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671675426517032",
+  "at": "2022-05-21T20:38:11.683000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671685681590272",
+  "at": "2022-05-21T20:38:14.128000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "@hereu ready?",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671708100161606",
+  "at": "2022-05-21T20:38:19.473000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "👀",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671719227633716",
+  "at": "2022-05-21T20:38:22.126000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671748701028494",
+  "at": "2022-05-21T20:38:29.153000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@&975869544314855494>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671789113135134",
+  "at": "2022-05-21T20:38:38.788000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671853244043384",
+  "at": "2022-05-21T20:38:54.078000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671880414756874",
+  "at": "2022-05-21T20:39:00.556000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "looooooool",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671906599763968",
+  "at": "2022-05-21T20:39:06.799000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@960648484162273301> noob",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977671916993261599",
+  "at": "2022-05-21T20:39:09.277000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977671980738289724",
+  "at": "2022-05-21T20:39:24.475000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977672022748430416",
+  "at": "2022-05-21T20:39:34.491000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@303246322671026178> <a:RLO_Big_Kek:962927960334139422>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672044529479750",
+  "at": "2022-05-21T20:39:39.684000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977672108194803712",
+  "at": "2022-05-21T20:39:54.863000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977672108605841429",
+  "at": "2022-05-21T20:39:54.961000+00:00",
+  "author": "Rumble Royale",
+  "bot": true,
+  "content": "<@233349721492684801>",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977672120442159155",
+  "at": "2022-05-21T20:39:57.783000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<@233349721492684801> 👀",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672178969493605",
+  "at": "2022-05-21T20:40:11.737000+00:00",
+  "author": "degenfrog_",
+  "bot": false,
+  "content": "noobs",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672180060004413",
+  "at": "2022-05-21T20:40:11.997000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "<@972218233006481520> has reached level **1**. GG!",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672512949325884",
+  "at": "2022-05-21T20:41:31.364000+00:00",
+  "author": "n1mig",
+  "bot": false,
+  "content": "ez",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672568771313794",
+  "at": "2022-05-21T20:41:44.673000+00:00",
+  "author": "n1mig",
+  "bot": false,
+  "content": "where is my nft",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672626661097582",
+  "at": "2022-05-21T20:41:58.475000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "<a:RLO_Big_Kek:962927960334139422>",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672627458023434",
+  "at": "2022-05-21T20:41:58.665000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "<@767793150000889917> has reached level **23**. GG!",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977672683435208714",
+  "at": "2022-05-21T20:42:12.011000+00:00",
+  "author": "n1mig",
+  "bot": false,
+  "content": "rug",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "977708831146651708",
+  "at": "2022-05-21T23:05:50.297000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977708998348398602",
+  "at": "2022-05-21T23:06:30.161000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977903658412957727",
+  "at": "2022-05-22T12:00:00.737000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977903660984066078",
+  "at": "2022-05-22T12:00:01.350000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "977920426732814386",
+  "at": "2022-05-22T13:06:38.616000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978266066948087860",
+  "at": "2022-05-23T12:00:05.665000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978266085159739412",
+  "at": "2022-05-23T12:00:10.007000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978628449633701888",
+  "at": "2022-05-24T12:00:04.430000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978628451764404234",
+  "at": "2022-05-24T12:00:04.938000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978702640504524840",
+  "at": "2022-05-24T16:54:52.912000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "Vote Booster: Vote now for a 10% boost. <https://arcane.bot/vote>",
+  "attachments": [
+   "https://cdn.discordapp.com/attachments/974599928280129556/978702643482492928/767793150000889917_rank.jpg?ex=6af5469d&is=6af3f51d&hm=95d95eb0a9989227e3b8939147d8e296a439c8ca9db9430ec624b9ebf6b61266&"
+  ],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "978702716228472922",
+  "at": "2022-05-24T16:55:10.966000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "Vote Booster: Vote now for a 10% boost. <https://arcane.bot/vote>",
+  "attachments": [
+   "https://cdn.discordapp.com/attachments/974599928280129556/978702719567134770/233349721492684801_rank.jpg?ex=6af546af&is=6af3f52f&hm=cbd7f7fa29abb7e04f933887f1d840b84a0835c2fc1b501961b2d95600ebadb8&"
+  ],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "978702755659149372",
+  "at": "2022-05-24T16:55:20.367000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "Vote Booster: Vote now for a 10% boost. <https://arcane.bot/vote>",
+  "attachments": [
+   "https://cdn.discordapp.com/attachments/974599928280129556/978702758578372729/234372575961153536_rank.jpg?ex=6af546b9&is=6af3f539&hm=b42d105a926714b4dc39c679fe790f39cc97344c024b5391047c824fe5ee5258&"
+  ],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "978702792514469978",
+  "at": "2022-05-24T16:55:29.154000+00:00",
+  "author": "Arcane",
+  "bot": true,
+  "content": "Vote Booster: Vote now for a 10% boost. <https://arcane.bot/vote>",
+  "attachments": [
+   "https://cdn.discordapp.com/attachments/974599928280129556/978702796029304912/303246322671026178_rank.jpg?ex=6af546c1&is=6af3f541&hm=8baf1476cb075e39976f5f612954e07beb832f842e768c1f703b4667d15468ad&"
+  ],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "978744181063299143",
+  "at": "2022-05-24T19:39:56.953000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978780732694597663",
+  "at": "2022-05-24T22:05:11.541000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978780933983445022",
+  "at": "2022-05-24T22:05:59.532000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "978781093996167188",
+  "at": "2022-05-24T22:06:37.682000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979016061099835432",
+  "at": "2022-05-25T13:40:18.205000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979016064400769114",
+  "at": "2022-05-25T13:40:18.992000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979016071266856971",
+  "at": "2022-05-25T13:40:20.629000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979017286516084796",
+  "at": "2022-05-25T13:45:10.367000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979018142896500786",
+  "at": "2022-05-25T13:48:34.544000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979018636440244224",
+  "at": "2022-05-25T13:50:32.214000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979019343104966656",
+  "at": "2022-05-25T13:53:20.696000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979020260109844520",
+  "at": "2022-05-25T13:56:59.327000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979021045497487380",
+  "at": "2022-05-25T14:00:06.578000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979021810274279504",
+  "at": "2022-05-25T14:03:08.915000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979022556902326272",
+  "at": "2022-05-25T14:06:06.925000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979022876931944450",
+  "at": "2022-05-25T14:07:23.226000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979023688781410334",
+  "at": "2022-05-25T14:10:36.786000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979024486399623219",
+  "at": "2022-05-25T14:13:46.953000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979025413449846794",
+  "at": "2022-05-25T14:17:27.979000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979026114112544799",
+  "at": "2022-05-25T14:20:15.030000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979026820416569374",
+  "at": "2022-05-25T14:23:03.426000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979027723097874453",
+  "at": "2022-05-25T14:26:38.642000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979028290645946448",
+  "at": "2022-05-25T14:28:53.956000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979029107314655304",
+  "at": "2022-05-25T14:32:08.665000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979029850096562196",
+  "at": "2022-05-25T14:35:05.758000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979030807165411328",
+  "at": "2022-05-25T14:38:53.941000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979031653043302401",
+  "at": "2022-05-25T14:42:15.614000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979031682285973545",
+  "at": "2022-05-25T14:42:22.586000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979036716511932437",
+  "at": "2022-05-25T15:02:22.839000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046184045908018",
+  "at": "2022-05-25T15:40:00.075000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046188022124564",
+  "at": "2022-05-25T15:40:01.023000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046189372682260",
+  "at": "2022-05-25T15:40:01.345000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046190702264371",
+  "at": "2022-05-25T15:40:01.662000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046204556054538",
+  "at": "2022-05-25T15:40:04.965000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979046395707285508",
+  "at": "2022-05-25T15:40:50.539000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979051429551550464",
+  "at": "2022-05-25T16:00:50.701000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979353235242512434",
+  "at": "2022-05-26T12:00:06.785000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979353244537081866",
+  "at": "2022-05-26T12:00:09.001000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979445653631549440",
+  "at": "2022-05-26T18:07:21.046000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979446828992987136",
+  "at": "2022-05-26T18:12:01.274000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447117837926410",
+  "at": "2022-05-26T18:13:10.140000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447222640967680",
+  "at": "2022-05-26T18:13:35.127000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447329549586472",
+  "at": "2022-05-26T18:14:00.616000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447405881725028",
+  "at": "2022-05-26T18:14:18.815000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447858262581278",
+  "at": "2022-05-26T18:16:06.671000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979447953083207720",
+  "at": "2022-05-26T18:16:29.278000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979448075053596723",
+  "at": "2022-05-26T18:16:58.358000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979451959939575849",
+  "at": "2022-05-26T18:32:24.587000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979487282719510529",
+  "at": "2022-05-26T20:52:46.194000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979487285689069579",
+  "at": "2022-05-26T20:52:46.902000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979487292890689536",
+  "at": "2022-05-26T20:52:48.619000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979487293947666483",
+  "at": "2022-05-26T20:52:48.871000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979487309206544414",
+  "at": "2022-05-26T20:52:52.509000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979488525542096959",
+  "at": "2022-05-26T20:57:42.506000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979489380496457729",
+  "at": "2022-05-26T21:01:06.343000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979489873905975327",
+  "at": "2022-05-26T21:03:03.981000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979490580327452722",
+  "at": "2022-05-26T21:05:52.405000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979491494010433556",
+  "at": "2022-05-26T21:09:30.244000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979492278739558481",
+  "at": "2022-05-26T21:12:37.338000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979493041431777391",
+  "at": "2022-05-26T21:15:39.178000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979493787942400000",
+  "at": "2022-05-26T21:18:37.160000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979494105224736818",
+  "at": "2022-05-26T21:19:52.806000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979494913701998672",
+  "at": "2022-05-26T21:23:05.562000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979495711257268334",
+  "at": "2022-05-26T21:26:15.714000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979496637539954728",
+  "at": "2022-05-26T21:29:56.557000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979497335488921611",
+  "at": "2022-05-26T21:32:42.961000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979498041377685514",
+  "at": "2022-05-26T21:35:31.258000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979498946374303774",
+  "at": "2022-05-26T21:39:07.026000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979499513481924618",
+  "at": "2022-05-26T21:41:22.235000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979500223158181888",
+  "at": "2022-05-26T21:44:11.435000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979505256385880064",
+  "at": "2022-05-26T22:04:11.450000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979510759245635634",
+  "at": "2022-05-26T22:26:03.434000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979510762680750080",
+  "at": "2022-05-26T22:26:04.253000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979510764169752607",
+  "at": "2022-05-26T22:26:04.608000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979510765239300126",
+  "at": "2022-05-26T22:26:04.863000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979510778807857163",
+  "at": "2022-05-26T22:26:08.098000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979511992446488636",
+  "at": "2022-05-26T22:30:57.452000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979512846234812426",
+  "at": "2022-05-26T22:34:21.011000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979513333327728650",
+  "at": "2022-05-26T22:36:17.143000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979514034955124817",
+  "at": "2022-05-26T22:39:04.424000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979514947358830673",
+  "at": "2022-05-26T22:42:41.958000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979515729080627200",
+  "at": "2022-05-26T22:45:48.335000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979516489562480660",
+  "at": "2022-05-26T22:48:49.648000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979517232604393492",
+  "at": "2022-05-26T22:51:46.803000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979517548196413491",
+  "at": "2022-05-26T22:53:02.046000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979518353519554560",
+  "at": "2022-05-26T22:56:14.050000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979519152773562469",
+  "at": "2022-05-26T22:59:24.607000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979520076862603294",
+  "at": "2022-05-26T23:03:04.927000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979520774425677834",
+  "at": "2022-05-26T23:05:51.239000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979521480624857158",
+  "at": "2022-05-26T23:08:39.610000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979522379166384128",
+  "at": "2022-05-26T23:12:13.839000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979522946576044073",
+  "at": "2022-05-26T23:14:29.120000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979523761021788230",
+  "at": "2022-05-26T23:17:43.299000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979524500997701733",
+  "at": "2022-05-26T23:20:39.723000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979525453029191770",
+  "at": "2022-05-26T23:24:26.705000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979526297044783174",
+  "at": "2022-05-26T23:27:47.934000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979526980292730890",
+  "at": "2022-05-26T23:30:30.833000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979528678407020544",
+  "at": "2022-05-26T23:37:15.695000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979529433272692796",
+  "at": "2022-05-26T23:40:15.669000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979715597946466344",
+  "at": "2022-05-27T12:00:00.786000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "979715623657541702",
+  "at": "2022-05-27T12:00:06.916000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980078002534768710",
+  "at": "2022-05-28T12:00:04.773000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094312022966332",
+  "at": "2022-05-28T13:04:53.258000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=bsVFsRJC2mw&list=OLAK5uy_m-1tQ3XXnkWLsynts6HgOmP5LlazZlu_0",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094315705557043",
+  "at": "2022-05-28T13:04:54.136000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094323284639784",
+  "at": "2022-05-28T13:04:55.943000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094345715802205",
+  "at": "2022-05-28T13:05:01.291000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play skip",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980094346785353768",
+  "at": "2022-05-28T13:05:01.546000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094418285649993",
+  "at": "2022-05-28T13:05:18.593000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!skip",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980094419778814042",
+  "at": "2022-05-28T13:05:18.949000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980094424434495488",
+  "at": "2022-05-28T13:05:20.059000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980095245809254431",
+  "at": "2022-05-28T13:08:35.890000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980095878415134790",
+  "at": "2022-05-28T13:11:06.715000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980096757952286752",
+  "at": "2022-05-28T13:14:36.413000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980097442173321256",
+  "at": "2022-05-28T13:17:19.544000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980098148502491187",
+  "at": "2022-05-28T13:20:07.946000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980099498426658876",
+  "at": "2022-05-28T13:25:29.793000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980100085566292039",
+  "at": "2022-05-28T13:27:49.778000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980100089194348574",
+  "at": "2022-05-28T13:27:50.643000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980100437464199228",
+  "at": "2022-05-28T13:29:13.677000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980101433393291274",
+  "at": "2022-05-28T13:33:11.125000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980102102007300136",
+  "at": "2022-05-28T13:35:50.535000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980103267021361173",
+  "at": "2022-05-28T13:40:28.296000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980104292675502150",
+  "at": "2022-05-28T13:44:32.831000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980105274348171358",
+  "at": "2022-05-28T13:48:26.880000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980105794215379015",
+  "at": "2022-05-28T13:50:30.826000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980106487684796427",
+  "at": "2022-05-28T13:53:16.162000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980107184752984114",
+  "at": "2022-05-28T13:56:02.356000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980109504911900702",
+  "at": "2022-05-28T14:05:15.525000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980114537783119924",
+  "at": "2022-05-28T14:25:15.455000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138114901225602",
+  "at": "2022-05-28T15:58:56.678000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=bsVFsRJC2mw&list=OLAK5uy_m-1tQ3XXnkWLsynts6HgOmP5LlazZlu_0",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138118403465257",
+  "at": "2022-05-28T15:58:57.513000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138119607246980",
+  "at": "2022-05-28T15:58:57.800000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138120957816872",
+  "at": "2022-05-28T15:58:58.122000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138143250542612",
+  "at": "2022-05-28T15:59:03.437000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138167950778488",
+  "at": "2022-05-28T15:59:09.326000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!skip",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980138168886120499",
+  "at": "2022-05-28T15:59:09.549000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138176029028403",
+  "at": "2022-05-28T15:59:11.252000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980138216768278578",
+  "at": "2022-05-28T15:59:20.965000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!skip 2",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980138217242255432",
+  "at": "2022-05-28T15:59:21.078000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980138990516711494",
+  "at": "2022-05-28T16:02:25.441000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980139618857005077",
+  "at": "2022-05-28T16:04:55.249000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980140494535413810",
+  "at": "2022-05-28T16:08:24.027000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980141174306242641",
+  "at": "2022-05-28T16:11:06.097000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980141882317373450",
+  "at": "2022-05-28T16:13:54.900000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980143225971044363",
+  "at": "2022-05-28T16:19:15.252000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980144159476314123",
+  "at": "2022-05-28T16:22:57.817000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980145155501850644",
+  "at": "2022-05-28T16:26:55.288000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980145818466132019",
+  "at": "2022-05-28T16:29:33.351000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980146981919940709",
+  "at": "2022-05-28T16:34:10.740000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980148000561176726",
+  "at": "2022-05-28T16:38:13.603000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980148977867579402",
+  "at": "2022-05-28T16:42:06.611000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980149493234270248",
+  "at": "2022-05-28T16:44:09.484000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980150186926022746",
+  "at": "2022-05-28T16:46:54.873000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980150877778247710",
+  "at": "2022-05-28T16:49:39.585000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980151632597770310",
+  "at": "2022-05-28T16:52:39.548000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980154465048989789",
+  "at": "2022-05-28T17:03:54.857000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "980154467875967047",
+  "at": "2022-05-28T17:03:55.531000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980154576307105873",
+  "at": "2022-05-28T17:04:21.383000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980154582992846858",
+  "at": "2022-05-28T17:04:22.977000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980154590412537916",
+  "at": "2022-05-28T17:04:24.746000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980155806886551602",
+  "at": "2022-05-28T17:09:14.776000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980156662876897321",
+  "at": "2022-05-28T17:12:38.860000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980157156257042554",
+  "at": "2022-05-28T17:14:36.491000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980157863643205683",
+  "at": "2022-05-28T17:17:25.145000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980158781214326844",
+  "at": "2022-05-28T17:21:03.911000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980159565674979411",
+  "at": "2022-05-28T17:24:10.941000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980160331357761606",
+  "at": "2022-05-28T17:27:13.494000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980161078711427123",
+  "at": "2022-05-28T17:30:11.677000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980161401823830087",
+  "at": "2022-05-28T17:31:28.713000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980162210393378877",
+  "at": "2022-05-28T17:34:41.491000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980163009185972274",
+  "at": "2022-05-28T17:37:51.938000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980163932759154749",
+  "at": "2022-05-28T17:41:32.135000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980164633304383489",
+  "at": "2022-05-28T17:44:19.158000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980165339482574879",
+  "at": "2022-05-28T17:47:07.524000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980166247201275974",
+  "at": "2022-05-28T17:50:43.941000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980166817995685948",
+  "at": "2022-05-28T17:53:00.029000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980167013894852618",
+  "at": "2022-05-28T17:53:46.735000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980440386755510313",
+  "at": "2022-05-29T12:00:03.904000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980440404140908544",
+  "at": "2022-05-29T12:00:08.049000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980530163659972689",
+  "at": "2022-05-29T17:56:48.386000+00:00",
+  "author": "pratik0983",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=bsVFsRJC2mw&list=OLAK5uy_m-1tQ3XXnkWLsynts6HgOmP5LlazZlu_0",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980530167447437342",
+  "at": "2022-05-29T17:56:49.289000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980530174107992125",
+  "at": "2022-05-29T17:56:50.877000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980530316097769532",
+  "at": "2022-05-29T17:57:24.730000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980802769172697188",
+  "at": "2022-05-30T12:00:02.605000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980802772700110878",
+  "at": "2022-05-30T12:00:03.446000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "980802780124020817",
+  "at": "2022-05-30T12:00:05.216000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165158204342284",
+  "at": "2022-05-31T12:00:02.883000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165159961743420",
+  "at": "2022-05-31T12:00:03.302000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165161446539306",
+  "at": "2022-05-31T12:00:03.656000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165169927417876",
+  "at": "2022-05-31T12:00:05.678000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165180597702676",
+  "at": "2022-05-31T12:00:08.222000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165182590009395",
+  "at": "2022-05-31T12:00:08.697000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981165184062214164",
+  "at": "2022-05-31T12:00:09.048000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981527559483326564",
+  "at": "2022-06-01T12:00:06.081000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981527568392019988",
+  "at": "2022-06-01T12:00:08.205000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981553944553734194",
+  "at": "2022-06-01T13:44:56.772000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=JUEy8MCh6NE&list=OLAK5uy_mDk8UJ1sTokdR6ymdSOnjHNDhJ_Jx_540",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981553947733000292",
+  "at": "2022-06-01T13:44:57.530000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981553954842370068",
+  "at": "2022-06-01T13:44:59.225000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981555170783666227",
+  "at": "2022-06-01T13:49:49.128000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981555340657164308",
+  "at": "2022-06-01T13:50:29.629000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981559689026355241",
+  "at": "2022-06-01T14:07:46.361000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981560368314859570",
+  "at": "2022-06-01T14:10:28.316000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981560863838326784",
+  "at": "2022-06-01T14:12:26.458000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981561570205245471",
+  "at": "2022-06-01T14:15:14.869000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981562487596023809",
+  "at": "2022-06-01T14:18:53.592000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981563272362872952",
+  "at": "2022-06-01T14:22:00.695000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981564035038335016",
+  "at": "2022-06-01T14:25:02.531000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981564782048067584",
+  "at": "2022-06-01T14:28:00.632000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981565103889584169",
+  "at": "2022-06-01T14:29:17.365000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981565616915898498",
+  "at": "2022-06-01T14:31:19.680000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981565780695089173",
+  "at": "2022-06-01T14:31:58.728000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981566071561670686",
+  "at": "2022-06-01T14:33:08.076000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981566869951627376",
+  "at": "2022-06-01T14:36:18.427000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981567797157044235",
+  "at": "2022-06-01T14:39:59.490000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981568496896983110",
+  "at": "2022-06-01T14:42:46.321000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981569196393644052",
+  "at": "2022-06-01T14:45:33.094000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981570105332887592",
+  "at": "2022-06-01T14:49:09.802000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981570672423747594",
+  "at": "2022-06-01T14:51:25.007000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981571489113456640",
+  "at": "2022-06-01T14:54:39.721000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981572231744335972",
+  "at": "2022-06-01T14:57:36.778000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981573193083027518",
+  "at": "2022-06-01T15:01:25.979000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981574038092656640",
+  "at": "2022-06-01T15:04:47.445000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981574722523373598",
+  "at": "2022-06-01T15:07:30.626000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981576420725760090",
+  "at": "2022-06-01T15:14:15.509000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981577175780184074",
+  "at": "2022-06-01T15:17:15.528000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981596977479450674",
+  "at": "2022-06-01T16:35:56.621000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597208673665044",
+  "at": "2022-06-01T16:36:51.742000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597280492728440",
+  "at": "2022-06-01T16:37:08.865000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597353289072710",
+  "at": "2022-06-01T16:37:26.221000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597522411814932",
+  "at": "2022-06-01T16:38:06.543000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597574354071633",
+  "at": "2022-06-01T16:38:18.927000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597699264630815",
+  "at": "2022-06-01T16:38:48.708000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597765698199654",
+  "at": "2022-06-01T16:39:04.547000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597815048372244",
+  "at": "2022-06-01T16:39:16.313000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597886154407976",
+  "at": "2022-06-01T16:39:33.266000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597923542462536",
+  "at": "2022-06-01T16:39:42.180000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981597983244169277",
+  "at": "2022-06-01T16:39:56.414000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598022263779369",
+  "at": "2022-06-01T16:40:05.717000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598045282107442",
+  "at": "2022-06-01T16:40:11.205000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "(╯°□°）╯︵ ┻━┻",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "981598067662938183",
+  "at": "2022-06-01T16:40:16.541000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598157857230929",
+  "at": "2022-06-01T16:40:38.045000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598301390532660",
+  "at": "2022-06-01T16:41:12.266000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598330213793822",
+  "at": "2022-06-01T16:41:19.138000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598376816693258",
+  "at": "2022-06-01T16:41:30.249000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598416046030878",
+  "at": "2022-06-01T16:41:39.602000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598480831234078",
+  "at": "2022-06-01T16:41:55.048000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598550049828874",
+  "at": "2022-06-01T16:42:11.551000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598604248629350",
+  "at": "2022-06-01T16:42:24.473000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598646602727456",
+  "at": "2022-06-01T16:42:34.571000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981598695453777950",
+  "at": "2022-06-01T16:42:46.218000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981889933688061953",
+  "at": "2022-06-02T12:00:02.824000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981889942022160424",
+  "at": "2022-06-02T12:00:04.811000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "981889959025844284",
+  "at": "2022-06-02T12:00:08.865000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982252350435631145",
+  "at": "2022-06-03T12:00:09.710000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982614704176381992",
+  "at": "2022-06-04T12:00:01.574000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982614735256178718",
+  "at": "2022-06-04T12:00:08.984000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982614744148103178",
+  "at": "2022-06-04T12:00:11.104000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982977099247783987",
+  "at": "2022-06-05T12:00:03.292000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "982977125667733564",
+  "at": "2022-06-05T12:00:09.591000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "983339477663617144",
+  "at": "2022-06-06T12:00:01.039000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "983339479630766120",
+  "at": "2022-06-06T12:00:01.508000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "983701865797660712",
+  "at": "2022-06-07T12:00:01.103000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "983701889537425408",
+  "at": "2022-06-07T12:00:06.763000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984064253109628968",
+  "at": "2022-06-08T12:00:00.971000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984064275091972107",
+  "at": "2022-06-08T12:00:06.212000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984426668632453150",
+  "at": "2022-06-09T12:00:07.565000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984789032292720710",
+  "at": "2022-06-10T12:00:01.794000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984789038248632371",
+  "at": "2022-06-10T12:00:03.214000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984789054472220683",
+  "at": "2022-06-10T12:00:07.082000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "984789057945079848",
+  "at": "2022-06-10T12:00:07.910000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "985151423497007184",
+  "at": "2022-06-11T12:00:02.590000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "985151444808269865",
+  "at": "2022-06-11T12:00:07.671000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "986238592584138812",
+  "at": "2022-06-14T12:00:03.899000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "986238602142973952",
+  "at": "2022-06-14T12:00:06.178000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "986600990105026590",
+  "at": "2022-06-15T12:00:06.201000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "986963369389064233",
+  "at": "2022-06-16T12:00:04.155000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988894556382703646",
+  "at": "2022-06-21T19:53:55.014000+00:00",
+  "author": "shehmir",
+  "bot": false,
+  "content": "m!play https://www.youtube.com/watch?v=sV2t3tW_JTQ&list=RDEMXkM2nJEjVBDVM0dz8BCQqA&start_radio=1",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988894561621377064",
+  "at": "2022-06-21T19:53:56.263000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988894563156492308",
+  "at": "2022-06-21T19:53:56.629000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988895482472448071",
+  "at": "2022-06-21T19:57:35.811000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988896344884281394",
+  "at": "2022-06-21T20:01:01.426000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988897990204858419",
+  "at": "2022-06-21T20:07:33.701000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988898838045667359",
+  "at": "2022-06-21T20:10:55.842000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988899632455254067",
+  "at": "2022-06-21T20:14:05.244000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988900557399949333",
+  "at": "2022-06-21T20:17:45.768000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988901877351579698",
+  "at": "2022-06-21T20:23:00.469000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988902714161369149",
+  "at": "2022-06-21T20:26:19.980000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988903780445749258",
+  "at": "2022-06-21T20:30:34.202000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988904731315404821",
+  "at": "2022-06-21T20:34:20.907000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988905434989600849",
+  "at": "2022-06-21T20:37:08.676000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988906845370458142",
+  "at": "2022-06-21T20:42:44.937000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988907659073830932",
+  "at": "2022-06-21T20:45:58.939000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988909013565599814",
+  "at": "2022-06-21T20:51:21.875000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988909790354866196",
+  "at": "2022-06-21T20:54:27.076000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988910706990657556",
+  "at": "2022-06-21T20:58:05.619000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988911624205250652",
+  "at": "2022-06-21T21:01:44.300000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988912681501208726",
+  "at": "2022-06-21T21:05:56.379000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988914496481427517",
+  "at": "2022-06-21T21:13:09.104000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988915176864612412",
+  "at": "2022-06-21T21:15:51.320000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988915770811621416",
+  "at": "2022-06-21T21:18:12.928000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988916832905855027",
+  "at": "2022-06-21T21:22:26.151000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988917643996188684",
+  "at": "2022-06-21T21:25:39.530000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988918511093035048",
+  "at": "2022-06-21T21:29:06.262000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988919337983303733",
+  "at": "2022-06-21T21:32:23.408000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "988920093301956698",
+  "at": "2022-06-21T21:35:23.490000+00:00",
+  "author": "Jockie Music",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988395444994059",
+  "at": "2022-08-19T00:53:18.151000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988525762023435",
+  "at": "2022-08-19T00:53:49.221000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988608440148038",
+  "at": "2022-08-19T00:54:08.933000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988655919681676",
+  "at": "2022-08-19T00:54:20.253000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988701696307200",
+  "at": "2022-08-19T00:54:31.167000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988792066781304",
+  "at": "2022-08-19T00:54:52.713000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1009988856843599912",
+  "at": "2022-08-19T00:55:08.157000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1010156189578964992",
+  "at": "2022-08-19T12:00:03.390000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1010880965096259646",
+  "at": "2022-08-21T12:00:03.339000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1011243352307531867",
+  "at": "2022-08-22T12:00:03.183000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1011968121151701042",
+  "at": "2022-08-24T12:00:01.541000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1015229648646455327",
+  "at": "2022-09-02T12:00:10.292000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1016679162053918791",
+  "at": "2022-09-06T12:00:01.219000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1017766324182732821",
+  "at": "2022-09-09T12:00:00.869000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828525125062677",
+  "at": "2022-09-28T23:42:40.783000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828568540291223",
+  "at": "2022-09-28T23:42:51.134000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828602967150634",
+  "at": "2022-09-28T23:42:59.342000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828657300156446",
+  "at": "2022-09-28T23:43:12.296000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828707543724032",
+  "at": "2022-09-28T23:43:24.275000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1024828755069386772",
+  "at": "2022-09-28T23:43:35.606000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1025376474640961536",
+  "at": "2022-09-30T12:00:02.128000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1026101283368747100",
+  "at": "2022-10-02T12:00:09.995000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1026463650812268655",
+  "at": "2022-10-03T12:00:05.126000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1026600802195873803",
+  "at": "2022-10-03T21:05:04.564000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1026601057138257961",
+  "at": "2022-10-03T21:06:05.347000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "No valid entrants, so a winner could not be determined!",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1026603303431319671",
+  "at": "2022-10-03T21:15:00.905000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1026603433924505650",
+  "at": "2022-10-03T21:15:32.017000+00:00",
+  "author": "GiveawayBot",
+  "bot": true,
+  "content": "No valid entrants, so a winner could not be determined!",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1026826034450026567",
+  "at": "2022-10-04T12:00:04.118000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1027188432381939722",
+  "at": "2022-10-05T12:00:06.518000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ },
+ {
+  "id": "1029000378366316624",
+  "at": "2022-10-10T12:00:08.105000+00:00",
+  "author": "sesh",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": false
+ }
+]

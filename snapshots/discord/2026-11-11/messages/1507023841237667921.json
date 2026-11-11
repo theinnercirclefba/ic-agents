@@ -1,0 +1,38 @@
+[
+ {
+  "id": "1507031365420585100",
+  "at": "2026-05-21T14:44:36.805000+00:00",
+  "author": "Inner Circle Bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 1,
+  "pinned": true
+ },
+ {
+  "id": "1507031366574018593",
+  "at": "2026-05-21T14:44:37.080000+00:00",
+  "author": "Inner Circle Bot",
+  "bot": true,
+  "content": "",
+  "attachments": [],
+  "embeds": 0,
+  "pinned": false
+ },
+ {
+  "id": "1530121067845124126",
+  "at": "2026-07-24T07:54:50.849000+00:00",
+  "author": "theresellergroupl",
+  "bot": false,
+  "content": "",
+  "attachments": [
+   "https://cdn.discordapp.com/attachments/1507023841237667921/1530121065995698246/1-connect-amazon.gif?ex=6af570ca&is=6af41f4a&hm=852ba3f3f99a87d056faf9a1f98e0a91b37bc853409dd7cdc256e15c82407192&",
+   "https://cdn.discordapp.com/attachments/1507023841237667921/1530121066482106418/2-pnl-explained.gif?ex=6af570ca&is=6af41f4a&hm=e5bb748a11e0eb8a09b2b227296ec4ce652378fcf72ae031b695ed158a6c300f&",
+   "https://cdn.discordapp.com/attachments/1507023841237667921/1530121066842689597/3-time-periods.gif?ex=6af570ca&is=6af41f4a&hm=d63ca206bd8559b78aa5f4cd6b1ad146ad90ca79c8dd9058a3ead72ebde146d8&",
+   "https://cdn.discordapp.com/attachments/1507023841237667921/1530121067153326321/4-daily-chart.gif?ex=6af570ca&is=6af41f4a&hm=f45c9d9a51ea27f36b6d6c4e8e329e64bdb04f41d64fa8ee82a97c73f00a2484&",
+   "https://cdn.discordapp.com/attachments/1507023841237667921/1530121067572625448/5-per-asin-table.gif?ex=6af570ca&is=6af41f4a&hm=36d8d9a49e207549016fa93a0a5e1360c1edafcbb8006f43ff4af3655166fc58&"
+  ],
+  "embeds": 0,
+  "pinned": false
+ }
+]
