@@ -2,6 +2,7 @@
 // and writes ONE page: 00-Start-Here/TODAY.md (+ Agents/Chief-of-Staff/daily/<date>.md). Posts a short brief to Dev-TIC.
 // Env: VAULT_DIR (a checkout of ic-brain), DISCORD_BOT_TOKEN (optional)
 import fs from 'node:fs'; import path from 'node:path';
+import { triageInbox, suggest } from './triage.mjs';
 
 const V = process.env.VAULT_DIR || '../vault';
 const DEV_TIC = '1516535003196952656';
@@ -24,6 +25,7 @@ for (const [dir, label] of AGENTS) {
   sections.push(`### ${label}${alerts ? ` - ${alerts} to look at` : ' - all clear'}\n${headline.trim() || '(no summary)'}\n_Full note: [[Agents/${dir}/daily/${lastRun?.slice(0, 10)}]]_\n`);
 }
 
+await triageInbox(V, today).catch(e => console.log('triage error', e.message));
 // Inbox: anything waiting for a human or the next triage
 const inbox = [];
 for (const who of ['AJ', 'Lewis']) {
@@ -33,7 +35,7 @@ for (const who of ['AJ', 'Lewis']) {
     const first = t.replace(/^---[\s\S]*?---\s*/, '').split('\n').map(s => s.replace(/^#+\s*/, '').trim()).find(Boolean) || '(empty)';
     const st = (t.match(/status:\s*(\w+)/) || [])[1] || 'new';
     const ageD = Math.round((now - fs.statSync(path.join(d, f)).mtime) / 864e5);
-    if (st === 'new') inbox.push(`- **${who}**: ${f.replace('.md', '')} - ${first.slice(0, 120)} (${ageD}d old)`);
+    if (st === 'new' || st === 'waiting') inbox.push(`- **${who}**: ${f.replace('.md', '')} - ${first.slice(0, 120)} (${ageD}d old)`);
   }
 }
 if (inbox.length) needs.push(`${inbox.length} inbox suggestion(s) waiting for an answer`);
@@ -42,6 +44,7 @@ if (inbox.length) needs.push(`${inbox.length} inbox suggestion(s) waiting for an
 const issues = rd(path.join(V, 'Agents', 'Open-Issues.md')) || '';
 for (const line of issues.split('\n').filter(l => /\[URGENT/.test(l)).slice(0, 3).reverse())
   needs.unshift('URGENT: ' + line.replace(/^\d+\.\s*/, '').replace(/\*\*/g, '').replace(/\[URGENT[^\]]*\]\s*/, '').slice(0, 170));
+const steps = await suggest(V, needs).catch(() => []);
 const state = needs.length ? `**${needs.length} thing(s) need you today**` : '**Nothing needs you today.**';
 const page = `---
 type: today
@@ -53,7 +56,7 @@ updated: ${now.toISOString()}
 ${state}
 ${needs.map(n => '- ' + n).join('\n')}
 
-Rules unchanged: refunds and payouts are Lewis only; role changes and member messages need a tap; code ships by pull request.
+${steps.length ? ['## Suggested next steps (drafted by the Chief, not yet done)', ...steps.map(x => '- ' + x), '', ''].join('\n') : ''}Rules unchanged: refunds and payouts are Lewis only; role changes and member messages need a tap; code ships by pull request.
 
 ## Inbox (AJ and Lewis drop ideas in \`Inbox/\`)
 ${inbox.length ? inbox.join('\n') : '- empty'}

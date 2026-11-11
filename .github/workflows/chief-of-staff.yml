@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 8
     env:
       DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       VAULT_DIR: ${{ github.workspace }}/vault
     steps:
       - uses: actions/checkout@v4
@@ -30,5 +31,5 @@ jobs:
         run: |
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
           cd vault && git config user.name "ic-chief-of-staff" && git config user.email "agents@theinnercirclefba.com"
-          git add 00-Start-Here/TODAY.md Agents/Chief-of-Staff
+          git add 00-Start-Here/TODAY.md Agents/Chief-of-Staff Inbox
           git diff --cached --quiet || { git commit -q -m "Chief of Staff page $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
