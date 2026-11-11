@@ -81,7 +81,7 @@ const dir = path.join(OUT, `${today}-${kind}`); fs.mkdirSync(dir, { recursive: t
 let rendered = 0;
 try {
   const { chromium } = await import('playwright').catch(async () => { const { createRequire } = await import('node:module'); return createRequire((process.env.PW_FROM || process.cwd()) + '/x.js')('playwright'); });
-  const br = await chromium.launch(); const pg = await br.newPage({ viewport: { width: 1080, height: 1350 } });
+  const br = await chromium.launch().catch(() => chromium.launch({ channel: 'chrome' })); const pg = await br.newPage({ viewport: { width: 1080, height: 1350 } });
   for (let i = 0; i < slides.length; i++) { await pg.setContent(slides[i]); await pg.screenshot({ path: path.join(dir, `slide-${i + 1}.jpg`), type: 'jpeg', quality: 92 }); rendered++; }
   await br.close();
 } catch (e) { console.log('render skipped:', e.message.slice(0, 120)); fs.writeFileSync(path.join(dir, 'slides.html.json'), JSON.stringify(slides)); }
