@@ -37,4 +37,4 @@ jobs:
           mkdir -p vault/Agents/Marketing && cp -r out/. vault/Agents/Marketing/
           cd vault && git config user.name "ic-marketing-agent" && git config user.email "agents@theinnercirclefba.com"
           git add Agents/Marketing
-          git diff --cached --quiet || { git commit -q -m "Marketing agent note $(date -u +%F)" && git pull --rebase -q && git push -q; }
+          git diff --cached --quiet || { git commit -q -m "Marketing agent note $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }

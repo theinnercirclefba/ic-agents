@@ -33,4 +33,4 @@ jobs:
           mkdir -p vault/Agents/Workflows-and-Optimisation && cp -r out/. vault/Agents/Workflows-and-Optimisation/
           cd vault && git config user.name "ic-workflows-agent" && git config user.email "agents@theinnercirclefba.com"
           git add Agents/Workflows-and-Optimisation
-          git diff --cached --quiet || { git commit -m "Workflows agent daily note $(date -u +%F)" && git pull --rebase -q && git push -q; }
+          git diff --cached --quiet || { git commit -m "Workflows agent daily note $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }

@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name ic-accounts-agent; git config user.email agents@theinnercirclefba.com
           git add reports
-          git diff --cached --quiet || { git commit -q -m "Accounts detail $(date -u +%F)" && git pull --rebase -q && git push -q; }
+          git diff --cached --quiet || { git commit -q -m "Accounts detail $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
       - name: Publish counts to the vault
         env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
         run: |
@@ -44,4 +44,4 @@ jobs:
           mkdir -p vault/Agents/Accounts && cp -r out/. vault/Agents/Accounts/
           cd vault && git config user.name "ic-accounts-agent" && git config user.email "agents@theinnercirclefba.com"
           git add Agents/Accounts
-          git diff --cached --quiet || { git commit -q -m "Accounts agent daily note $(date -u +%F)" && git pull --rebase -q && git push -q; }
+          git diff --cached --quiet || { git commit -q -m "Accounts agent daily note $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
