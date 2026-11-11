@@ -1,0 +1,35 @@
+# Lead Quality agent: weekly read-only report on how trustworthy posted leads are; goes to the vault (Agents/Lead-Quality/).
+# Secrets: IC_BRAIN_DEPLOY_KEY, OA_SUPABASE_SERVICE_ROLE_KEY, DISCORD_BOT_TOKEN
+name: lead-quality
+on:
+  workflow_dispatch: {}
+concurrency: { group: lead-quality, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      OA_SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.OA_SUPABASE_SERVICE_ROLE_KEY }}
+      OUT_DIR: ${{ github.workspace }}/vault
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fetch the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+      - name: Collect
+        run: node agents/lead-quality/run.mjs
+      - name: Publish to the vault
+        if: always()
+        run: |
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          cd vault && git config user.name "ic-lead-quality-agent" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Lead-Quality
+          git diff --cached --quiet || { git commit -q -m "Reputation tracker $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
