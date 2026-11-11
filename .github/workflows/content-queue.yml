@@ -1,4 +1,4 @@
-# Content generators (lead teardown, weekly board) from REAL lead data. Output = review queue, never auto-posted.
+# Content generators (lead teardown reel + slides, weekly board) from REAL lead data. Posting of the teardown reel is automatic only when post=true or on the schedule.
 # Slides are uploaded as a run artifact (14 days); numbers + captions go to the vault: Agents/Marketing/queue/
 # Secrets: IC_BRAIN_DEPLOY_KEY, OA_SUPABASE_SERVICE_ROLE_KEY
 name: content-queue
@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       kind: { description: 'teardown or board', default: 'teardown' }
+      post: { description: 'post the reel live (true/false)', default: 'false' }
 concurrency: { group: content-queue, cancel-in-progress: false }
 permissions: { contents: read }
 jobs:
@@ -17,10 +18,19 @@ jobs:
       OA_SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.OA_SUPABASE_SERVICE_ROLE_KEY }}
       OUT_DIR: ${{ github.workspace }}/content-out
       KIND: ${{ inputs.kind || 'teardown' }}
+      VAULT_DIR: ${{ github.workspace }}/vault
+      UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+      POST_LIVE: ${{ (inputs.post == 'true' || github.event_name == 'schedule') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Fetch the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
       - name: Install renderer
         run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Generate
@@ -32,14 +42,12 @@ jobs:
           cd motion && npm ci --no-audit --no-fund
           d=$(ls -d ../content-out/*-teardown | head -1)
           node render-free-lead.mjs "$d/reel-input.json" "$d/reel.mp4" --theme dark
+      - name: Post the reel
+        if: env.KIND == 'teardown'
+        run: node agents/marketing/content/post-reel.mjs "$(ls -d content-out/*-teardown | head -1)"
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: "slides-${{ github.run_id }}", path: content-out, retention-days: 14 }
-      - name: Fetch the vault
-        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
-        run: |
-          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
-          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
-          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
       - name: Write the queue note
         run: |
           d=$(ls -d content-out/*/ | head -1); mkdir -p vault/Agents/Marketing/queue

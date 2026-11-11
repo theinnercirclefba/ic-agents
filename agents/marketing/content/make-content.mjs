@@ -36,7 +36,9 @@ function check(x) {
   if (Math.abs(roi - x.roi_non_vat_reg) > 0.01) return null;
   return { ...x, sell, buy, fee, profit, roi, ageDays: Math.round((Date.now() - new Date(x.posted_at)) / 864e5) };
 }
-const good = rows.map(check).filter(Boolean).filter(x => x.buy <= 5000).sort((a, b) => b.profit - a.profit);   // accessible price points only
+const usedPath = path.join(process.env.VAULT_DIR || './vault', 'Agents', 'Marketing', 'queue', 'used-leads.json');
+const usedIds = fs.existsSync(usedPath) ? JSON.parse(fs.readFileSync(usedPath, 'utf8')) : [];
+const good = rows.filter(x => !usedIds.includes(x.id)).map(check).filter(Boolean).filter(x => x.buy <= 5000).sort((a, b) => b.profit - a.profit);   // accessible price points only
 console.log(`candidates ${rows.length}, passed gates ${good.length}`);
 if (good.length < (kind === 'board' ? 5 : 1)) { console.error('not enough clean leads this week - nothing generated (this is correct behaviour)'); process.exit(3); }
 
