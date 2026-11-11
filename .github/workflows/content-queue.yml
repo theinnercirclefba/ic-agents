@@ -1,0 +1,46 @@
+# Content generators (lead teardown, weekly board) from REAL lead data. Output = review queue, never auto-posted.
+# Slides are uploaded as a run artifact (14 days); numbers + captions go to the vault: Agents/Marketing/queue/
+# Secrets: IC_BRAIN_DEPLOY_KEY, OA_SUPABASE_SERVICE_ROLE_KEY
+name: content-queue
+on:
+  workflow_dispatch:
+    inputs:
+      kind: { description: 'teardown or board', default: 'teardown' }
+concurrency: { group: content-queue, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OA_SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.OA_SUPABASE_SERVICE_ROLE_KEY }}
+      OUT_DIR: ${{ github.workspace }}/content-out
+      KIND: ${{ inputs.kind || 'teardown' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install renderer
+        run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Generate
+        run: node agents/marketing/content/make-content.mjs "$KIND"
+      - uses: actions/upload-artifact@v4
+        with: { name: "slides-${{ github.run_id }}", path: content-out, retention-days: 14 }
+      - name: Fetch the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+      - name: Write the queue note
+        run: |
+          d=$(ls -d content-out/*/ | head -1); mkdir -p vault/Agents/Marketing/queue
+          f="vault/Agents/Marketing/queue/$(basename $d).md"
+          { echo "---"; echo "type: content-queue"; echo "status: awaiting-approval"; echo "---"; echo "# $(basename $d)"; echo; echo "Slides: GitHub Actions run ${{ github.run_id }} artifact (theinnercirclefba/ic-agents, 14 days). NOT posted. Approve before any posting."; echo; echo '```json'; cat $d/manifest.json; echo; echo '```'; } > $f
+      - name: Publish to the vault
+        run: |
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          cd vault && git config user.name "ic-marketing" && git config user.email "agents@theinnercirclefba.com"
+          git add Agents/Marketing/queue
+          git diff --cached --quiet || { git commit -q -m "Content queue $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
