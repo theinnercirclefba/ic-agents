@@ -75,7 +75,7 @@ function boardSlides(list) {
 const items = kind === 'board' ? good.slice(0, 5) : [good[0]];
 const slides = kind === 'board' ? boardSlides(items) : teardownSlides(items[0]);
 const captions = kind === 'board'
-  ? [`${items.length} leads we found last week, with every penny of the maths.`, `Highest return: ${pct(items[0].roi)}. Lowest: ${pct(items[items.length - 1].roi)}. Swipe for the maths.`, `What a good UK arbitrage lead actually looks like (real ones from last week).`]
+  ? [`${items.length} leads we found last week, with every penny of the maths.`, `Returns from ${pct(Math.min(...items.map(x => x.roi)))} to ${pct(Math.max(...items.map(x => x.roi)))}. Swipe for the maths.`, `What a good UK arbitrage lead actually looks like (real ones from last week).`]
   : [`We found this on ${dateTxt(items[0])}. ${gbp(items[0].buy)} in, ${gbp(items[0].sell)} out, ${gbp(items[0].profit)} profit. Here is the maths.`, `${pct(items[0].roi)} ROI on a UK lead. Every fee shown.`, `Would you have bought this? Buy ${gbp(items[0].buy)}, sell ${gbp(items[0].sell)}.`];
 const dir = path.join(OUT, `${today}-${kind}`); fs.mkdirSync(dir, { recursive: true });
 let rendered = 0;
