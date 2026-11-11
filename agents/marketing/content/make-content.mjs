@@ -1,5 +1,6 @@
 // Content generators built on REAL lead data (OA engine). No LLM. Output goes to a review queue, never posted by itself.
 //   node make-content.mjs teardown   -> 1 lead, 6 slides: hook, the find, the maths (waterfall), the result, the lesson, CTA
+//   node make-content.mjs carousel   -> same teardown, slides only (posted as a carousel)
 //   node make-content.mjs board      -> top 5 aged leads of the week, 7 slides
 // Env: OA_SUPABASE_SERVICE_ROLE_KEY (or ~/.claude/.secrets/oa-supabase-service_role-key), OUT_DIR
 //
@@ -81,7 +82,7 @@ let rendered = 0;
 try {
   const { chromium } = await import('playwright').catch(async () => { const { createRequire } = await import('node:module'); return createRequire((process.env.PW_FROM || process.cwd()) + '/x.js')('playwright'); });
   const br = await chromium.launch(); const pg = await br.newPage({ viewport: { width: 1080, height: 1350 } });
-  for (let i = 0; i < slides.length; i++) { await pg.setContent(slides[i]); await pg.screenshot({ path: path.join(dir, `slide-${i + 1}.png`) }); rendered++; }
+  for (let i = 0; i < slides.length; i++) { await pg.setContent(slides[i]); await pg.screenshot({ path: path.join(dir, `slide-${i + 1}.jpg`), type: 'jpeg', quality: 92 }); rendered++; }
   await br.close();
 } catch (e) { console.log('render skipped:', e.message.slice(0, 120)); fs.writeFileSync(path.join(dir, 'slides.html.json'), JSON.stringify(slides)); }
 const manifest = { kind, date: today, status: 'AWAITING APPROVAL - do not post without Lewis/AJ tap', captions, hashtags: '#amazonfba #onlinearbitrage #ukamazonseller #fbauk #reselling', leads: items.map(x => ({ id: x.id, posted_at: x.posted_at, retailer: x.retailer, buy: x.buy, sell: x.sell, fee: x.fee, profit: x.profit, roi: x.roi, monthly_sold: x.monthly_sold })), slides_rendered: rendered, gates: 'ean-exact, 3-10 days old, sold>=50/mo, buy box not Amazon, fees>=8% of price, ROI 25-150%, profit>=GBP2, reconciles to engine to 2p, non-VAT-registered basis' };
