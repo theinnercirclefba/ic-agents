@@ -25,6 +25,12 @@ jobs:
         run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Generate
         run: node agents/marketing/content/make-content.mjs "$KIND"
+      - name: Render the animated reel (teardown only)
+        if: env.KIND == 'teardown'
+        run: |
+          cd motion && npm ci --no-audit --no-fund
+          d=$(ls -d ../content-out/*-teardown | head -1)
+          node render-free-lead.mjs "$d/reel-input.json" "$d/reel.mp4" --theme dark
       - uses: actions/upload-artifact@v4
         with: { name: "slides-${{ github.run_id }}", path: content-out, retention-days: 14 }
       - name: Fetch the vault

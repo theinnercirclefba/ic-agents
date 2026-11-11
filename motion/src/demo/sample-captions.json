@@ -1,0 +1,16 @@
+[
+  { "text": "Leads", "startMs": 200, "endMs": 560, "timestampMs": 380, "confidence": null },
+  { "text": " land", "startMs": 560, "endMs": 860, "timestampMs": 710, "confidence": null },
+  { "text": " in", "startMs": 860, "endMs": 1000, "timestampMs": 930, "confidence": null },
+  { "text": " Discord", "startMs": 1000, "endMs": 1600, "timestampMs": 1300, "confidence": null },
+  { "text": " already", "startMs": 1700, "endMs": 2150, "timestampMs": 1925, "confidence": null },
+  { "text": " checked", "startMs": 2150, "endMs": 2600, "timestampMs": 2375, "confidence": null },
+  { "text": " against", "startMs": 2600, "endMs": 2950, "timestampMs": 2775, "confidence": null },
+  { "text": " live", "startMs": 2950, "endMs": 3250, "timestampMs": 3100, "confidence": null },
+  { "text": " Amazon.", "startMs": 3250, "endMs": 3900, "timestampMs": 3575, "confidence": null },
+  { "text": " Profit", "startMs": 4100, "endMs": 4500, "timestampMs": 4300, "confidence": null },
+  { "text": " worked", "startMs": 4500, "endMs": 4850, "timestampMs": 4675, "confidence": null },
+  { "text": " out", "startMs": 4850, "endMs": 5100, "timestampMs": 4975, "confidence": null },
+  { "text": " for", "startMs": 5100, "endMs": 5300, "timestampMs": 5200, "confidence": null },
+  { "text": " you.", "startMs": 5300, "endMs": 6000, "timestampMs": 5650, "confidence": null }
+]
