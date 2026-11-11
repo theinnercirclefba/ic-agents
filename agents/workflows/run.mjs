@@ -72,8 +72,48 @@ async function fly() {
   add();
 }
 
+// ---- SP-API health (caught late on 6 Nov: the LWA secret expired and nothing alerted for 6 days) ----
+async function spapi() {
+  const tok = process.env.FLY_API_TOKEN; if (!tok) return;
+  add('## Amazon SP-API health (Fly logs, last 90 min)');
+  const bad = /LWA secret token you provided has expired|invalid_client|The security token included in the request is invalid/i;
+  const four03 = /sellingpartnerapi.{0,200}403|403.{0,200}sellingpartnerapi|SP-API.{0,80}403/i;
+  for (const app of ['inner-circle-worker', 'inner-circle-eany', 'a2a-keepa-free-watcher', 'eu-uk-monitor']) {
+    try {
+      let t = String(BigInt(Date.now() - 90 * 60e3) * 1000000n), rows = [];
+      for (let i = 0; i < 8; i++) {
+        const r = await fetch(`https://api.fly.io/api/v1/apps/${app}/logs?next_token=${t}`, { headers: { Authorization: tok }, signal: AbortSignal.timeout(25000) });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const j = await r.json(); const d = (j.data || []).map(x => x.attributes?.message || ''); if (!d.length) break; rows.push(...d); t = j.meta?.next_token; if (!t) break;
+      }
+      const expired = rows.filter(m => bad.test(m)).length, f = rows.filter(m => four03.test(m)).length;
+      add(`- ${expired || f > 20 ? 'PROBLEM' : 'ok'} ${app}: ${rows.length} log lines, credential errors ${expired}, SP-API 403s ${f}`);
+      if (expired) alerts.push(`${app}: Amazon rejected its credentials ${expired} time(s) in the last 90 min (secret expired?). Run tools/apply-lwa-secret.mjs in ic-ops.`);
+      else if (f > 20) alerts.push(`${app}: ${f} SP-API 403 responses in the last 90 min`);
+    } catch (e) { add(`- ?? ${app}: logs unreadable (${e.message})`); }
+  }
+  add('');
+}
+// ---- Secret and token expiry calendar (alerts 21 days ahead) ----
+async function expiries() {
+  const E = [
+    ['Meta data access (Inner Circle Ads user token; the token itself never expires)', '2026-12-14', 'Lewis re-authorises the Inner Circle Ads app, then update META_USER_TOKEN in GitHub (ic-agents) and ~/.claude/.secrets/meta-user-token'],
+    ['Amazon SP-API LWA secret: Lucy app', '2027-03-24', 'saved 2026-09-25; Seller Central > Developer Console, then update Fly (LUCY_*)'],
+    ['Amazon SP-API LWA secret: Sourcly app', '2027-04-27', 'DATE UNVERIFIED (expired 2026-10-29, rotation date not recorded): check and correct'],
+    ['Amazon SP-API LWA secret: main app', '2027-05-09', 'rotated 2026-11-10; Seller Central > Developer Console, then node tools/apply-lwa-secret.mjs in ic-ops'],
+    ['GitHub dispatch token (ic-ops-box GH_DISPATCH_TOKEN)', '2027-11-11', 'fine-grained token, Actions write on ic-agents + ic-finance'],
+  ];
+  add('## Expiry calendar');
+  for (const [name, date, how] of E) {
+    const days = Math.round((new Date(date) - Date.now()) / 864e5);
+    add(`- ${days <= 21 ? 'SOON' : 'ok'} ${date} (${days} days): ${name}`);
+    if (days <= 21) alerts.push(`${name} expires ${date} (${days} days). ${how}`);
+  }
+  add('');
+}
+
 // ---- run ------------------------------------------------------------------
-for (const [name, fn] of [['vercel', vercelCost], ['sites', sites], ['fly', fly]]) {
+for (const [name, fn] of [['vercel', vercelCost], ['sites', sites], ['fly', fly], ['spapi', spapi], ['expiries', expiries]]) {
   try { await fn(); } catch (e) { add(`## ${name}\n- check failed: ${e.message}\n`); alerts.push(`${name} check failed: ${e.message}`); }
 }
 
