@@ -122,8 +122,7 @@ await attempt(isReel ? 'tiktok+youtube' : 'tiktok', async () => {
   }
   fd.append('platform[]', 'tiktok');
   files.forEach(f => fd.append('photos[]', new Blob([fs.readFileSync(f)], { type: 'image/jpeg' }), path.basename(f)));
-  fd.append('title', caption.slice(0, 90)); fd.append('description', caption); fd.append('tiktok_title', caption.slice(0, 90));
-  fd.append('privacy_level', 'PUBLIC_TO_EVERYONE'); fd.append('post_mode', 'DIRECT_POST'); fd.append('auto_add_music', 'true');
+  fd.append('title', caption.slice(0, 90)); fd.append('tiktok_title', caption.slice(0, 90));   // same minimal fields as the laptop post-carousel.js (extra fields made TikTok reject it)
   const r = await fetch('https://api.upload-post.com/api/upload_photos', { method: 'POST', headers: { Authorization: `Apikey ${key}` }, body: fd });
   const t = await r.text(); if (!r.ok) throw new Error(r.status + ' ' + t.slice(0, 200));
   return { request: JSON.parse(t).request_id };
