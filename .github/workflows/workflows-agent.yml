@@ -2,7 +2,6 @@
 # Secrets: VERCEL_API_TOKEN, FLY_API_TOKEN, DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY (write-only deploy key for ic-brain).
 name: agent-workflows
 on:
-  schedule: [{ cron: '23 6 * * *' }]
   workflow_dispatch: {}
 concurrency: { group: agent-workflows, cancel-in-progress: false }
 permissions: { contents: read }

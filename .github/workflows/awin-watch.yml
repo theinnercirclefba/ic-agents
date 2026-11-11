@@ -2,7 +2,6 @@
 # Secrets: AWIN_API_TOKEN, DISCORD_BOT_TOKEN.
 name: awin-approval-watch
 on:
-  schedule: [{ cron: '0 8,17 * * *' }]
   workflow_dispatch: {}
 concurrency: { group: awin-watch, cancel-in-progress: false }
 permissions: { contents: read, actions: write }

@@ -2,7 +2,6 @@
 # Secrets: IC_BRAIN_DEPLOY_KEY, DISCORD_BOT_TOKEN.
 name: agent-chief-of-staff
 on:
-  schedule: [{ cron: '20 7 * * *' }]
   workflow_dispatch: {}
 concurrency: { group: agent-cos, cancel-in-progress: false }
 permissions: { contents: read }

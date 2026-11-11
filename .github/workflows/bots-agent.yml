@@ -2,7 +2,6 @@
 # Secrets: DISCORD_BOT_TOKEN, IC_BRAIN_DEPLOY_KEY.
 name: agent-bots
 on:
-  schedule: [{ cron: '53 6 * * *' }, { cron: '53 18 * * *' }]
   workflow_dispatch: {}
 concurrency: { group: agent-bots, cancel-in-progress: false }
 permissions: { contents: read, actions: write }
