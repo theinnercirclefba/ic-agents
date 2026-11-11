@@ -1,0 +1,114 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "TOOLS TOUR",
+      "title": "The member tools, _one by one._",
+      "sub": "What each Inner Circle tool actually does. Swipe through."
+    },
+    {
+      "type": "tool",
+      "eyebrow": "PROFIT TRACKER",
+      "title": "What you _actually made._",
+      "bullets": [
+        "Sales and Amazon fees pulled from Seller Central",
+        "You add your cost of goods; it does the rest",
+        "Profit + ROI per product, plus restock alerts"
+      ],
+      "screen": "profitTracker"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "INVENTORY TRACKER",
+      "title": "Every buy, _one ledger._",
+      "bullets": [
+        "Log orders, import a CSV or use /win in Discord",
+        "Spend by source: OA · RA · Wholesale · A2A",
+        "Cost per unit worked out; aged stock flagged"
+      ],
+      "screen": "inventory"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "CATALOGUE SCANNER",
+      "title": "A supplier list, _scanned._",
+      "bullets": [
+        "Upload a supplier list (CSV, Excel or PDF)",
+        "Live Amazon UK profit, ROI and sales on every line",
+        "Eligibility with your seller account connected"
+      ],
+      "screen": "catalogue"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "PRODUCT FINDER",
+      "title": "Filter _Amazon UK._",
+      "bullets": [
+        "Filter by sales rank, Buy Box, FBA sellers, sales and reviews",
+        "Six ready-made searches, refreshed daily",
+        "90-day rank and Buy Box trends on each result you open"
+      ],
+      "screen": "finder"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "REVERSE ASIN SEARCH",
+      "title": "Find it _at a retailer._",
+      "bullets": [
+        "Paste ASINs; it searches UK retailers for the same product",
+        "Matched by barcode, title and image",
+        "An estimated profit on each match"
+      ],
+      "screen": "reverse"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "BRAND ANALYZER",
+      "title": "A brand, _at a glance._",
+      "bullets": [
+        "Type a brand; see its top 100 Amazon UK listings",
+        "Sales rank, est. sales, FBA sellers and Buy Box",
+        "Your own eligibility on each listing"
+      ],
+      "screen": "brand"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "CHROME COMPANION",
+      "title": "The maths, _on the listing._",
+      "bullets": [
+        "A panel on Amazon UK product pages",
+        "Profit, ROI, est. sales, BSR and every fee itemised",
+        "Eligibility for your account + Reverse Search"
+      ],
+      "screen": "companion"
+    },
+    {
+      "type": "tool",
+      "eyebrow": "UK UNGATE DATABASE",
+      "title": "The route, _per ASIN._",
+      "bullets": [
+        "Auto-ungate, invoice (10 or 100 units) or closed",
+        "Confidence from SP-API checks and member votes",
+        "Apply-on-Amazon link. Not a guarantee"
+      ],
+      "screen": "ungate"
+    },
+    {
+      "type": "offer",
+      "title": "All of it, _one membership._",
+      "lines": [
+        "Daily leads: OA · RA · A2A · Wholesale",
+        "The tools above + the UK Ungate Database",
+        "Private members' Discord"
+      ]
+    }
+  ],
+  "caption": {
+    "title": "Inner Circle tools tour — what each tool does",
+    "instagram_title": "💾 The Inner Circle member tools, one by one:\n📈 Profit Tracker: sales + fees from Seller Central, profit and ROI per product, restock alerts\n📦 Inventory Tracker: every buy in one ledger, cost per unit, aged stock\n🔍 Catalogue Scanner: upload a supplier list, live profit on every line\n🧭 Product Finder: filter Amazon UK, six daily presets\n🔁 Reverse ASIN Search: find the same product at UK retailers\n🏷 Brand Analyzer: a brand's top 100 listings + your eligibility\n🧩 Chrome Companion: the maths on the listing\n🔓 UK Ungate Database: the route per ASIN (not a guarantee)\nExample data shown.\n\n{OFFER}",
+    "tiktok_title": "Inner Circle tools tour: what each member tool actually does",
+    "facebook_title": "A tour of the Inner Circle member tools: Profit Tracker, Inventory Tracker, Catalogue Scanner, Product Finder, Reverse ASIN Search, Brand Analyzer, Chrome Companion and the UK Ungate Database."
+  }
+}

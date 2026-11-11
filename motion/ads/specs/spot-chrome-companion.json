@@ -1,0 +1,47 @@
+{
+  "id": "spot-chrome-companion",
+  "title": "Spotlight: Chrome Companion",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": { "lines": ["The maths,", "_on the listing._"], "tallLines": ["The maths,", "_on the_", "_listing._"] }
+  },
+  "scenes": [
+    { "kind": "hook", "frames": 60, "exit": "zoom", "backdrop": "none" },
+    {
+      "kind": "walkthrough",
+      "frames": 270,
+      "exit": "rack",
+      "eyebrow": "CHROME COMPANION · EXAMPLE",
+      "screen": "companion",
+      "steps": [
+        { "at": 30, "x": 1060, "y": 148, "highlight": { "x": 862, "y": 104, "w": 396, "h": 96 }, "callout": "Profit · ROI · sales", "zoom": 1.18 },
+        { "at": 90, "x": 1060, "y": 408, "highlight": { "x": 862, "y": 386, "w": 396, "h": 44 }, "callout": "Eligibility", "zoom": 1.18 },
+        { "at": 150, "x": 1060, "y": 520, "highlight": { "x": 862, "y": 446, "w": 396, "h": 150 }, "callout": "Every fee itemised", "zoom": 1.18 },
+        { "at": 210, "x": 960, "y": 628, "highlight": { "x": 870, "y": 612, "w": 190, "h": 34 }, "callout": "Reverse Search", "zoom": 1.2 }
+      ],
+      "beats": [
+        { "at": -4, "headline": { "text": "Open a listing. _See the numbers._", "tallText": "Open a listing.\n_See the numbers._" } },
+        { "at": 80, "headline": { "text": "Can you _sell it?_", "tallText": "Can you\n_sell it?_" } },
+        { "at": 140, "headline": { "text": "Every fee, _itemised._", "tallText": "Every fee,\n_itemised._" } },
+        { "at": 200, "headline": { "text": "Check _other retailers._", "tallText": "Check\n_other retailers._" } }
+      ]
+    },
+    { "kind": "offer", "frames": 150 }
+  ],
+  "cues": [
+    { "at": 54, "sfx": "whoosh", "vol": 1.0 },
+    { "at": 90, "sfx": "cash_hit", "vol": 0.8 },
+    { "at": 150, "sfx": "stamp", "vol": 0.8 },
+    { "at": 210, "sfx": "stamp", "vol": 0.8 },
+    { "at": 270, "sfx": "ding", "vol": 0.8 },
+    { "at": 322, "sfx": "whoosh", "vol": 0.8 },
+    { "at": 330, "sfx": "bass_drop", "vol": 1.0 },
+    { "at": 360, "sfx": "tick", "vol": 0.5 },
+    { "at": 402, "sfx": "stamp", "vol": 0.9 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "The maths, on the listing. The Inner Circle Chrome Companion adds a panel to Amazon UK product pages: profit, ROI, estimated sales, BSR and an itemised fee breakdown, plus eligibility checked against your own seller account and a Reverse Search across UK retailers.\nMembers connect via Discord; eligibility needs your seller account connected. Example numbers shown.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

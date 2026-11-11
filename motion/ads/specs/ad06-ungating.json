@@ -1,0 +1,196 @@
+{
+  "id": "ad06-ungating",
+  "title": "Ungating",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "Gated on the brands",
+        "_that sell?_"
+      ],
+      "tallLines": [
+        "Gated on",
+        "the brands",
+        "_that sell?_"
+      ]
+    },
+    "B": {
+      "lines": [
+        "Which brands can you",
+        "_actually sell?_"
+      ],
+      "tallLines": [
+        "Which brands",
+        "can you",
+        "_actually sell?_"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 66,
+      "exit": "zoom",
+      "backdrop": "floor"
+    },
+    {
+      "kind": "hero",
+      "frames": 250,
+      "exit": "rack",
+      "eyebrow": "UK UNGATE DATABASE · EXAMPLE ROWS",
+      "screen": "ungate",
+      "beats": [
+        {
+          "at": 2,
+          "headline": {
+            "text": "Which ASINs _auto-ungate?_",
+            "tallText": "Which ASINs\n_auto-ungate?_"
+          }
+        },
+        {
+          "at": 62,
+          "headline": {
+            "text": "Which need _an invoice?_",
+            "tallText": "Which need\n_an invoice?_"
+          }
+        },
+        {
+          "at": 122,
+          "headline": {
+            "text": "Which are _closed?_",
+            "tallText": "Which are\n_closed?_"
+          }
+        },
+        {
+          "at": 182,
+          "headline": {
+            "text": "Checked. Rated. _Then apply._",
+            "tallText": "Checked. Rated.\n_Then apply._"
+          }
+        }
+      ],
+      "highlights": [
+        {
+          "x": 284,
+          "y": 172,
+          "w": 948,
+          "h": 52,
+          "at": 22,
+          "until": 58
+        },
+        {
+          "x": 284,
+          "y": 328,
+          "w": 948,
+          "h": 52,
+          "at": 28,
+          "until": 58
+        },
+        {
+          "x": 284,
+          "y": 224,
+          "w": 948,
+          "h": 104,
+          "at": 82,
+          "until": 118
+        },
+        {
+          "x": 284,
+          "y": 380,
+          "w": 948,
+          "h": 104,
+          "at": 88,
+          "until": 118
+        },
+        {
+          "x": 284,
+          "y": 484,
+          "w": 948,
+          "h": 52,
+          "at": 142,
+          "until": 178
+        },
+        {
+          "x": 1090,
+          "y": 172,
+          "w": 150,
+          "h": 312,
+          "at": 200
+        },
+        {
+          "x": 266,
+          "y": 548,
+          "w": 620,
+          "h": 30,
+          "at": 214
+        }
+      ],
+      "push": {
+        "scale": 1.1,
+        "from": 16,
+        "to": 200,
+        "focus": [
+          760,
+          380
+        ]
+      }
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 60,
+      "sfx": "whoosh",
+      "vol": 1
+    },
+    {
+      "at": 88,
+      "sfx": "ding",
+      "vol": 0.7
+    },
+    {
+      "at": 148,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 208,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 266,
+      "sfx": "ding",
+      "vol": 0.8
+    },
+    {
+      "at": 308,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 316,
+      "sfx": "bass_drop",
+      "vol": 1
+    },
+    {
+      "at": 346,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 388,
+      "sfx": "stamp",
+      "vol": 0.9
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Gated on the brands that sell? The Inner Circle UK Ungate Database shows the route for each ASIN: auto-ungate, a 10-unit invoice, a 100-unit invoice, or closed. Each entry has a confidence rating from SP-API checks and member votes, plus a link to apply on Amazon.\nNot a guarantee: Amazon's rules change, so always verify in Seller Central.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio.",
+    "B": "Which brands can you actually sell? Check the route before you buy: auto-ungate, invoice or closed, per ASIN, rated by SP-API checks and member votes, with a link to apply on Amazon.\nNot a guarantee: always verify in Seller Central.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

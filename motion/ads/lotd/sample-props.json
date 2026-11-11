@@ -1,0 +1,35 @@
+{
+  "title": "LED Fairy Lights, 200 bulbs (SAMPLE, not a real lead)",
+  "asin": "B0EXAMPLE2",
+  "image": null,
+  "buy": 1345,
+  "sell": 2999,
+  "fees": [
+    {
+      "label": "Referral fee (15%)",
+      "pence": 450
+    },
+    {
+      "label": "FBA fee",
+      "pence": 365
+    },
+    {
+      "label": "Fuel & logistics surcharge",
+      "pence": 5
+    },
+    {
+      "label": "Digital services fee (2%)",
+      "pence": 16
+    },
+    {
+      "label": "VAT on those fees",
+      "pence": 167
+    }
+  ],
+  "profit": 651,
+  "roi": 48,
+  "margin": 22,
+  "liveChecked": true,
+  "dateLabel": "19 Oct",
+  "postDate": "2026-10-19"
+}

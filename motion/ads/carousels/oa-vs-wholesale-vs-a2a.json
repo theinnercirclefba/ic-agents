@@ -1,0 +1,118 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SAVE THIS · SOURCING",
+      "title": "OA vs wholesale _vs A2A._",
+      "sub": "Three ways to find stock to sell on Amazon: what each is, and the trade-offs."
+    },
+    {
+      "type": "text",
+      "eyebrow": "ONLINE ARBITRAGE (OA)",
+      "title": "Buy from retailers, _sell on Amazon._",
+      "body": [
+        "You buy discounted products from UK retail websites and send them to Amazon.",
+        "✓ Low starting cost, lots of variety",
+        "✕ Deals sell out fast; quantities are often limited"
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHOLESALE",
+      "title": "Buy from suppliers, _in bulk._",
+      "body": [
+        "You open accounts with distributors or brands and buy by the case.",
+        "✓ Repeatable: reorder the same products",
+        "✕ Needs accounts, minimum orders and more cash up front"
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "AMAZON-TO-AMAZON (A2A)",
+      "title": "Buy on Amazon, _sell on Amazon._",
+      "body": [
+        "You buy an item on Amazon while it's below its usual price, then sell it when the price recovers.",
+        "✓ Easy to check: it's already selling on Amazon",
+        "✕ Depends on the price recovering; check the price history"
+      ]
+    },
+    {
+      "type": "compare",
+      "eyebrow": "SIDE BY SIDE",
+      "title": "Which one _fits you?_",
+      "cols": [
+        {
+          "name": "OA",
+          "what": "Retail sites → Amazon",
+          "pros": [
+            "Low start cost",
+            "Huge variety"
+          ],
+          "cons": [
+            "Limited quantities",
+            "Deals vanish fast"
+          ]
+        },
+        {
+          "name": "Wholesale",
+          "what": "Suppliers → Amazon",
+          "pros": [
+            "Repeat orders",
+            "Bigger volumes"
+          ],
+          "cons": [
+            "Accounts + MOQs",
+            "More cash tied up"
+          ]
+        },
+        {
+          "name": "A2A",
+          "what": "Amazon → Amazon",
+          "pros": [
+            "Data already there",
+            "Quick to check"
+          ],
+          "cons": [
+            "Needs a price recovery",
+            "Timing matters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "WHATEVER YOU PICK",
+      "title": "Same checks, _every time._",
+      "items": [
+        {
+          "head": "Profit after every fee",
+          "desc": "Referral, FBA, digital services fee, VAT."
+        },
+        {
+          "head": "Can you sell it?",
+          "desc": "Check eligibility on your own account."
+        },
+        {
+          "head": "Price history",
+          "desc": "Don't buy at a spike."
+        }
+      ]
+    },
+    {
+      "type": "free",
+      "title": "See a real lead, _every day._",
+      "lines": [
+        "One Amazon UK lead a day, posted in our Discord",
+        "Profit and ROI worked out after Amazon fees",
+        "Picked from the same feed paying members get"
+      ]
+    }
+  ],
+  "caption": {
+    "title": "OA vs wholesale vs A2A — which Amazon sourcing method fits you?",
+    "instagram_title": "💾 SAVE THIS: OA vs wholesale vs A2A\n🛒 OA: buy from retail sites, sell on Amazon. Low start cost, limited quantities.\n📦 Wholesale: buy from suppliers in bulk. Repeatable, needs accounts + more cash.\n🔁 A2A: buy on Amazon below the usual price, sell when it recovers. Easy to check, depends on the recovery.\nSame checks every time: fees, eligibility, price history.\n\n{FREE}",
+    "tiktok_title": "OA vs wholesale vs A2A: what each is and the trade-offs",
+    "facebook_title": "OA vs wholesale vs A2A: three ways to source stock for Amazon, with the pros and cons of each."
+  }
+}

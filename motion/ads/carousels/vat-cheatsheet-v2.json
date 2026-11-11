@@ -1,0 +1,146 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SAVE THIS · UK VAT",
+      "title": "UK VAT for Amazon sellers, _the basics._",
+      "sub": "Checked against GOV.UK. Not tax advice; your accountant has the final word."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "#1 · WHEN YOU MUST REGISTER",
+      "big": "£90,000",
+      "label": "taxable turnover, last 12 months",
+      "sub": "Go over it and you register within 30 days of the end of that month. Also register if you expect to pass £90,000 in the next 30 days alone. Source: gov.uk/register-for-vat"
+    },
+    {
+      "type": "list",
+      "eyebrow": "#2 · BELOW THE THRESHOLD",
+      "title": "You can _choose to register._",
+      "items": [
+        {
+          "head": "Voluntary registration is allowed",
+          "desc": "You can register even if turnover is under £90,000. (gov.uk/register-for-vat)"
+        },
+        {
+          "head": "Cancelling",
+          "desc": "If taxable turnover falls below £88,000 you can ask HMRC to cancel. It isn't automatic. (gov.uk/register-for-vat/cancel-your-registration)"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "#3 · HOW IT WORKS",
+      "title": "VAT goes _both ways._",
+      "items": [
+        {
+          "head": "Charge VAT on taxable sales",
+          "icon": "→"
+        },
+        {
+          "head": "Record the VAT on business purchases",
+          "icon": "←"
+        },
+        {
+          "head": "Pay HMRC the difference",
+          "desc": "If you paid more than you charged, HMRC will usually repay you. (gov.uk/how-vat-works)",
+          "icon": "="
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "#4 · THE RATES",
+      "title": "20%, 5% _or 0%._",
+      "items": [
+        {
+          "head": "Standard rate · 20%",
+          "desc": "Most goods and services."
+        },
+        {
+          "head": "Reduced rate · 5%",
+          "desc": "Some goods and services."
+        },
+        {
+          "head": "Zero rate · 0%",
+          "desc": "Includes most food and children's clothes. Check each product's rate. (gov.uk/vat-rates)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "#5 · AMAZON'S FEES",
+      "title": "There's VAT _on your fees._",
+      "body": [
+        "Amazon told UK-established sellers it would charge VAT on its fees from 1 August 2024.",
+        "Amazon says that in most cases registered sellers can _recover that VAT._ Amazon suggests checking with a tax adviser.",
+        "Source: Amazon Seller Forums announcement (News_Amazon)."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "#6 · FLAT RATE SCHEME",
+      "title": "Simpler, _not always cheaper._",
+      "items": [
+        {
+          "head": "For VAT turnover of £150,000 or less",
+          "desc": "You pay a fixed % of your VAT-inclusive turnover."
+        },
+        {
+          "head": "You generally can't reclaim VAT on purchases",
+          "desc": "Except certain capital assets over £2,000."
+        },
+        {
+          "head": "The % depends on your trade",
+          "desc": "e.g. 7.5% for general retail. Limited cost traders pay 16.5%. (gov.uk/vat-flat-rate-scheme)"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "#7 · IMPORTS & MARKETPLACES",
+      "title": "Two rules _worth knowing._",
+      "items": [
+        {
+          "head": "Postponed VAT accounting",
+          "desc": "VAT-registered businesses can declare and recover import VAT on the same VAT return. (gov.uk)"
+        },
+        {
+          "head": "Marketplace rules target overseas sellers",
+          "desc": "Marketplaces account for VAT on goods sold by overseas sellers from UK stock, and on imports of £135 or less. (gov.uk)"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "#8 · RECORDS",
+      "title": "Keep it _digital._",
+      "items": [
+        {
+          "head": "Making Tax Digital for VAT",
+          "desc": "VAT-registered businesses should be signed up and keep digital records. (gov.uk/vat-record-keeping)"
+        },
+        {
+          "head": "Keep VAT records for at least 6 years",
+          "desc": "HMRC may allow less in some cases. (VAT Notice 700/21)"
+        }
+      ]
+    },
+    {
+      "type": "free",
+      "title": "Practise the maths _on a real lead._",
+      "lines": [
+        "One Amazon UK lead a day, posted in our Discord",
+        "Profit and ROI worked out after Amazon fees",
+        "Picked from the same feed paying members get"
+      ]
+    }
+  ],
+  "caption": {
+    "title": "UK VAT for Amazon sellers — the basics, checked against GOV.UK",
+    "instagram_title": "💾 SAVE THIS: UK VAT for Amazon sellers, checked against GOV.UK:\n📊 Register if taxable turnover goes over £90,000 in the last 12 months (within 30 days of that month end)\n🙋 You can register voluntarily below it\n🔁 Charge VAT on sales, record VAT on purchases, pay the difference\n🧾 Amazon charges VAT on its fees (since 1 Aug 2024); registered sellers can usually recover it\n📉 Flat Rate Scheme: £150k cap, generally no reclaim on purchases\n🗂 MTD + keep records 6 years\nNot tax advice; check with your accountant.\n\n{FREE}",
+    "tiktok_title": "UK VAT for Amazon sellers: threshold, rates, fees, Flat Rate, records (checked on GOV.UK)",
+    "facebook_title": "UK VAT for Amazon sellers, the basics checked against GOV.UK: the £90,000 threshold, voluntary registration, how VAT works, rates, VAT on Amazon fees, Flat Rate Scheme and records. Not tax advice."
+  }
+}

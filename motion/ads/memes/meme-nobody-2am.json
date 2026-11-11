@@ -1,0 +1,18 @@
+{
+  "id": "meme-nobody-2am",
+  "kind": "nobody",
+  "frames": 240,
+  "nobody": "Nobody:",
+  "who": "FBA sellers at 2am:",
+  "cues": [
+    {
+      "at": 46,
+      "sfx": "whoosh",
+      "vol": 0.7
+    }
+  ],
+  "post": {
+    "caption": "Refresh. Refresh. One more chart.\nOr get one Amazon UK lead a day with the profit already worked out.\nFree Amazon UK lead every day: link in bio (theinnercirclefba.com/free).",
+    "firstComment": "Be honest: what time did you close the price charts last night?"
+  }
+}

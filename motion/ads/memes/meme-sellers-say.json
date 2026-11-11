@@ -1,0 +1,38 @@
+{
+  "id": "meme-sellers-say",
+  "kind": "sellersSay",
+  "frames": 300,
+  "title": "Things FBA sellers say:",
+  "quotes": [
+    "Just one more Keepa chart",
+    "It's only 15%",
+    "It'll sell in Q4",
+    "The Buy Box was mine 5 minutes ago"
+  ],
+  "cues": [
+    {
+      "at": 30,
+      "sfx": "whoosh",
+      "vol": 0.6
+    },
+    {
+      "at": 95,
+      "sfx": "whoosh",
+      "vol": 0.6
+    },
+    {
+      "at": 160,
+      "sfx": "whoosh",
+      "vol": 0.6
+    },
+    {
+      "at": 225,
+      "sfx": "whoosh",
+      "vol": 0.6
+    }
+  ],
+  "post": {
+    "caption": "Which one have you said this week?\nFree Amazon UK lead every day: link in bio (theinnercirclefba.com/free).",
+    "firstComment": "Add the one we missed."
+  }
+}

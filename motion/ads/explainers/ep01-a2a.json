@@ -1,0 +1,81 @@
+{
+  "id": "ep01-a2a",
+  "number": 1,
+  "title": "A2A, explained",
+  "hookLine": "You buy on Amazon, then sell on Amazon.",
+  "voiceFile": "C:/Users/lhull/OneDrive/Desktop/claude code/inner-circle-ads/explainers/ep01-a2a-george.mp3",
+  "wordTimings": "C:/Users/lhull/OneDrive/Desktop/claude code/inner-circle-ads/explainers/ep01-a2a-alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "titleCard",
+      "content": {
+        "title": "A2A, explained",
+        "sub": "You buy on Amazon, then sell on Amazon."
+      }
+    },
+    {
+      "at": 15,
+      "scene": "flow",
+      "content": {
+        "title": "How it _works_",
+        "steps": [
+          {
+            "label": "Price drops well below usual",
+            "icon": "TrendingDown",
+            "sub": "That could be your buy",
+            "at": 15
+          },
+          {
+            "label": "Send it in with FBA",
+            "icon": "Warehouse",
+            "sub": "Into Amazon's warehouse",
+            "at": 30
+          },
+          {
+            "label": "Price climbs back, you sell",
+            "icon": "TrendingUp",
+            "sub": "Profit = what's left after fees and costs, if any",
+            "at": 38
+          }
+        ]
+      }
+    },
+    {
+      "at": 56,
+      "scene": "uiShot",
+      "content": {
+        "screen": "priceHistory",
+        "caption": "Prices don't _always recover._",
+        "label": "ILLUSTRATIVE · NOT GUARANTEED · PRICES CAN STAY LOW"
+      }
+    },
+    {
+      "at": 72,
+      "scene": "checklist",
+      "content": {
+        "title": "Before you _buy:_",
+        "items": [
+          {
+            "text": "Allowed to sell the brand",
+            "at": 75
+          },
+          {
+            "text": "List it as New",
+            "at": 83
+          },
+          {
+            "text": "Start small",
+            "at": 93
+          }
+        ]
+      }
+    },
+    {
+      "at": 96,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free"
+}

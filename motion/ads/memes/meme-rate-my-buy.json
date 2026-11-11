@@ -1,0 +1,26 @@
+{
+  "id": "meme-rate-my-buy",
+  "kind": "rateMyBuy",
+  "frames": 300,
+  "cues": [
+    {
+      "at": 18,
+      "sfx": "whoosh",
+      "vol": 0.7
+    },
+    {
+      "at": 110,
+      "sfx": "ding",
+      "vol": 0.6
+    },
+    {
+      "at": 200,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "{RATE_CAPTION}\nFree Amazon UK lead every day: link in bio (theinnercirclefba.com/free).",
+    "firstComment": "Would you have bought it? Yes or no, and why?"
+  }
+}

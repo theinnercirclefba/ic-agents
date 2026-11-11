@@ -1,0 +1,167 @@
+{
+  "id": "ad04-what-to-buy",
+  "title": "What should I buy?",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "Don't know",
+        "_what to buy?_"
+      ],
+      "tallLines": [
+        "Don't know",
+        "_what to_",
+        "_buy?_"
+      ]
+    },
+    "B": {
+      "lines": [
+        "Your next buy,",
+        "_already checked._"
+      ],
+      "tallLines": [
+        "Your next",
+        "buy, _already_",
+        "_checked._"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 66,
+      "exit": "zoom",
+      "backdrop": "floor"
+    },
+    {
+      "kind": "strip",
+      "frames": 272,
+      "exit": "zoom",
+      "eyebrow": "DAILY VERIFIED LEADS · EXAMPLE LEAD",
+      "stations": [
+        {
+          "screen": "retailer",
+          "hold": 50,
+          "headline": {
+            "text": "Spotted at a UK retailer.",
+            "accent": "UK retailer.",
+            "tallText": "Spotted at a\nUK retailer."
+          },
+          "highlight": {
+            "x": 600,
+            "y": 226,
+            "w": 360,
+            "h": 92,
+            "at": 14
+          }
+        },
+        {
+          "screen": "check",
+          "hold": 50,
+          "headline": {
+            "text": "Checked against live Amazon.",
+            "accent": "live Amazon.",
+            "tallText": "Checked against\nlive Amazon."
+          }
+        },
+        {
+          "screen": "profit",
+          "hold": 66,
+          "headline": {
+            "text": "Profit worked out for you.",
+            "accent": "for you.",
+            "tallText": "Profit worked\n_out for you._"
+          },
+          "push": {
+            "scale": 1.16,
+            "from": 12,
+            "to": 48
+          }
+        },
+        {
+          "screen": "leadDetail",
+          "headline": {
+            "text": "Then you buy.",
+            "accent": "buy.",
+            "tallText": "Then you\nbuy."
+          },
+          "cursorBuy": {
+            "at": 24
+          }
+        }
+      ]
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 60,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 117,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 147,
+      "sfx": "tick",
+      "vol": 0.6
+    },
+    {
+      "at": 189,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 258,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    },
+    {
+      "at": 279,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 328,
+      "sfx": "stamp",
+      "vol": 1.0
+    },
+    {
+      "at": 330,
+      "sfx": "ding",
+      "vol": 0.8
+    },
+    {
+      "at": 333,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 338,
+      "sfx": "bass_drop",
+      "vol": 0.9
+    },
+    {
+      "at": 368,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 410,
+      "sfx": "stamp",
+      "vol": 0.9
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Don't know what to buy? Every Inner Circle lead comes from a UK retailer, checked against live Amazon, with the profit worked out. You just decide and buy.\nExample lead shown: £13.45 in, £29.99 out, £6.51 profit (48% ROI) after all Amazon fees (not VAT-registered).\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio.",
+    "B": "Your next buy, already checked. Retailer lead → live Amazon check → profit worked out → you buy.\nExample lead shown: £13.45 in, £29.99 out, £6.51 profit (48% ROI) after all Amazon fees (not VAT-registered).\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

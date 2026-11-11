@@ -1,0 +1,212 @@
+{
+  "id": "explainer-showcase",
+  "number": 0,
+  "placeholder": true,
+  "title": "A2A, explained in 40 seconds",
+  "hookLine": "Template showcase · placeholder copy",
+  "voiceFile": "assets/explainers/showcase/voice.mp3",
+  "wordTimings": "assets/explainers/showcase/timings.json",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "titleCard",
+      "content": {
+        "sub": "Template showcase · placeholder copy"
+      }
+    },
+    {
+      "at": 5,
+      "scene": "definition",
+      "content": {
+        "term": "A2A",
+        "tag": "AMAZON TO AMAZON",
+        "text": "Buying on Amazon _below its usual price,_ then reselling when the price recovers."
+      }
+    },
+    {
+      "at": 20,
+      "scene": "flow",
+      "content": {
+        "title": "How it _works_",
+        "steps": [
+          {
+            "label": "Spot the dip",
+            "icon": "TrendingDown"
+          },
+          {
+            "label": "Check fees + eligibility",
+            "icon": "Calculator"
+          },
+          {
+            "label": "Buy and send in",
+            "icon": "Truck"
+          },
+          {
+            "label": "Sell at the recovered price",
+            "icon": "PoundSterling"
+          }
+        ]
+      }
+    },
+    {
+      "at": 41,
+      "scene": "dealPage",
+      "content": {
+        "headline": "The price _drops_",
+        "title": "LED Fairy Lights, 200 bulbs",
+        "usualPence": 2999,
+        "nowPence": 1345
+      }
+    },
+    {
+      "at": 56,
+      "scene": "basket",
+      "content": {
+        "headline": "Buy _ten_",
+        "title": "LED Fairy Lights, 200 bulbs",
+        "qty": 10,
+        "unitPence": 1345
+      }
+    },
+    {
+      "at": 65,
+      "scene": "doorstep",
+      "content": {
+        "headline": "Prep and _send in_"
+      }
+    },
+    {
+      "at": 80,
+      "scene": "prepShip",
+      "content": {
+        "headline": "Label and _ship_"
+      }
+    },
+    {
+      "at": 95,
+      "scene": "saleWaterfall",
+      "content": {
+        "headline": "It sells. _Then the fees._",
+        "from": "feeStack",
+        "sellPence": 2999,
+        "fbaPence": 365,
+        "buyPence": 1345,
+        "fromPence": 1345
+      }
+    },
+    {
+      "at": 112,
+      "scene": "compare",
+      "content": {
+        "title": "A2A vs _OA_",
+        "cols": [
+          {
+            "name": "A2A",
+            "pros": [
+              "Easy to check",
+              "Same listing"
+            ],
+            "cons": [
+              "Relies on recovery"
+            ]
+          },
+          {
+            "name": "OA",
+            "pros": [
+              "Hundreds of retailers"
+            ],
+            "cons": [
+              "More checks per buy"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "at": 127,
+      "scene": "maths",
+      "content": {
+        "title": "EXAMPLE · NOT VAT-REGISTERED",
+        "start": {
+          "label": "Sale price",
+          "pence": 2999
+        },
+        "lines": [
+          {
+            "label": "Referral fee (15%)",
+            "pence": 450
+          },
+          {
+            "label": "FBA fee (example)",
+            "pence": 365
+          },
+          {
+            "label": "Fuel & logistics surcharge",
+            "pence": 5
+          },
+          {
+            "label": "Digital services fee (2%)",
+            "pence": 16
+          },
+          {
+            "label": "VAT on those fees",
+            "pence": 167
+          },
+          {
+            "label": "Your stock",
+            "pence": 1345
+          }
+        ],
+        "result": {
+          "label": "Profit",
+          "pence": 651
+        },
+        "roi": 48,
+        "buyPence": 1345,
+        "note": "FEES VARY BY SIZE, WEIGHT AND CATEGORY"
+      }
+    },
+    {
+      "at": 146,
+      "scene": "mythFact",
+      "content": {
+        "myth": "Cheap on Amazon means profit.",
+        "fact": "Only after referral, FBA fees and _VAT on those fees._"
+      }
+    },
+    {
+      "at": 157,
+      "scene": "checklist",
+      "content": {
+        "title": "Before you _buy:_",
+        "items": [
+          "Price history",
+          "Fees",
+          "Eligibility",
+          "Who else is selling"
+        ]
+      }
+    },
+    {
+      "at": 173,
+      "scene": "uiShot",
+      "content": {
+        "screen": "profit",
+        "caption": "Our Profit Calculator _does the sums._"
+      }
+    },
+    {
+      "at": 181,
+      "scene": "statBig",
+      "content": {
+        "countTo": 15,
+        "suffix": "%",
+        "value": "15%",
+        "eyebrow": "MOST CATEGORIES",
+        "label": "Amazon UK _referral fee_",
+        "sub": "Some categories are lower. Check Amazon's current rate card."
+      }
+    }
+  ],
+  "cta": "free"
+}

@@ -1,0 +1,14 @@
+{
+  "available": true,
+  "title": "Bamboo cutting board set (SAMPLE, not a real lead)",
+  "image": null,
+  "asin": "B0EXAMPLE5",
+  "retailer": "Example Retailer",
+  "source_url": "https://example.com/p",
+  "buy": 9.99,
+  "sell": 23.99,
+  "profit": 6.37,
+  "roi": 63.8,
+  "posted_at": "2026-10-19T18:00:00Z",
+  "fee_source": "derived"
+}

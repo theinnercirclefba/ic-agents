@@ -1,0 +1,51 @@
+{
+  "id": "ad05-tools-not-spreadsheets",
+  "title": "Tools not spreadsheets",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": { "lines": ["Still tracking stock", "in _spreadsheets?_"], "tallLines": ["Still tracking", "stock in", "_spreadsheets?_"] },
+    "B": { "lines": ["Your FBA business,", "_one dashboard._"], "tallLines": ["Your FBA", "business,", "_one dashboard._"] }
+  },
+  "scenes": [
+    { "kind": "hook", "frames": 66, "exit": "zoom", "backdrop": "none" },
+    {
+      "kind": "morph",
+      "frames": 160,
+      "exit": "zoom",
+      "from": "spreadsheet",
+      "to": ["profitTracker", "inventory"],
+      "beats": [
+        { "at": 2, "headline": { "text": "Formulas break. _#REF! everywhere._", "tallText": "Formulas break.\n_#REF! everywhere._" } },
+        { "at": 44, "headline": { "text": "Swap it for _real tools._", "tallText": "Swap it for\n_real tools._" } },
+        { "at": 104, "headline": { "text": "Profit and stock, _one place._", "tallText": "Profit and stock,\n_one place._" } }
+      ]
+    },
+    {
+      "kind": "carousel",
+      "frames": 112,
+      "exit": "rack",
+      "headline": { "text": "+ the full tool suite.", "accent": "tool suite.", "tallText": "+ the full\ntool suite." },
+      "subline": "Profit Tracker · Inventory Tracker · Catalogue Scanner · Product Finder · Reverse ASIN Search · Brand Analyzer · Chrome Companion · UK Ungate Database",
+      "screens": ["profitTracker", "inventory", "finder", "profit", "ungate", "check", "profitTracker", "inventory", "finder"]
+    },
+    { "kind": "offer", "frames": 150 }
+  ],
+  "cues": [
+    { "at": 60, "sfx": "whoosh", "vol": 1.0 },
+    { "at": 80, "sfx": "stamp", "vol": 0.5 },
+    { "at": 110, "sfx": "whoosh", "vol": 0.9 },
+    { "at": 144, "sfx": "ding", "vol": 0.7 },
+    { "at": 220, "sfx": "whoosh", "vol": 1.0 },
+    { "at": 256, "sfx": "tick", "vol": 0.4 },
+    { "at": 330, "sfx": "whoosh", "vol": 0.8 },
+    { "at": 338, "sfx": "bass_drop", "vol": 1.0 },
+    { "at": 368, "sfx": "tick", "vol": 0.5 },
+    { "at": 410, "sfx": "stamp", "vol": 0.9 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Still tracking stock in spreadsheets? Swap the #REF! errors for real tools: Profit Tracker, Inventory Tracker, Catalogue Scanner, Product Finder, Reverse ASIN Search, Brand Analyzer, Chrome Companion and the UK Ungate Database.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio.",
+    "B": "Your FBA business in one dashboard, not ten spreadsheets. Profit Tracker, Inventory Tracker and the full Inner Circle tool suite.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

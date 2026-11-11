@@ -1,0 +1,47 @@
+{
+  "id": "spot-inventory-tracker",
+  "title": "Spotlight: Inventory Tracker",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": { "lines": ["Every buy,", "_one ledger._"], "tallLines": ["Every buy,", "_one ledger._"] }
+  },
+  "scenes": [
+    { "kind": "hook", "frames": 60, "exit": "zoom", "backdrop": "none" },
+    {
+      "kind": "walkthrough",
+      "frames": 270,
+      "exit": "rack",
+      "eyebrow": "INVENTORY TRACKER · EXAMPLE DATA",
+      "screen": "inventory",
+      "steps": [
+        { "at": 30, "x": 1196, "y": 42, "highlight": { "x": 1140, "y": 26, "w": 112, "h": 34 }, "callout": "Log a buy", "zoom": 1.14 },
+        { "at": 90, "x": 760, "y": 222, "highlight": { "x": 266, "y": 186, "w": 984, "h": 74 }, "callout": "Spend by source", "zoom": 1.06 },
+        { "at": 150, "x": 850, "y": 420, "highlight": { "x": 812, "y": 352, "w": 96, "h": 356 }, "callout": "Cost per unit", "zoom": 1.12 },
+        { "at": 210, "x": 590, "y": 329, "highlight": { "x": 520, "y": 316, "w": 140, "h": 28 }, "callout": "Aged stock", "zoom": 1.14 }
+      ],
+      "beats": [
+        { "at": -4, "headline": { "text": "Log _every buy._", "tallText": "Log\n_every buy._" } },
+        { "at": 80, "headline": { "text": "Spend _by source._", "tallText": "Spend\n_by source._" } },
+        { "at": 140, "headline": { "text": "Cost per unit, _worked out._", "tallText": "Cost per unit,\n_worked out._" } },
+        { "at": 200, "headline": { "text": "Spot _aged stock._", "tallText": "Spot\n_aged stock._" } }
+      ]
+    },
+    { "kind": "offer", "frames": 150 }
+  ],
+  "cues": [
+    { "at": 54, "sfx": "whoosh", "vol": 1.0 },
+    { "at": 90, "sfx": "stamp", "vol": 0.9 },
+    { "at": 150, "sfx": "stamp", "vol": 0.8 },
+    { "at": 210, "sfx": "stamp", "vol": 0.8 },
+    { "at": 270, "sfx": "ding", "vol": 0.8 },
+    { "at": 322, "sfx": "whoosh", "vol": 0.8 },
+    { "at": 330, "sfx": "bass_drop", "vol": 1.0 },
+    { "at": 360, "sfx": "tick", "vol": 0.5 },
+    { "at": 402, "sfx": "stamp", "vol": 0.9 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Every buy in one ledger. The Inner Circle Inventory Tracker logs what you buy across OA, RA, wholesale and A2A: add an order, import a CSV or log it from Discord with /win. It works out your cost per unit and flags pending deliveries and stock that's been sitting 60+ days.\nExample data shown.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

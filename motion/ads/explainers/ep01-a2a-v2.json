@@ -1,0 +1,114 @@
+{
+  "id": "ep01-a2a-v2",
+  "number": 1,
+  "title": "A2A, explained",
+  "hookLine": "You buy on Amazon, then sell on Amazon.",
+  "voiceFile": "C:/Users/lhull/OneDrive/Desktop/claude code/inner-circle-ads/explainers/ep01-a2a-george.mp3",
+  "wordTimings": "C:/Users/lhull/OneDrive/Desktop/claude code/inner-circle-ads/explainers/ep01-a2a-alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "hook",
+      "content": {
+        "word": "A2A",
+        "hookText": "Same product. Same site.\n_Two prices._",
+        "buyPence": 1345,
+        "sellPence": 2999,
+        "cues": {
+          "buy": 5,
+          "sell": 11
+        }
+      }
+    },
+    {
+      "at": 15,
+      "scene": "dealPage",
+      "content": {
+        "headline": "Price drops _well below_ usual",
+        "title": "LED Fairy Lights, 200 bulbs",
+        "subtitle": "Home & Kitchen",
+        "usualPence": 2999,
+        "nowPence": 1345,
+        "cues": {
+          "drop": 18
+        }
+      }
+    },
+    {
+      "at": 23,
+      "scene": "basket",
+      "content": {
+        "headline": "That could be _your buy_",
+        "title": "LED Fairy Lights, 200 bulbs",
+        "qty": 10,
+        "unitPence": 1345
+      }
+    },
+    {
+      "at": 29,
+      "scene": "doorstep",
+      "content": {
+        "headline": "Send it in _with FBA_",
+        "cues": {
+          "label": 33,
+          "ship": 36
+        }
+      }
+    },
+    {
+      "at": 38,
+      "scene": "saleWaterfall",
+      "content": {
+        "headline": "It sells. _Then the fees._",
+        "from": "feeStack",
+        "sellPence": 2999,
+        "fbaPence": 365,
+        "buyPence": 1345,
+        "fromPence": 1345,
+        "saleText": "1 × LED Fairy Lights",
+        "cues": {
+          "sale": 44,
+          "fees": 45,
+          "cost": 50,
+          "profit": 53
+        }
+      }
+    },
+    {
+      "at": 56,
+      "scene": "uiShot",
+      "content": {
+        "screen": "priceHistory",
+        "caption": "Prices don't _always recover._",
+        "label": "ILLUSTRATIVE · NOT GUARANTEED · PRICES CAN STAY LOW"
+      }
+    },
+    {
+      "at": 72,
+      "scene": "checklist",
+      "content": {
+        "title": "Before you _buy:_",
+        "items": [
+          {
+            "text": "Allowed to sell the brand",
+            "at": 75
+          },
+          {
+            "text": "List it as New",
+            "at": 83
+          },
+          {
+            "text": "Start small",
+            "at": 93
+          }
+        ]
+      }
+    },
+    {
+      "at": 96,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free"
+}

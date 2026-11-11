@@ -1,0 +1,177 @@
+{
+  "id": "ad01-q4-leads",
+  "title": "Q4 daily verified leads",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "Christmas stock",
+        "gets bought _now._"
+      ],
+      "tallLines": [
+        "Christmas",
+        "stock gets",
+        "bought _now._"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 66,
+      "exit": "zoom",
+      "backdrop": "floor"
+    },
+    {
+      "kind": "strip",
+      "frames": 272,
+      "exit": "zoom",
+      "eyebrow": "DAILY VERIFIED LEADS · EXAMPLE LEAD",
+      "stations": [
+        {
+          "screen": "retailer",
+          "hold": 50,
+          "headline": {
+            "text": "Spotted at a UK retailer.",
+            "accent": "UK retailer.",
+            "tallText": "Spotted at a\nUK retailer."
+          },
+          "highlight": {
+            "x": 600,
+            "y": 226,
+            "w": 360,
+            "h": 92,
+            "at": 14
+          }
+        },
+        {
+          "screen": "check",
+          "hold": 50,
+          "headline": {
+            "text": "Checked against live Amazon.",
+            "accent": "live Amazon.",
+            "tallText": "Checked against\nlive Amazon."
+          }
+        },
+        {
+          "screen": "profit",
+          "hold": 66,
+          "headline": {
+            "text": "Profit worked out for you.",
+            "accent": "for you.",
+            "tallText": "Profit worked\n_out for you._"
+          },
+          "push": {
+            "scale": 1.16,
+            "from": 12,
+            "to": 48
+          }
+        },
+        {
+          "screen": "leadDetail",
+          "headline": {
+            "text": "Then you buy.",
+            "accent": "buy.",
+            "tallText": "Then you\nbuy."
+          },
+          "cursorBuy": {
+            "at": 24
+          }
+        }
+      ]
+    },
+    {
+      "kind": "carousel",
+      "frames": 112,
+      "exit": "rack",
+      "headline": {
+        "text": "+ the full tool suite.",
+        "accent": "tool suite.",
+        "tallText": "+ the full\ntool suite."
+      },
+      "subline": "Profit Tracker · Inventory Tracker · Catalogue Scanner · Product Finder · Reverse ASIN Search · Brand Analyzer · Chrome Companion · UK Ungate Database",
+      "screens": [
+        "inventory",
+        "ungate",
+        "finder",
+        "profit",
+        "check",
+        "discord",
+        "leadDetail",
+        "inventory",
+        "ungate"
+      ]
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 60,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 117,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 147,
+      "sfx": "tick",
+      "vol": 0.6
+    },
+    {
+      "at": 189,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 258,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    },
+    {
+      "at": 279,
+      "sfx": "whoosh",
+      "vol": 0.5
+    },
+    {
+      "at": 328,
+      "sfx": "stamp",
+      "vol": 1.0
+    },
+    {
+      "at": 330,
+      "sfx": "ding",
+      "vol": 0.8
+    },
+    {
+      "at": 333,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 450,
+      "sfx": "bass_drop",
+      "vol": 1.0
+    },
+    {
+      "at": 480,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 522,
+      "sfx": "stamp",
+      "vol": 0.9
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Christmas stock gets bought now, not in December.\nRetailer lead → checked against live Amazon → profit worked out → you buy.\nExample lead shown: £13.45 in, £29.99 out, £6.51 profit (48% ROI) after all Amazon fees (not VAT-registered).\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

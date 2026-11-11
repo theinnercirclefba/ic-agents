@@ -1,0 +1,35 @@
+{
+  "id": "fd02-above-the-weather",
+  "title": "FLYDRATE · ABOVE THE WEATHER (brand film, 30s)",
+  "theme": "flydrate",
+  "format": "wide",
+  "hooks": { "A": { "lines": ["ABOVE THE WEATHER"] } },
+  "scenes": [
+    { "kind": "atwShot", "frames": 60,  "exit": "zoom",      "media": "image", "src": "flydrate/atw/plate-dawn.jpg", "push": [1.0, 1.1], "flare": true, "sub": "FLYDRATE", "card": ["06:10. GATE 24."] },
+    { "kind": "atwShot", "frames": 100, "exit": "curveLeft", "media": "video", "src": "flydrate/atw/clip-gate.mp4", "card": ["THE FAMILY."], "focusX": 0.4 },
+    { "kind": "atwShot", "frames": 105, "exit": "curveLeft", "media": "video", "src": "flydrate/atw/clip-lounge.mp4", "card": ["THE 7AM MEETING."], "focusX": 0.55 },
+    { "kind": "atwShot", "frames": 130, "exit": "zoom",      "media": "video", "src": "flydrate/atw/clip-jet.mp4", "card": ["THE JET."], "focusX": 0.4 },
+    { "kind": "atwShot", "frames": 100, "exit": "curveLeft", "media": "video", "src": "flydrate/atw/clip-crew.mp4", "card": ["THE CREW."], "focusX": 0.45 },
+    { "kind": "atwShot", "frames": 110, "exit": "inverse",   "media": "video", "src": "flydrate/can-open.mp4", "pos": "r", "card": ["NOTHING TO MIX.", "JUST OPEN."], "focusX": 0.4766 },
+    { "kind": "atwShot", "frames": 90,  "exit": "curveLeft", "media": "image", "src": "flydrate/atw/plate-sky.jpg", "push": [1.08, 1.0], "card": ["HYDRATION AT ALTITUDE."] },
+    { "kind": "atwShot", "frames": 115, "exit": "zoom",      "media": "video", "src": "flydrate/atw/clip-arrivals.mp4", "card": ["MADE FOR THE JOURNEY."], "focusX": 0.5 },
+    { "kind": "atwEnd",  "frames": 90, "lines": ["AVAILABLE AIRSIDE · WH SMITH TRAVEL · UK AIRPORTS"], "url": "flydrate.co.uk" }
+  ],
+  "cues": [
+    { "at": 2,   "sfx": "ding",      "vol": 0.5 },
+    { "at": 60,  "sfx": "whoosh",    "vol": 0.5 },
+    { "at": 160, "sfx": "whoosh",    "vol": 0.35 },
+    { "at": 265, "sfx": "whoosh",    "vol": 0.35 },
+    { "at": 395, "sfx": "whoosh",    "vol": 0.5 },
+    { "at": 495, "sfx": "whoosh",    "vol": 0.35 },
+    { "at": 505, "sfx": "can_open",  "vol": 0.9 },
+    { "at": 605, "sfx": "whoosh",    "vol": 0.5 },
+    { "at": 612, "sfx": "bass_drop", "vol": 0.35 },
+    { "at": 695, "sfx": "whoosh",    "vol": 0.5 },
+    { "at": 810, "sfx": "ding",      "vol": 0.55 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Above the weather.\n\nFrom the gate to the jet to arrivals: FLYDRATE, the 250ml lightly sparkling drink made for air travel. Nothing to mix. Just open. Available airside at WH Smith Travel.\n\n#FLYDRATE #hydrationataltitude #madeforthejourney"
+  }
+}

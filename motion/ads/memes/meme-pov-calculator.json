@@ -1,0 +1,22 @@
+{
+  "id": "meme-pov-calculator",
+  "kind": "pov",
+  "frames": 270,
+  "caption": "POV: the Profit Calculator says £6.51 and you bought 40",
+  "cues": [
+    {
+      "at": 150,
+      "sfx": "stamp",
+      "vol": 0.9
+    },
+    {
+      "at": 200,
+      "sfx": "tick",
+      "vol": 0.5
+    }
+  ],
+  "post": {
+    "caption": "POV: you did the maths before you bought 40.\nExample lead in the Inner Circle Profit Calculator: £6.51 profit per unit after all Amazon fees (not VAT-registered). Example data.\nFree Amazon UK lead every day: link in bio (theinnercirclefba.com/free).",
+    "firstComment": "What's the most units of one product you've ever bought?"
+  }
+}

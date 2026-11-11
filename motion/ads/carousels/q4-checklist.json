@@ -1,0 +1,90 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SAVE THIS · Q4 2026",
+      "title": "Q4 prep, _the checklist._",
+      "sub": "Amazon UK's own 2026 peak dates, plus the checks that matter."
+    },
+    {
+      "type": "list",
+      "eyebrow": "AMAZON UK · PEAK 2026",
+      "title": "The dates _Amazon published._",
+      "items": [
+        {
+          "head": "28 Oct 2026",
+          "desc": "Black Friday Week inbound deadline (Amazon-optimised splits)"
+        },
+        {
+          "head": "18 Nov 2026",
+          "desc": "Black Friday Week deal submission deadline"
+        },
+        {
+          "head": "15 Oct 2026 – 14 Jan 2027",
+          "desc": "Festive peak fulfilment fee period. Source: Amazon Seller Forums, 'Peak season 2026' (News_Amazon). Check for updates"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "CHECK 1",
+      "title": "Send stock _early._",
+      "body": [
+        "Amazon says its fulfilment centres prioritise receiving stock in September and October.",
+        "Late stock risks missing the peak."
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "CHECK 2",
+      "title": "Budget for _the peak fee._",
+      "body": [
+        "Amazon adds a festive peak fulfilment fee from 15 Oct 2026 to 14 Jan 2027.",
+        "Put it in your maths before you buy seasonal stock."
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "CHECK 3",
+      "title": "Check eligibility _first._",
+      "body": [
+        "Seasonal brands can be gated.",
+        "Confirm you can sell an item on your own account before buying it."
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "CHECK 4",
+      "title": "Don't buy _the spike._",
+      "body": [
+        "Prices move in Q4.",
+        "Check the price history and don't build your profit on a temporary high."
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "CHECK 5",
+      "title": "Plan for _January._",
+      "body": [
+        "Seasonal stock slows after Christmas.",
+        "Buy quantities you can sell through, and have an exit price in mind."
+      ]
+    },
+    {
+      "type": "free",
+      "title": "Q4 practice: _one lead a day._",
+      "lines": [
+        "One Amazon UK lead a day, posted in our Discord",
+        "Profit and ROI worked out after Amazon fees",
+        "Picked from the same feed paying members get"
+      ]
+    }
+  ],
+  "caption": {
+    "title": "Q4 2026 prep checklist for Amazon UK sellers",
+    "instagram_title": "💾 SAVE THIS: Q4 2026 prep for Amazon UK sellers.\nAmazon's published UK dates (Seller Forums, 'Peak season 2026'):\n📦 28 Oct: Black Friday Week inbound deadline (Amazon-optimised splits)\n🏷 18 Nov: BFW deal submission deadline\n💷 15 Oct–14 Jan: festive peak fulfilment fee\nChecks: send stock early, budget for the peak fee, check eligibility first, don't buy the spike, plan for January.\nAlways confirm dates in Seller Central.\n\n{FREE}",
+    "tiktok_title": "Q4 2026 checklist: Amazon UK peak dates + 5 checks before you buy",
+    "facebook_title": "Q4 2026 prep for Amazon UK sellers: Amazon's published peak dates (28 Oct inbound deadline for Black Friday Week; festive peak fee 15 Oct–14 Jan) plus five checks."
+  }
+}

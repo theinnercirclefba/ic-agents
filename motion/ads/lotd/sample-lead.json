@@ -1,0 +1,17 @@
+{
+  "available": true,
+  "title": "LED Fairy Lights, 200 bulbs (SAMPLE, not a real lead)",
+  "image": null,
+  "asin": "B0EXAMPLE2",
+  "retailer": "Example Retailer",
+  "source_url": "https://example.com/product",
+  "buy": 13.45,
+  "sell": 29.99,
+  "fees": {
+    "fba": 3.65
+  },
+  "profit": 6.51,
+  "roi": 48.4,
+  "posted_at": "2026-10-19T18:00:00Z",
+  "fee_source": "sp-api live fees"
+}

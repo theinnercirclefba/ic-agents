@@ -1,0 +1,137 @@
+{
+  "id": "ep04-wholesale",
+  "number": 4,
+  "title": "Wholesale, explained",
+  "hookLine": "",
+  "voiceFile": "C:/dev/Claude/ic-motion/assets/explainers/ep04-wholesale/voice.mp3",
+  "wordTimings": "C:/dev/Claude/ic-motion/assets/explainers/ep04-wholesale/alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "hook",
+      "content": {
+        "word": "Wholesale",
+        "hookText": "Arbitrage buys one-offs.\n_Wholesale buys again and again._"
+      }
+    },
+    {
+      "at": 11,
+      "scene": "priceList",
+      "content": {
+        "headline": "A trade account, _bought by the case_",
+        "rows": [
+          {
+            "product": "Kitchen storage set",
+            "casePack": 6,
+            "unitPence": 1120
+          },
+          {
+            "product": "Bamboo cutting board",
+            "casePack": 12,
+            "unitPence": 650
+          },
+          {
+            "product": "Glass jar, 1L",
+            "casePack": 24,
+            "unitPence": 210
+          },
+          {
+            "product": "Silicone utensil set",
+            "casePack": 12,
+            "unitPence": 480
+          }
+        ],
+        "highlight": 1,
+        "cues": {
+          "highlight": 24,
+          "case": 28
+        }
+      }
+    },
+    {
+      "at": 31,
+      "scene": "definition",
+      "content": {
+        "term": "Existing listings",
+        "tag": "WHERE YOU SELL",
+        "text": "You sell on listings that _already exist,_ alongside other sellers."
+      }
+    },
+    {
+      "at": 42,
+      "scene": "checklist",
+      "content": {
+        "title": "From the price list, _check:_",
+        "items": [
+          {
+            "text": "Cost per unit",
+            "at": 47
+          },
+          {
+            "text": "Fees",
+            "at": 52
+          },
+          {
+            "text": "Sales rank",
+            "at": 54
+          },
+          {
+            "text": "Sellers on the listing",
+            "at": 59
+          }
+        ]
+      }
+    },
+    {
+      "at": 63,
+      "scene": "compare",
+      "content": {
+        "title": "Arbitrage vs _wholesale_",
+        "cols": [
+          {
+            "name": "Arbitrage",
+            "pros": [
+              "Start small",
+              "No trade account"
+            ],
+            "cons": [
+              "One-off finds"
+            ]
+          },
+          {
+            "name": "Wholesale",
+            "pros": [
+              "Reorder what works"
+            ],
+            "cons": [
+              "More cash up front",
+              "Some brands approve sellers"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "at": 86,
+      "scene": "saleWaterfall",
+      "content": {
+        "from": "feeStack",
+        "sellPence": 1499,
+        "fbaPence": 290,
+        "buyPence": 650,
+        "saleText": "1 × Bamboo cutting board",
+        "cues": {
+          "fees": 88,
+          "cost": 91,
+          "profit": 94
+        }
+      }
+    },
+    {
+      "at": 97,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "spot-fee-explainer",
+  "title": "Spotlight: Where your £20 sale actually goes",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "Where your £20 sale",
+        "_actually goes._"
+      ],
+      "tallLines": [
+        "Where your",
+        "£20 sale",
+        "_actually goes._"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 60,
+      "exit": "zoom",
+      "backdrop": "none"
+    },
+    {
+      "kind": "feePeel",
+      "frames": 260,
+      "exit": "rack",
+      "eyebrow": "EXAMPLE · £20 SALE · SMALL PARCEL",
+      "headline": {
+        "text": "Line by _line._",
+        "tallText": "Line by\n_line._"
+      },
+      "sale": 2000,
+      "step": 24,
+      "lines": [
+        {
+          "label": "Referral fee (15%)",
+          "pence": 300,
+          "note": "a % of the sale price, 15% in most categories"
+        },
+        {
+          "label": "FBA fee (example)",
+          "pence": 305,
+          "note": "pick, pack & delivery, by size and weight"
+        },
+        {
+          "label": "Fuel & logistics surcharge",
+          "pence": 5,
+          "note": "1.5% of the FBA fee, since Apr 2026"
+        },
+        {
+          "label": "Digital services fee",
+          "pence": 12,
+          "note": "2% on top of Amazon's fees"
+        },
+        {
+          "label": "VAT on fees (20%)",
+          "pence": 124,
+          "note": "if you're not VAT-registered"
+        }
+      ],
+      "buy": 800,
+      "footnote": "Illustrative · not VAT-registered · real fees vary by product, size and weight"
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 54,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 86,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 110,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 134,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 158,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 182,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 206,
+      "sfx": "stamp",
+      "vol": 0.8
+    },
+    {
+      "at": 232,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    },
+    {
+      "at": 312,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 320,
+      "sfx": "bass_drop",
+      "vol": 1.0
+    },
+    {
+      "at": 350,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 392,
+      "sfx": "stamp",
+      "vol": 0.9
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Where your £20 sale actually goes (illustrative, small parcel, not VAT-registered):\n• Referral fee 15%: £3.00\n• FBA fee (example): £3.05\n• Fuel & logistics surcharge (1.5% of FBA, since Apr 2026): £0.05\n• Digital services fee (2%): £0.12\n• VAT on those fees: £1.24\n• Your stock: £8.00\n= £4.54 true profit, 57% ROI. Real fees vary by product, size and weight.\nInner Circle works the fees out on every lead before you buy. Leads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

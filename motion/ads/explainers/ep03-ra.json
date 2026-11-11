@@ -1,0 +1,84 @@
+{
+  "id": "ep03-ra",
+  "number": 3,
+  "title": "RA, explained",
+  "hookLine": "",
+  "voiceFile": "C:/dev/Claude/ic-motion/assets/explainers/ep03-ra/voice.mp3",
+  "wordTimings": "C:/dev/Claude/ic-motion/assets/explainers/ep03-ra/alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "hook",
+      "content": {
+        "word": "RA",
+        "hookText": "That clearance sticker\n_could be your next product._",
+        "buyPence": 1200,
+        "sellPence": 2499,
+        "cues": {
+          "buy": 7,
+          "sell": 10
+        }
+      }
+    },
+    {
+      "at": 14,
+      "scene": "shelfScan",
+      "content": {
+        "headline": "Scan the _shelf_",
+        "shelfPence": 1200,
+        "amazonPence": 2499,
+        "rank": "3,215 in Toys",
+        "cues": {
+          "scan": 19,
+          "result": 37
+        }
+      }
+    },
+    {
+      "at": 51,
+      "scene": "prepShip",
+      "content": {
+        "headline": "Prep it _at home_",
+        "labelText": "Prep + label at home",
+        "cues": {
+          "ship": 63
+        }
+      }
+    },
+    {
+      "at": 68,
+      "scene": "saleWaterfall",
+      "content": {
+        "headline": "It sells. _Then the fees._",
+        "from": "feeStack",
+        "sellPence": 2499,
+        "fbaPence": 340,
+        "buyPence": 1200,
+        "saleText": "1 × Wooden Advent Calendar",
+        "cues": {
+          "sale": 70,
+          "fees": 71,
+          "cost": 79,
+          "profit": 83
+        }
+      }
+    },
+    {
+      "at": 86,
+      "scene": "mythFact",
+      "content": {
+        "myth": "A shop receipt gets you approved for any brand.",
+        "fact": "For some brands Amazon wants _supplier invoices_, not shop receipts."
+      }
+    },
+    {
+      "at": 105,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free",
+  "captionJoin": [
+    "R A."
+  ]
+}

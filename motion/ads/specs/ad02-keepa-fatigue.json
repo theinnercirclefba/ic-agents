@@ -1,0 +1,211 @@
+{
+  "id": "ad02-keepa-fatigue",
+  "title": "Keepa fatigue",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "Still scrolling",
+        "_Keepa_ all day?"
+      ],
+      "tallLines": [
+        "Still",
+        "scrolling _Keepa_",
+        "all day?"
+      ]
+    },
+    "B": {
+      "lines": [
+        "Hours on Keepa.",
+        "_Nothing to buy._"
+      ],
+      "tallLines": [
+        "Hours on",
+        "Keepa.",
+        "_Nothing to buy._"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 66,
+      "exit": "zoom",
+      "backdrop": "crossout"
+    },
+    {
+      "kind": "crossout",
+      "frames": 96,
+      "exit": "whip",
+      "headline": {
+        "text": "Most charts are _dead ends._",
+        "tallText": "Most charts are\n_dead ends._"
+      },
+      "reasons": [
+        "No margin",
+        "Gated",
+        "Too slow",
+        "Price tanked",
+        "Amazon on it",
+        "No margin"
+      ]
+    },
+    {
+      "kind": "hero",
+      "frames": 120,
+      "exit": "whip",
+      "eyebrow": "INSTEAD · EXAMPLE LEAD",
+      "screen": "discord",
+      "beats": [
+        {
+          "at": 2,
+          "headline": {
+            "text": "A lead lands in _Discord._",
+            "tallText": "A lead lands\nin _Discord._"
+          }
+        },
+        {
+          "at": 62,
+          "headline": {
+            "text": "Checked against _live Amazon._",
+            "tallText": "Checked against\n_live Amazon._"
+          }
+        }
+      ],
+      "toast": {
+        "at": 14,
+        "title": "New lead · #oa-leads",
+        "body": "LED Fairy Lights · £6.51 profit · 48% ROI (example)"
+      },
+      "highlights": [
+        {
+          "x": 352,
+          "y": 58,
+          "w": 900,
+          "h": 136,
+          "at": 40
+        }
+      ],
+      "push": {
+        "scale": 1.14,
+        "from": 30,
+        "to": 110,
+        "focus": [
+          790,
+          130
+        ]
+      }
+    },
+    {
+      "kind": "hero",
+      "frames": 120,
+      "exit": "rack",
+      "eyebrow": "EXAMPLE LEAD",
+      "screen": "profit",
+      "beats": [
+        {
+          "at": 2,
+          "headline": {
+            "text": "Profit worked out _for you._",
+            "tallText": "Profit worked\n_out for you._"
+          }
+        }
+      ],
+      "highlights": [
+        {
+          "x": 616,
+          "y": 72,
+          "w": 634,
+          "h": 98,
+          "at": 30
+        }
+      ],
+      "push": {
+        "scale": 1.16,
+        "from": 20,
+        "to": 100,
+        "focus": [
+          930,
+          120
+        ]
+      }
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 60,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 92,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 106,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 120,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 134,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 152,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 176,
+      "sfx": "ding",
+      "vol": 0.9
+    },
+    {
+      "at": 272,
+      "sfx": "whoosh",
+      "vol": 0.7
+    },
+    {
+      "at": 312,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    },
+    {
+      "at": 394,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 402,
+      "sfx": "bass_drop",
+      "vol": 1.0
+    },
+    {
+      "at": 432,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 474,
+      "sfx": "stamp",
+      "vol": 0.9
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Still scrolling Keepa all day? Most charts are dead ends: no margin, gated, too slow.\nInner Circle leads land in Discord already checked against live Amazon, with the profit worked out.\nExample lead shown: £6.51 profit, 48% ROI after all Amazon fees (not VAT-registered).\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio.",
+    "B": "Hours on Keepa, nothing to buy? Skip the dead-end charts.\nInner Circle leads land in Discord already checked against live Amazon, with the profit worked out.\nExample lead shown: £6.51 profit, 48% ROI after all Amazon fees (not VAT-registered).\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

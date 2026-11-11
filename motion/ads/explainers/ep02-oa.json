@@ -1,0 +1,123 @@
+{
+  "id": "ep02-oa",
+  "number": 2,
+  "title": "OA, explained",
+  "hookLine": "",
+  "voiceFile": "C:/dev/Claude/ic-motion/assets/explainers/ep02-oa/voice.mp3",
+  "wordTimings": "C:/dev/Claude/ic-motion/assets/explainers/ep02-oa/alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "hook",
+      "content": {
+        "word": "OA",
+        "hookText": "Same product. Two shops.\n_Two prices._",
+        "buyPence": 950,
+        "sellPence": 1999,
+        "cues": {
+          "buy": 2,
+          "sell": 4
+        }
+      }
+    },
+    {
+      "at": 12,
+      "scene": "priceCompare",
+      "content": {
+        "headline": "Cheaper on a _retailer's site_",
+        "title": "Kids' Art Set, 150 pieces",
+        "left": {
+          "label": "Retailer site",
+          "pence": 950
+        },
+        "right": {
+          "label": "On Amazon",
+          "pence": 1999
+        },
+        "cues": {
+          "left": 18,
+          "right": 26
+        }
+      }
+    },
+    {
+      "at": 28,
+      "scene": "checklist",
+      "content": {
+        "title": "Before you _buy:_",
+        "items": [
+          {
+            "text": "Sales rank",
+            "at": 33
+          },
+          {
+            "text": "How many other sellers",
+            "at": 36
+          },
+          {
+            "text": "You're allowed to sell it",
+            "at": 44
+          }
+        ]
+      }
+    },
+    {
+      "at": 48,
+      "scene": "basket",
+      "content": {
+        "headline": "Order _it_",
+        "title": "Kids' Art Set, 150 pieces",
+        "qty": 5,
+        "unitPence": 950,
+        "label": "ILLUSTRATIVE · EXAMPLE ORDER (RETAILER SITE)",
+        "thumb": "box"
+      }
+    },
+    {
+      "at": 52,
+      "scene": "doorstep",
+      "content": {
+        "headline": "Prep it, _send it in_",
+        "cues": {
+          "label": 59,
+          "ship": 62
+        }
+      }
+    },
+    {
+      "at": 67,
+      "scene": "saleWaterfall",
+      "content": {
+        "headline": "It sells. _Then the fees._",
+        "from": "feeStack",
+        "sellPence": 1999,
+        "fbaPence": 295,
+        "buyPence": 950,
+        "saleText": "1 × Kids' Art Set",
+        "cues": {
+          "sale": 69,
+          "fees": 70,
+          "cost": 78,
+          "profit": 81
+        }
+      }
+    },
+    {
+      "at": 84,
+      "scene": "mythFact",
+      "content": {
+        "myth": "The price you saw is the price you'll get.",
+        "fact": "Retail and Amazon prices both move. _Do the maths before you buy._"
+      }
+    },
+    {
+      "at": 102,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free",
+  "captionJoin": [
+    "O A."
+  ]
+}

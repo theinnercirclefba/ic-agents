@@ -1,0 +1,157 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SAVE THIS · AMAZON UK FEES",
+      "title": "Where your £20 sale _actually goes._",
+      "sub": "The fees on most FBA sales, broken down line by line. Illustrative example."
+    },
+    {
+      "type": "list",
+      "eyebrow": "THE FEES",
+      "title": "What comes off _most sales._",
+      "items": [
+        {
+          "head": "Referral fee",
+          "desc": "A % of the sale price. 15% in most categories.",
+          "icon": "%"
+        },
+        {
+          "head": "FBA fulfilment fee",
+          "desc": "Pick, pack, delivery. By size and weight.",
+          "icon": "📦"
+        },
+        {
+          "head": "Fuel & logistics surcharge",
+          "desc": "1.5% of the FBA fee, since April 2026.",
+          "icon": "⛽"
+        },
+        {
+          "head": "Digital services fee",
+          "desc": "2% on top of Amazon's fees.",
+          "icon": "+"
+        },
+        {
+          "head": "VAT on those fees",
+          "desc": "Usually reclaimable if you're VAT-registered.",
+          "icon": "£"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "FBA FEE · CHECK AMAZON'S FEB 2026 RATE CARD",
+      "title": "Size _and weight_ set the fee.",
+      "items": [
+        {
+          "head": "Small envelope",
+          "desc": "Up to 20×15×1 cm, 80 g"
+        },
+        {
+          "head": "Standard envelope",
+          "desc": "Up to 33×23×2.5 cm, 460 g"
+        },
+        {
+          "head": "Large envelope",
+          "desc": "Up to 33×23×4 cm, 960 g"
+        },
+        {
+          "head": "Small parcel",
+          "desc": "Up to 35×25×12 cm, 3.9 kg"
+        },
+        {
+          "head": "Standard parcel",
+          "desc": "Up to 45×34×26 cm, 11.9 kg"
+        }
+      ]
+    },
+    {
+      "type": "breakdown",
+      "eyebrow": "EXAMPLE · £20 SALE · SMALL PARCEL",
+      "title": "Line _by line._",
+      "start": {
+        "label": "Sale price",
+        "pence": 2000
+      },
+      "lines": [
+        {
+          "label": "Referral fee (15%)",
+          "pence": 300
+        },
+        {
+          "label": "FBA fee (example)",
+          "pence": 305
+        },
+        {
+          "label": "Fuel & logistics surcharge (1.5%)",
+          "pence": 5
+        },
+        {
+          "label": "Digital services fee (2%)",
+          "pence": 12
+        },
+        {
+          "label": "VAT on fees (20%)",
+          "pence": 124,
+          "note": "if you're not VAT-registered"
+        },
+        {
+          "label": "Your stock",
+          "pence": 800
+        }
+      ],
+      "result": "True profit",
+      "showRoiOnPence": 800,
+      "footnote": "Illustrative. Real fees vary by product, size, weight and category."
+    },
+    {
+      "type": "text",
+      "eyebrow": "VAT-REGISTERED?",
+      "title": "The maths _changes._",
+      "body": [
+        "You charge VAT on your sales and pay HMRC the difference after the VAT on your business costs.",
+        "Amazon charges UK VAT on its seller fees, and registered sellers can _usually reclaim it._",
+        "Work ex-VAT on both sides, or your profit number is off."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "BEFORE YOU BUY",
+      "title": "Check these _every time._",
+      "items": [
+        {
+          "head": "The size tier",
+          "desc": "A few millimetres can move it up a tier."
+        },
+        {
+          "head": "The category's referral rate",
+          "desc": "Not every category is 15%."
+        },
+        {
+          "head": "The 2% digital services fee",
+          "desc": "Easy to forget, adds up across units."
+        },
+        {
+          "head": "VAT, on the right side",
+          "desc": "Fees, stock and sale price all treated the same way."
+        }
+      ]
+    },
+    {
+      "type": "free",
+      "title": "Run the fees _on a real lead._",
+      "lines": [
+        "One Amazon UK lead a day, posted in our Discord",
+        "Profit and ROI worked out after Amazon fees",
+        "Picked from the same feed paying members get"
+      ]
+    }
+  ],
+  "caption": {
+    "title": "Where your £20 Amazon sale actually goes — fees broken down",
+    "instagram_title": "💾 SAVE THIS: where your £20 Amazon sale actually goes (illustrative, small parcel, not VAT-registered):\n• Referral fee 15%: £3.00\n• FBA fee (example): £3.05\n• Fuel & logistics surcharge (1.5% of FBA, since Apr 2026): £0.05\n• Digital services fee (2%): £0.12\n• VAT on those fees: £1.24\n• Your stock: £8.00\n= £4.54 true profit (57% ROI).\nFBA fees are priced by size tier and weight; check Amazon's current rate card.\n\n{FREE}",
+    "tiktok_title": "Where your £20 Amazon sale actually goes: every fee, line by line (example)",
+    "facebook_title": "Where your £20 Amazon sale actually goes: referral, FBA, the 1.5% fuel & logistics surcharge, digital services fee and VAT on fees, line by line. Illustrative example; real fees vary by product, size, weight and category."
+  }
+}

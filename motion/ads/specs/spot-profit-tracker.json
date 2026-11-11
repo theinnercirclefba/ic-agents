@@ -1,0 +1,47 @@
+{
+  "id": "spot-profit-tracker",
+  "title": "Spotlight: Profit Tracker",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": { "lines": ["What did you", "_actually make?_"], "tallLines": ["What did", "you _actually_", "_make?_"] }
+  },
+  "scenes": [
+    { "kind": "hook", "frames": 60, "exit": "zoom", "backdrop": "none" },
+    {
+      "kind": "walkthrough",
+      "frames": 270,
+      "exit": "rack",
+      "eyebrow": "PROFIT TRACKER · EXAMPLE DATA",
+      "screen": "profitTracker",
+      "steps": [
+        { "at": 30, "x": 760, "y": 140, "highlight": { "x": 266, "y": 92, "w": 984, "h": 100 }, "callout": "Today → last month", "zoom": 1.06 },
+        { "at": 90, "x": 760, "y": 238, "highlight": { "x": 266, "y": 206, "w": 984, "h": 66 }, "callout": "Sales − fees − costs", "zoom": 1.08 },
+        { "at": 150, "x": 1196, "y": 420, "highlight": { "x": 1150, "y": 318, "w": 96, "h": 222 }, "callout": "ROI per product", "zoom": 1.12 },
+        { "at": 210, "x": 700, "y": 640, "highlight": { "x": 266, "y": 560, "w": 984, "h": 186 }, "callout": "Restock alerts", "zoom": 1.08 }
+      ],
+      "beats": [
+        { "at": -4, "headline": { "text": "Every sale, _every fee._", "tallText": "Every sale,\n_every fee._" } },
+        { "at": 80, "headline": { "text": "Minus what _Amazon takes._", "tallText": "Minus what\n_Amazon takes._" } },
+        { "at": 140, "headline": { "text": "Profit _per product._", "tallText": "Profit\n_per product._" } },
+        { "at": 200, "headline": { "text": "Before you _run out._", "tallText": "Before you\n_run out._" } }
+      ]
+    },
+    { "kind": "offer", "frames": 150 }
+  ],
+  "cues": [
+    { "at": 54, "sfx": "whoosh", "vol": 1.0 },
+    { "at": 90, "sfx": "stamp", "vol": 0.8 },
+    { "at": 150, "sfx": "stamp", "vol": 0.8 },
+    { "at": 210, "sfx": "cash_hit", "vol": 0.8 },
+    { "at": 270, "sfx": "ding", "vol": 0.8 },
+    { "at": 322, "sfx": "whoosh", "vol": 0.8 },
+    { "at": 330, "sfx": "bass_drop", "vol": 1.0 },
+    { "at": 360, "sfx": "tick", "vol": 0.5 },
+    { "at": 402, "sfx": "stamp", "vol": 0.9 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "What did you actually make? The Inner Circle Profit Tracker pulls your sales and Amazon fees from Seller Central, takes off the cost of goods you enter, and shows profit and ROI per product, from today back to last month. Restock alerts show your days of cover at your recent sales rate.\nExample data shown.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

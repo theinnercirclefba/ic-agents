@@ -1,0 +1,38 @@
+{
+  "id": "fd01-just-open",
+  "title": "FLYDRATE · JUST OPEN. (anti-ritual demo)",
+  "theme": "flydrate",
+  "format": "tall",
+  "hooks": {
+    "A": { "lines": ["TEAR?", "POUR?", "SHAKE?"], "strike": true },
+    "B": { "lines": ["STILL", "MIXING?"], "strike": true },
+    "C": { "lines": ["250ML.", "READY."], "strike": false }
+  },
+  "scenes": [
+    { "kind": "fdRitual", "frames": 66, "exit": "zoom" },
+    { "kind": "fdOpen", "frames": 84, "exit": "curveLeft", "line": ["NOTHING", "TO MIX."], "crackAt": 6 },
+    { "kind": "fdChips", "frames": 96, "exit": "zoom", "eyebrow": "FROM THE PACK PRINT", "step": 9, "chips": ["NO SUGAR", "NO CAFFEINE", "NO CARBS", "LIGHTLY SPARKLING", "LEMON & GINGER", "250ML"] },
+    { "kind": "fdClose", "frames": 60, "exit": "inverse", "line": ["JUST", "OPEN."] },
+    { "kind": "fdEnd", "frames": 54, "lines": ["AVAILABLE AIRSIDE", "WH SMITH TRAVEL · UK AIRPORTS"], "url": "flydrate.co.uk" }
+  ],
+  "cues": [
+    { "at": 16, "sfx": "stamp", "vol": 0.45 },
+    { "at": 30, "sfx": "stamp", "vol": 0.45 },
+    { "at": 44, "sfx": "stamp", "vol": 0.45 },
+    { "at": 72, "sfx": "can_open", "vol": 1.0 },
+    { "at": 160, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 169, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 178, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 187, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 196, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 205, "sfx": "whoosh", "vol": 0.4 },
+    { "at": 250, "sfx": "whoosh", "vol": 0.6 },
+    { "at": 310, "sfx": "ding", "vol": 0.6 }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "Nothing to mix. Just open.\n\nFLYDRATE 250ml, lightly sparkling, Lemon & Ginger. No sugar, no caffeine, no carbs. Available airside at WH Smith Travel.\n\n#FLYDRATE #hydrationataltitude #travel",
+    "B": "Still mixing? Nothing to mix here. Just open.\n\nFLYDRATE 250ml, lightly sparkling, Lemon & Ginger. No sugar, no caffeine, no carbs. Available airside at WH Smith Travel.\n\n#FLYDRATE #hydrationataltitude #travel",
+    "C": "250ml. Ready. Just open.\n\nFLYDRATE, lightly sparkling, Lemon & Ginger. No sugar, no caffeine, no carbs. Available airside at WH Smith Travel.\n\n#FLYDRATE #hydrationataltitude #travel"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "ad03-fees-eat-margin",
+  "title": "Fees eat margin",
+  "theme": "light",
+  "format": "tall",
+  "hooks": {
+    "A": {
+      "lines": [
+        "That £20 sale",
+        "_isn't £20._"
+      ],
+      "tallLines": [
+        "That £20",
+        "sale",
+        "_isn't £20._"
+      ]
+    },
+    "B": {
+      "lines": [
+        "Amazon fees",
+        "_ate your profit?_"
+      ],
+      "tallLines": [
+        "Amazon fees",
+        "_ate your_",
+        "_profit?_"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "frames": 66,
+      "exit": "zoom",
+      "backdrop": "none"
+    },
+    {
+      "kind": "feePeel",
+      "frames": 200,
+      "exit": "curveLeft",
+      "eyebrow": "EXAMPLE · £20 SALE · SMALL PARCEL",
+      "headline": {
+        "text": "Here's where it _goes._",
+        "tallText": "Here's where\nit _goes._"
+      },
+      "sale": 2000,
+      "lines": [
+        {
+          "label": "Referral fee (15%)",
+          "pence": 300
+        },
+        {
+          "label": "FBA fee (example)",
+          "pence": 305
+        },
+        {
+          "label": "Fuel & logistics surcharge (1.5%)",
+          "pence": 5
+        },
+        {
+          "label": "Digital services fee (2%)",
+          "pence": 12
+        },
+        {
+          "label": "VAT on fees (20%)",
+          "pence": 124
+        }
+      ],
+      "buy": 800,
+      "footnote": "Illustrative · not VAT-registered · real fees vary by product, size and category"
+    },
+    {
+      "kind": "hero",
+      "frames": 120,
+      "exit": "rack",
+      "eyebrow": "EXAMPLE LEAD",
+      "screen": "profit",
+      "beats": [
+        {
+          "at": 2,
+          "headline": {
+            "text": "Worked out on _every lead._",
+            "tallText": "Worked out on\n_every lead._"
+          }
+        }
+      ],
+      "highlights": [
+        {
+          "x": 616,
+          "y": 186,
+          "w": 634,
+          "h": 352,
+          "at": 28
+        }
+      ],
+      "push": {
+        "scale": 1.14,
+        "from": 18,
+        "to": 100,
+        "focus": [
+          930,
+          330
+        ]
+      }
+    },
+    {
+      "kind": "offer",
+      "frames": 150
+    }
+  ],
+  "cues": [
+    {
+      "at": 60,
+      "sfx": "whoosh",
+      "vol": 1.0
+    },
+    {
+      "at": 70,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 92,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 105,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 118,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 131,
+      "sfx": "stamp",
+      "vol": 0.6
+    },
+    {
+      "at": 144,
+      "sfx": "stamp",
+      "vol": 0.7
+    },
+    {
+      "at": 163,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    },
+    {
+      "at": 256,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 294,
+      "sfx": "ding",
+      "vol": 0.7
+    },
+    {
+      "at": 378,
+      "sfx": "whoosh",
+      "vol": 0.8
+    },
+    {
+      "at": 386,
+      "sfx": "bass_drop",
+      "vol": 1.0
+    },
+    {
+      "at": 416,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 458,
+      "sfx": "stamp",
+      "vol": 0.9
+    },
+    {
+      "at": 157,
+      "sfx": "stamp",
+      "vol": 0.6
+    }
+  ],
+  "music": "auto",
+  "caption": {
+    "A": "That £20 sale isn't £20. Illustrative example (small parcel, not VAT-registered): £3.00 referral, £3.05 FBA, £0.05 fuel & logistics surcharge, £0.12 digital services fee, £1.24 VAT on fees, £8.00 stock = £4.54 true profit (57% ROI). Real fees vary by product, size and weight.\nInner Circle works the fees out on every lead before you buy.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio.",
+    "B": "Amazon fees eating your profit? Here's a £20 sale, broken down (illustrative: small parcel, not VAT-registered): £4.54 true profit after £7.46 of fees and £8 stock. Real fees vary by product, size and weight.\nInner Circle works the fees out on every lead before you buy.\nLeads + Tools, Q4 founding price £49.99/mo (public £69.99), new members until 31 Dec. Link in bio."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ep05-peak-fee",
+  "number": 5,
+  "title": "The Q4 peak fee, explained",
+  "hookLine": "",
+  "voiceFile": "C:/dev/Claude/ic-motion/assets/explainers/ep05-peak-fee/voice.mp3",
+  "wordTimings": "C:/dev/Claude/ic-motion/assets/explainers/ep05-peak-fee/alignment.json",
+  "voice": "George · eleven_v3",
+  "beats": [
+    {
+      "at": 0,
+      "scene": "hook",
+      "content": {
+        "word": "Q4",
+        "hookText": "Your Amazon fees go up\n_for Christmas._"
+      }
+    },
+    {
+      "at": 9,
+      "scene": "calendar",
+      "content": {
+        "headline": "15 Oct → 14 Jan",
+        "cues": {
+          "band": 11
+        }
+      }
+    },
+    {
+      "at": 30,
+      "scene": "definition",
+      "content": {
+        "term": "Peak fee",
+        "tag": "WHAT IT IS",
+        "text": "A small extra amount _per unit,_ and it depends on the product's size."
+      }
+    },
+    {
+      "at": 44,
+      "scene": "feeBars",
+      "content": {
+        "headline": "Same price. _Tighter in December._",
+        "aLabel": "September",
+        "bLabel": "December",
+        "cues": {
+          "a": 46,
+          "b": 54
+        }
+      }
+    },
+    {
+      "at": 57,
+      "scene": "checklist",
+      "content": {
+        "title": "Before you buy for _Q4:_",
+        "items": [
+          {
+            "text": "Put the peak fee in your maths",
+            "at": 62
+          },
+          {
+            "text": "Check current rates in Seller Central",
+            "at": 70
+          }
+        ]
+      }
+    },
+    {
+      "at": 77,
+      "scene": "endCard"
+    }
+  ],
+  "cta": "free"
+}

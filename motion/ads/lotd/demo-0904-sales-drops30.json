@@ -1,0 +1,33 @@
+{
+  "available": true,
+  "posted_at": "2026-09-04T18:02:50.662348+00:00",
+  "title": "Matchstick Monkey Toothbrush Replacement head 2-pack",
+  "image_url": "https://boots.scene7.com/is/image/Boots/10392166?op_sharpen=1",
+  "asin": "B0CZS6NZ65",
+  "retailer": {
+    "slug": "boots",
+    "name": "Boots"
+  },
+  "source_url": "https://www.boots.com/",
+  "affiliate": false,
+  "buy_price_pence": 499,
+  "was_price_pence": null,
+  "sell_price_pence": 1748,
+  "fee_source": "feed",
+  "fees": {
+    "amazon_fees_pence": 538,
+    "total_non_vat_reg_pence": 646,
+    "total_vat_reg_pence": 538
+  },
+  "profit": {
+    "non_vat_reg_pence": 611,
+    "vat_reg_pence": 510
+  },
+  "roi": {
+    "non_vat_reg": 1.2444,
+    "vat_reg": 1.0387
+  },
+  "monthly_sold": 24,
+  "monthly_sold_source": "drops30",
+  "_note": "DEMO ONLY: monthly_sold_source added by hand to preview the sales stat; the real payload has no source field. Not for posting."
+}

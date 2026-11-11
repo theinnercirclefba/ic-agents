@@ -1,0 +1,48 @@
+{
+  "id": "meme-expectation-fees",
+  "kind": "expectation",
+  "frames": 270,
+  "top": "What the listing shows",
+  "bottom": "What lands after fees",
+  "cues": [
+    {
+      "at": 70,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 90,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 110,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 130,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 150,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 170,
+      "sfx": "tick",
+      "vol": 0.5
+    },
+    {
+      "at": 196,
+      "sfx": "cash_hit",
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "£29.99 on the listing. £6.51 after fees and stock.\nExample (not VAT-registered): referral 15%, FBA fee, 1.5% fuel & logistics surcharge, 2% digital services fee, VAT on those fees, then your stock. Real fees vary by size, weight and category.\nFree Amazon UK lead every day: link in bio (theinnercirclefba.com/free).",
+    "firstComment": "Which Amazon fee caught you out when you started?"
+  }
+}

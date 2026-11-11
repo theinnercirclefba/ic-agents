@@ -1,0 +1,16 @@
+{
+  "id": "meme-storytime",
+  "kind": "storytime",
+  "frames": 270,
+  "beats": [
+    null,
+    null,
+    null
+  ],
+  "cues": [],
+  "post": {
+    "caption": null,
+    "firstComment": null,
+    "note": "Beats, caption and first comment wait for Lewis's real journey lines. Not invented."
+  }
+}
