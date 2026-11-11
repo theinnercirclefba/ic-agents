@@ -77,7 +77,7 @@ async function spapi() {
   const tok = process.env.FLY_API_TOKEN; if (!tok) return;
   add('## Amazon SP-API health (Fly logs, last 90 min)');
   const bad = /LWA secret token you provided has expired|invalid_client|The security token included in the request is invalid/i;
-  const four03 = /sellingpartnerapi.{0,200}403|403.{0,200}sellingpartnerapi|SP-API.{0,80}403/i;
+  const four03 = /sellingpartnerapi.{0,200}[^0-9]403[^0-9]|[^0-9]403[^0-9].{0,200}sellingpartnerapi|SP-API.{0,80}[^0-9]403[^0-9]/i;
   for (const app of ['inner-circle-worker', 'inner-circle-eany', 'a2a-keepa-free-watcher', 'eu-uk-monitor']) {
     try {
       let t = String(BigInt(Date.now() - 90 * 60e3) * 1000000n), rows = [];
