@@ -28,6 +28,7 @@ jobs:
       - name: Render the animated reel (teardown only)
         if: env.KIND == 'teardown'
         run: |
+          export RENDER_CONCURRENCY=2
           cd motion && npm ci --no-audit --no-fund
           d=$(ls -d ../content-out/*-teardown | head -1)
           node render-free-lead.mjs "$d/reel-input.json" "$d/reel.mp4" --theme dark
