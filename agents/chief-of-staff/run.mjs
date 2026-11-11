@@ -7,7 +7,7 @@ import { triageInbox, suggest } from './triage.mjs';
 const V = process.env.VAULT_DIR || '../vault';
 const DEV_TIC = '1516535003196952656';
 const now = new Date(), today = now.toISOString().slice(0, 10);
-const AGENTS = [['Workflows-and-Optimisation', 'Workflows & Optimisation'], ['Accounts', 'Accounts'], ['Bots', 'Bots'], ['Marketing', 'Marketing'], ['Member-Success', 'Member Success']];
+const AGENTS = [['Workflows-and-Optimisation', 'Workflows & Optimisation'], ['Accounts', 'Accounts'], ['Bots', 'Bots'], ['Marketing', 'Marketing'], ['Member-Success', 'Member Success'], ['Web-Fixer', 'Web Fixer']];
 const rd = f => { try { return fs.readFileSync(f, 'utf8'); } catch { return null; } };
 
 const sections = [], needs = [], quiet = [];
