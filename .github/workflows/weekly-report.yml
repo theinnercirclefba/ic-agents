@@ -1,0 +1,33 @@
+# Weekly business report: merges every agent's latest note into 00-Start-Here/WEEKLY.md and DMs Lewis a summary. Sends nothing to members.
+# Secrets: IC_BRAIN_DEPLOY_KEY, DISCORD_BOT_TOKEN.
+name: weekly-report
+on:
+  workflow_dispatch: {}
+concurrency: { group: weekly-report, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  run:
+    if: github.actor == 'theinnercirclefba' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      VAULT_DIR: ${{ github.workspace }}/vault
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fetch the vault
+        env: { KEY: '${{ secrets.IC_BRAIN_DEPLOY_KEY }}' }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$KEY" > ~/.ssh/ic_brain && chmod 600 ~/.ssh/ic_brain
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes" git clone --depth 1 git@github.com:theinnercirclefba/ic-brain.git vault
+      - name: Write the report
+        run: node agents/weekly-report/run.mjs
+      - name: Publish to the vault
+        run: |
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/ic_brain -o IdentitiesOnly=yes"
+          cd vault && git config user.name "ic-weekly-report" && git config user.email "agents@theinnercirclefba.com"
+          git add 00-Start-Here/WEEKLY.md
+          git diff --cached --quiet || { git commit -q -m "Weekly report $(date -u +%F)" && ( for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done; exit 1 ); }
